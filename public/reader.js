@@ -88,10 +88,11 @@ function renderText(r){
   let text=en?orig:ch;
   if(!text)continue;
   const tag={h:'h2',li:'p',tr:'p',code:'pre',quote:'blockquote',caption:'small'}[type]||'p';
+  const metric = type==='p'&&orig.length<32&&/^[+−~<>≈$]?\d[\d,.–~+xKMB%×\s$]*$/i.test(orig);
   const id='para'+i;
   if(type==='h'&&text.length<160)toc.push('<a data-jump="'+i+'" href="#'+id+'">'+esc(text)+'</a>');
   const twin=mode==='both'&&ch!==orig?'<p lang="en" class="parallel">'+esc(orig)+'</p>':'';
-  content.push('<div class="piece '+type+'" id="'+id+'"><'+tag+'>'+esc(text)+'</'+tag+'>'+twin+'</div>')
+  content.push('<div class="piece '+(metric?'metric':type)+'" id="'+id+'"><'+tag+'>'+esc(text)+'</'+tag+'>'+twin+'</div>')
  }
  const remainder=r.ready||en||!r.done?'':'<div class="notice">已译到第 '+r.done+' 段，共 '+r.count+' 段。<button data-mode="en">查看英文原文</button></div>';
  $('#toolbar').innerHTML=controls(r);

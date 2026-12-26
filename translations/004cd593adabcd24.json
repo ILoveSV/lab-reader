@@ -1,11 +1,15 @@
 {
   "id": "004cd593adabcd24",
   "method": "direct",
-  "count": 18,
+  "count": 19,
   "rows": [
     [
       "p",
       "借助 OpenAI Daybreak，SentinelOne 把原本需要数周的恶意软件分析压缩至数小时，腾出人手调查更多威胁。"
+    ],
+    [
+      "p",
+      "8"
     ],
     [
       "p",

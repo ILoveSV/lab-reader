@@ -757,7 +757,7 @@
     "zh": "https://openai.com/zh-Hans-CN/business/customer-stories/coderabbit-design-production-codex/",
     "short": false,
     "mins": 3,
-    "count": 31
+    "count": 33
   },
   {
     "id": "cf43bdf1328935a6",
@@ -826,7 +826,7 @@
     "zh": "https://openai.com/zh-Hans-CN/business/customer-stories/mozilla-firefox-security/",
     "short": false,
     "mins": 3,
-    "count": 23
+    "count": 25
   },
   {
     "id": "88ab0d834e140996",
@@ -1368,7 +1368,7 @@
     "zh": "https://openai.com/zh-Hans-CN/business/customer-stories/leave-a-nest/",
     "short": false,
     "mins": 4,
-    "count": 36
+    "count": 38
   },
   {
     "id": "1e64b36b869d8d72",
@@ -3367,7 +3367,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/credit-saison/",
     "short": false,
     "mins": 5,
-    "count": 43
+    "count": 46
   },
   {
     "id": "e63c44ee253751eb",
@@ -4098,7 +4098,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/ted-taylor-restaurant/",
     "short": false,
     "mins": 4,
-    "count": 33
+    "count": 34
   },
   {
     "id": "aa8847d44cbae332",
@@ -4460,7 +4460,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/sentinelone/",
     "short": false,
     "mins": 2,
-    "count": 18
+    "count": 19
   },
   {
     "id": "a8b8c31de898145e",
@@ -4478,7 +4478,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/third-moment-research/",
     "short": false,
     "mins": 5,
-    "count": 39
+    "count": 40
   },
   {
     "id": "94ee28b93f9d2d83",
@@ -4494,7 +4494,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/block-ai-powered-security/",
     "short": false,
     "mins": 4,
-    "count": 37
+    "count": 38
   },
   {
     "id": "200a5d3dd39c6bfb",
@@ -4822,7 +4822,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/radisson/",
     "short": false,
     "mins": 4,
-    "count": 28
+    "count": 29
   },
   {
     "id": "a097ef0d441a7216",
@@ -5338,7 +5338,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/proaction/",
     "short": false,
     "mins": 4,
-    "count": 34
+    "count": 35
   },
   {
     "id": "3971cab2d7d4566f",
@@ -5470,7 +5470,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/invideo-builds-with-gpt-6-astra/",
     "short": false,
     "mins": 2,
-    "count": 19
+    "count": 20
   },
   {
     "id": "52b80abd4e046c04",
@@ -6443,7 +6443,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/playco-game-prototyping-with-astra/",
     "short": false,
     "mins": 2,
-    "count": 17
+    "count": 18
   },
   {
     "id": "9281d6906e8350b6",
@@ -6459,7 +6459,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/legora-financial-statement-review-with-astra/",
     "short": false,
     "mins": 2,
-    "count": 20
+    "count": 21
   },
   {
     "id": "039a4975e102cb53",
@@ -7147,7 +7147,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/nvidia/chatgpt-work/",
     "short": false,
     "mins": 3,
-    "count": 25
+    "count": 26
   },
   {
     "id": "6023038a8912cd08",
@@ -7165,7 +7165,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/asana/",
     "short": false,
     "mins": 2,
-    "count": 12
+    "count": 13
   },
   {
     "id": "1380f7766171a5a6",
@@ -7459,7 +7459,7 @@
     "zh": "https://openai.com/zh-Hans-CN/index/model-ml/",
     "short": false,
     "mins": 6,
-    "count": 64
+    "count": 65
   },
   {
     "id": "5367cc95a8fd9817",

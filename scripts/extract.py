@@ -39,7 +39,7 @@ def extract(item,source,folder='inputs'):
         if tag.name=='pre': txt=tag.get_text().strip()
         elif tag.name=='tr':txt=' | '.join(plain(t) for t in tag.select('td,th'))
         else:txt=plain(tag)
-        if not txt or txt==prev or txt==item['title'] or re.fullmatch(r'(?:\d+:\d+|\d+年\d+月\d+日|[A-Za-z]+ \d+, 20\d\d|\d+|Share|分享|查看更多|查看全部|Read more|View all|Back to top|返回顶部|[←→ ↗]+)',txt): continue
+        if not txt or txt==prev or txt==item['title'] or (not ('text-h2' in tag.get('class', []) and txt.isdecimal()) and re.fullmatch(r'(?:\d+:\d+|\d+年\d+月\d+日|[A-Za-z]+ \d+, 20\d\d|\d+|Share|分享|查看更多|查看全部|Read more|View all|Back to top|返回顶部|[←→ ↗]+)',txt)): continue
         if txt in ('继续阅读','Keep reading','Continue reading','相关阅读') and len(blocks)>4: break
         kind={'h2':'h','h3':'h','h4':'h','h5':'h','h6':'h','li':'li','tr':'tr','figcaption':'caption','blockquote':'quote','pre':'code'}.get(tag.name,'p')
         if tag.name=='p' and tag.find_parent('li'):kind='li'
