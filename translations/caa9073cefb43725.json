@@ -1,0 +1,47 @@
+{
+  "id": "caa9073cefb43725",
+  "method": "direct",
+  "count": 10,
+  "rows": [
+    [
+      "p",
+      "自今日起，ChatGPT 企业版已可通过 AWS Marketplace 获取。此次上架让各组织能利用现有的 AWS 采购和结算关系，更方便地查找、购买和管理 ChatGPT 企业版，并将符合条件的支出计入其对 AWS 承诺的消费额度。"
+    ],
+    [
+      "p",
+      "每周有超过 12 亿人使用 ChatGPT。ChatGPT 企业版通过 ChatGPT、ChatGPT Work、Codex 和 dots，把这种熟悉的体验带到工作中。如今 ChatGPT 企业版已上架 AWS Marketplace，AWS 客户可以获得与直接向 OpenAI 购买时相同的模型、特性和功能，新功能也会同步推出。"
+    ],
+    [
+      "p",
+      "这些 OpenAI 产品与 Amazon Bedrock 中提供的 OpenAI 模型相辅相成。开发者可以用 Amazon Bedrock 中的 OpenAI 模型构建 AI 应用和智能体，各业务团队则可以在日常工作中使用 ChatGPT 企业版。各组织可以根据自身工作负载和治理要求选择合适的方式。"
+    ],
+    [
+      "quote",
+      "“企业希望让各个团队用 AI 开展工作，又不想增加采购环节。ChatGPT 企业版进入 AWS Marketplace 后，客户可以通过 AWS 账号购买，将其纳入其他软件支出一并管理，更快地从评估过渡到推广使用。通过与 OpenAI 合作，我们正在把全球使用最广泛的 AI 产品之一带给 AWS 客户。”"
+    ],
+    [
+      "caption",
+      "——Matt Yanchyshyn，AWS 负责 AWS Marketplace 和合作伙伴服务的副总裁"
+    ],
+    [
+      "p",
+      "符合条件的客户还可以通过 AWS Marketplace 使用医疗专用版 ChatGPT 和金融服务专用版 ChatGPT。"
+    ],
+    [
+      "p",
+      "请联系负责您的 OpenAI 或 AWS 客户团队，确认您是否符合条件，然后点此通过 AWS Marketplace 开始使用 ChatGPT 企业版（在新窗口中打开）。"
+    ],
+    [
+      "li",
+      "ChatGPT"
+    ],
+    [
+      "li",
+      "合作伙伴关系"
+    ],
+    [
+      "h",
+      "作者"
+    ]
+  ]
+}

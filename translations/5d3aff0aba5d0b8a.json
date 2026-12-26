@@ -1,0 +1,63 @@
+{
+  "id": "5d3aff0aba5d0b8a",
+  "method": "direct",
+  "count": 14,
+  "rows": [
+    [
+      "p",
+      "今年早些时候，OpenAI 的前沿模型和 Codex 在 AWS 上正式开放，为企业将先进 AI 投入生产提供了新途径。今天，我们宣布与 AWS 合作的下一步进展，通过 Amazon Bedrock 提供 Daybreak 的能力。"
+    ],
+    [
+      "p",
+      "借助 Daybreak Access，防御人员可以在现有 AWS 环境中使用前沿网络安全模型。AWS 现已支持 Daybreak Blue 和 Daybreak Red 两种访问级别。"
+    ],
+    [
+      "li",
+      "Daybreak Blue 提供包括 GPT-5.6 Sol 在内的前沿通用模型，防护措施针对经授权的安全防御工作作了专门调整。"
+    ],
+    [
+      "li",
+      "Daybreak Red 提供我们专门训练的网络安全模型，供经授权的漏洞研究、漏洞利用验证和安全测试使用。"
+    ],
+    [
+      "p",
+      "从最初发现问题到验证修复方案，这些模型能加快漏洞研究、检测工程和事件响应。它们也支持复现漏洞利用、制定缓解措施等复杂工作流程。"
+    ],
+    [
+      "h",
+      "将前沿网络安全能力引入 AWS"
+    ],
+    [
+      "p",
+      "对企业来说，引入专用网络安全能力，除了看模型性能，还要进行安全审查、治理和采购，设置访问控制，并有一套团队能够维持的运作模式。"
+    ],
+    [
+      "p",
+      "通过 Amazon Bedrock，符合条件的客户可以在原本用于开发、保护和运行软件的 AWS 环境里使用 Daybreak，包括 Daybreak Red 和 Daybreak Blue。这让安全团队有了更清晰的路径，可以沿用熟悉的 AWS 安全、治理和运维流程来应用前沿 AI。"
+    ],
+    [
+      "p",
+      "OpenAI 与 AWS 正携手帮助更多组织在生产环境中用上先进的网络安全能力。"
+    ],
+    [
+      "h",
+      "开始使用"
+    ],
+    [
+      "p",
+      "使用 Daybreak Red 和 Daybreak Blue 须先加入 Daybreak Access。获批后，可以通过 Amazon Bedrock 控制台访问模型，也可以通过 Responses API 使用 bedrock-mantle 端点访问。更多信息见文档（在新窗口中打开）。"
+    ],
+    [
+      "p",
+      "进一步了解 Daybreak Red 和 Daybreak Blue。"
+    ],
+    [
+      "li",
+      "AWS"
+    ],
+    [
+      "h",
+      "作者"
+    ]
+  ]
+}
