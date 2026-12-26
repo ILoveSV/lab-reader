@@ -97,9 +97,51 @@ def test(browser):
         rect=p.locator('.filter .panel').bounding_box()
         assert rect['x']>=0 and rect['x']+rect['width']<=width+1,(width,rect)
         p.keyboard.press('Escape')
+    for width in [390,1440]:
+        p.set_viewport_size({'width':width,'height':870})
+        goto('?guide=1#anthropic','#readingGuide[open]')
+        click('#guideClose')
+        for topic in [0,1,2]:
+            for sub in [0,1,2]:
+                click('#guideOpen')
+                click('[data-guide-topic="'+str(topic)+'"]')
+                anchor=p.locator('.gJumps a').nth(sub)
+                url=anchor.get_attribute('href')
+                para=url.split('?p=')[1]
+                anchor.click()
+                p.wait_for_url('**/*'+url,wait_until='commit')
+                p.wait_for_selector('#para'+para+'.arrived')
+                p.wait_for_timeout(100)
+                rect=p.locator('#para'+para).bounding_box()
+                assert 50<rect['y']<380,(url,rect)
+                width_check(url)
+        click('#guideOpen')
+        click('[data-guide-action="body"]')
+        click('#guideOpen')
+        click('[data-guide-action="tools"]')
+        p.wait_for_selector('.readingpanel[open]')
+        click('#guideOpen')
+        click('[data-guide-action="toc"]')
+        p.wait_for_selector('#chapters details[open]')
+        click('#guideOpen')
+        click('.gFull')
+        p.wait_for_selector('.row')
+        assert p.locator('.row .translation:not(.done)').count()==0
+        click('#guideOpen')
+        p.locator('.gList').last.click()
+        p.wait_for_selector('.openhome .tile')
+        click('#guideOpen')
+        click('[data-guide-action="find"]')
+        p.wait_for_selector('#finder[open]')
+        p.keyboard.press('Escape')
+        p.wait_for_selector('#finder[open]',state='detached')
+        p.wait_for_selector("#guideOpen:focus")
+        p.keyboard.press('Shift+/')
+        p.wait_for_selector('#readingGuide[open]')
+        click('#guideClose')
     assert not errors,errors
     assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
-    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes')
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links')
     p.close()
 if __name__=='__main__':
     with sync_playwright() as pw:

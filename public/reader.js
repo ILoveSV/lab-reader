@@ -2,7 +2,7 @@
 let pages,library=[],idx=new Map(),active='anthropic',current='',seq=0,doc=null,mode='zh',fontDelta=storage('delta',0),saved=storage('saved',[]),places=storage('places',{}),screen=0,track=0,loadId=0,slideSet=[];
 const usingA=()=>active==='anthropic';
 const slug=name=>library.find(r=>r.slug===name&&r.site===active);
-const viewNames={all:'全部文章',saved:'我的收藏',ready:'中文直译',pending:'待翻译'};
+const viewNames={full:'已译 · 无删节',all:'全部文章',saved:'我的收藏',ready:'中文直译',pending:'待翻译'};
 const names={news:'新闻',research:'研究',engineering:'工程'};
 const teams=['对齐','经济学','工程','前沿红队','可解释性','社会影响','科学'];
 const summary=r=>pages.copy[info(r).summary]||r.blurb||'';
@@ -21,7 +21,7 @@ function options(key,values,label){
 }
 function filters(rows){
  const tags=[...new Set(rows.flatMap(r=>r.tags))],topics=[...new Set(rows.map(r=>r.topic))];
- return menu('筛选'+(usingA()?icon('arrow',15):''),options('month',dates,'月份')+options('topic',topics,'栏目')+options('tag',tags,'专题')+options('view',['ready','saved','pending'],'阅读状态')+`<a href="#${active}">清除筛选</a>`,'filter '+(usingA()?'':'right'))
+ return menu('筛选'+(usingA()?icon('arrow',15):''),options('month',dates,'月份')+options('topic',topics,'栏目')+options('tag',tags,'专题')+options('view',['ready','full','saved','pending'],'阅读状态')+`<a href="#${active}">清除筛选</a>`,'filter '+(usingA()?'':'right'))
 }
 function sorter(){
  return menu((usingA()?(getParam('order')==='old'?'最早发布':'最新发布')+icon('arrow',15):'排序'),'<button data-order="">最新发布</button><button data-order="old">最早发布</button><button data-order="mins">阅读时间从短到长</button>','sort right')
@@ -31,7 +31,7 @@ function layoutOptions(grid){
 }
 function filtered(items){
  const {cat,view,group,month,topic,tag,order,kind,keyword,subject}=Object.fromEntries(getMeta());
- let rows=items.filter(r=>(!view||view==='all'||(view==='ready'?r.ready:view==='pending'?!r.ready:saved.includes(r.id)))&&(!group||r.group===group)&&(!tag||r.tags.includes(tag))&&(!month||r.date.startsWith(month))&&(!topic||r.topic===topic)&&(!subject||info(r).topics?.includes(subject))&&
+ let rows=items.filter(r=>(!view||view==='all'||(view==='full'?r.ready&&!r.skipped:view==='ready'?r.ready:view==='pending'?!r.ready:saved.includes(r.id)))&&(!group||r.group===group)&&(!tag||r.tags.includes(tag))&&(!month||r.date.startsWith(month))&&(!topic||r.topic===topic)&&(!subject||info(r).topics?.includes(subject))&&
  (!kind||(kind==='product'?['模型','产品'].includes(r.topic):!['模型','产品'].includes(r.topic)))&&
  (!keyword||[r.title,r.en,summary(r)].join(' ').toLowerCase().includes(keyword.toLowerCase()))&&
  (!cat||info(r).topics?.includes(cat)||pages.order[cat]?.includes(r.id)||cats[cat]===r.topic||(cat==='security'&&r.topic==='安全')||(cat==='ai-adoption'&&r.topic==='AI 应用')||(cat==='applied-ai'&&r.topic==='应用研究')));
@@ -47,7 +47,7 @@ function dots(r){
  return menu('···',`<small>${good(r)} · 约 ${r.mins} 分钟</small><a href="${urlOf(r)}">阅读文章</a><button data-save="${r.id}">${saved.includes(r.id)?'取消收藏':'收藏文章'} ${icon('save',15)}</button>${orig(r)}`,'dots','文章选项')
 }
 function meta(r){
- return `<div class="meta">${dots(r)}<span>${esc(r.display||r.topic)}</span><time>${stamp(r.date)}</time></div>`
+ return `<div class="meta">${dots(r)}<span>${esc(r.display||r.topic)}</span><time>${stamp(r.date)}</time>${badge(r)}</div>`
 }
 function featured(name,large=false,hasImage=true){
  const r=slug(name);
@@ -89,10 +89,10 @@ function sectionHead(s){
  return s==='news'?topNews():s==='research'?`<div class="wrap research"><h1>${esc(pages.copy[62])}</h1>${teamList()}</div>`:`<div class="wrap engineering"><h1><b>工程团队 ${teamMark(2)}</b>${esc(pages.copy[61].replace(/^工程团队/,''))}</h1></div>`
 }
 function row(r){
- return `<div class="row"><a class="rowlink" href="${urlOf(r)}"><b>${esc(r.title)}</b>${usingA()?'<span class="rowdesc">'+esc(summary(r))+'</span>':''}<span>${esc(r.topic)}</span><time>${stamp(r.date)}</time></a>${usingA()?dots(r):saveBtn(r)}</div>`
+ return `<div class="row"><a class="rowlink" href="${urlOf(r)}"><b>${badge(r)}${esc(r.title)}</b>${usingA()?'<span class="rowdesc">'+esc(summary(r))+'</span>':''}<span>${esc(r.topic)}</span><time>${stamp(r.date)}</time></a>${usingA()?dots(r):saveBtn(r)}</div>`
 }
 function tile(r,n){
- return `<article class="tile"><a href="${urlOf(r)}">${cover(r,usingA()?'wide':'square',n<3)}<h3>${esc(pages.short?.[r.id]||r.title)}</h3></a><div class="tilemeta"><b>${esc(r.topic)}</b><time>${stamp(r.date)}</time>${r.skipped||r.listing?'<span>'+good(r)+'</span>':''}${saveBtn(r)}</div></article>`
+ return `<article class="tile"><a href="${urlOf(r)}">${cover(r,usingA()?'wide':'square',n<3)}<h3>${esc(pages.short?.[r.id]||r.title)}</h3></a><div class="tilemeta"><b>${esc(r.topic)}</b><time>${stamp(r.date)}</time>${badge(r)}${saveBtn(r)}</div></article>`
 }
 function display(rows,grid,defaultCount){
  let count=Math.max(defaultCount,Number(getParam('n'))||0);
@@ -290,13 +290,20 @@ function about(){
  scrollTo(0,0)
 }
 async function route(){
+ if($('#readingGuide')?.open)$('#readingGuide').close();
  const version=++seq,[kind,id]=location.hash.slice(1).split('?')[0].split('/');
  current=kind==='read'&&idx.has(id)?id:'';
  active=current?idx.get(id).site:labels[kind]?kind:active;
  document.documentElement.classList.remove('pastIntro');
  document.documentElement.dataset.scene=current?isSpecial(idx.get(current)):'';
  $('#progress').style.width='0';screen=track=0;bar();
- if(current){await article(idx.get(current),version)}
+ if(current){
+  await article(idx.get(current),version);
+  if(version===seq&&/^\d{1,4}$/.test(getParam('p'))){
+   const id='para'+getParam('p'),target=document.getElementById(id);
+   if(target){target.classList.add('arrived');target.scrollIntoView({block:'start'});requestAnimationFrame(()=>{if(seq===version)target.scrollIntoView({block:'start'})})}
+  }
+ }
  else if(kind==='about')about();
  else{home();const y=history.state?.y||0;scrollTo(0,y)}
 }
@@ -315,6 +322,7 @@ async function lookup(){
 $('#glass').innerHTML=icon('search');
 $('#searchform').onsubmit=e=>{e.preventDefault();$('#results a')?.click()};
 $('#close').onclick=()=>$('#finder').close();
+$('#finder').addEventListener('close',()=>{if(!$('#readingGuide')?.open)$('#guideOpen')?.focus({preventScroll:true})});
 $('#query').oninput=()=>{clearTimeout(lookup.timer);lookup.timer=setTimeout(lookup,220)};
 function closeAll(except){
  document.querySelectorAll('.dropdown[open]').forEach(el=>{if(el!==except)el.open=false})
@@ -330,9 +338,11 @@ document.addEventListener('toggle',e=>{
 },true);
 window.addEventListener('keydown',e=>{
  if(e.key==='Escape')closeAll();
- if(((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'||(e.key==='/'&&!e.target.matches('input,select')))&&!$('#finder').open){e.preventDefault();closeAll();showFind()}
+ if($('#readingGuide')?.open)return;
+ if(((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'||(e.key==='/'&&!e.shiftKey&&!e.target.matches('input,select')))&&!$('#finder').open){e.preventDefault();closeAll();showFind()}
 });
 document.addEventListener('click',async e=>{
+ if(e.target.closest('#readingGuide,#guideOpen'))return;
  const b=e.target.closest('button,a');closeAll(e.target.closest('.dropdown'));
  if(!b)return;
  const d=b.dataset;
@@ -388,6 +398,111 @@ window.addEventListener('scroll',()=>{
   if(node){places[current]=Number(node.id.slice(4));keep('places',places)}
  },275)
 },{passive:true});
+function badge(r){
+ if(!r?.id)return '';
+ const k=r.listing?'listing':r.ready?(r.skipped?'cut':'done'):r.done?'part':'waiting';
+ return `<span class="translation ${k}" title="${r.listing?'本篇只提供标题和原始网址':r.ready?(r.skipped?'已译，删节处均有标记':'中文可读'):'已译 '+r.done+' / '+r.count+' 段'}">${r.ready&&!r.skipped?'已译':good(r)}</span>`
+}
+const guideThemes=[
+ {title:'多智能体',tag:'智能体',id:'0bd92d5ec1998d78',
+  jumps:[['0bd92d5ec1998d78',9,'智能体在 Anthropic 如何工作'],['42e3253ec9e531e3',83,'多个智能体为什么会协调失灵'],['f87e14ef06b6e708',2,'如何衡量协调能力']],
+  extras:['6f8368ac763b7373','ebb413cc5359756b','e94fc2f0f03f5691','b82b64ef90f76e66','8e6b1c07d0ac437b','4fab33da78714cc2']},
+ {title:'RSI · 递归自我改进',tag:'递归自我改进',id:'dddb47cfb9befdde',
+  jumps:[['10538c022345675d',7,'OpenAI 如何定义 RSI'],['dddb47cfb9befdde',29,'Anthropic 限速试点的结果'],['062ab09e0119b326',34,'如何让人类主导递归自我改进']],
+  extras:['10538c022345675d','e0f75446731d598c','a7c183de5112de47','347b65ce144a221e','3ff02964da6b7f4f','a01aee818330be8c','18c4d44b746c5f8c']},
+ {title:'日常开发',tag:'开发',id:'69fbec9981f84b43',
+  jumps:[['69fbec9981f84b43',13,'迁移到 Rust 后如何验证结果'],['b82b64ef90f76e66',22,'工程师如何分工和审查代码'],['ff44501d216cdf26',12,'智能体时代的版本控制原则']],
+  extras:['69fbec9981f84b43','b82b64ef90f76e66','ff44501d216cdf26','ebb413cc5359756b']}
+];
+function guideRows(t){
+ return library.filter(r=>r.ready&&(r.tags.includes(t.tag)||t.extras.includes(r.id)||t.jumps.some(([id])=>id===r.id)))
+}
+function guideIndex(){
+ const ready=library.filter(r=>r.ready),cut=ready.filter(r=>r.skipped),r=idx.get(current);
+ const siteLine=site=>{
+  const rows=ready.filter(x=>x.site===site),full=rows.filter(x=>!x.skipped);
+  return `<div class="gSite"><a class="gList" href="#${site}?view=ready"><span><strong>${labels[site]}</strong><small>${full.length} 篇已译 · ${rows.length-full.length} 篇有删节</small></span><span>已译列表 ${icon('next',16)}</span></a><a href="#${site}?view=full" class="gFull">只看无删节</a></div>`
+ };
+ const context=r?`<section class="gContext"><small>正在阅读　${labels[r.site]}</small><h3>${esc(r.title)} ${badge(r)}</h3><div class="gActions">
+ ${r.done?'<button data-guide-action="body">跳到正文 ↓</button>':''}
+ ${$('#chapters details')?'<button data-guide-action="toc">打开目录</button>':''}
+ ${doc?'<button data-guide-action="tools">阅读设置</button>':''}${orig(r)}</div></section>`:'';
+ return `${context}
+ <section class="gFirst"><h3>找已经翻译的文章</h3><p>共 ${ready.length} 篇可以读中文，其中 ${cut.length} 篇有删节。</p>
+ <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}</div></section>
+ <section><h3>按主题找正文</h3><div class="gThemes">${guideThemes.map((t,i)=>{
+   const count=guideRows(t).length;
+   return `<button data-guide-topic="${i}"><b>${t.title}</b><span>${count} 篇 ${icon('next',15)}</span></button>`
+ }).join('')}</div></section>
+ <section><h3>从哪里开始读？</h3><ol class="gSteps"><li>点<strong>文章标题或封面</strong>打开文章。绿色「已译」可以直接读，橙色「有删节」会标出省略处。</li><li>进入文章后，点右下角的<strong>阅读指南 → 跳到正文</strong>，可以越过封面。长文可点「打开目录」直接选小节。</li><li>点<strong>阅读设置</strong>切换中英对照、调字号或收藏。「翻译中」只显示已完成的段落，「仅目录」只保留原始网址。</li></ol></section>
+ <nav class="gLinks"><a href="#anthropic">Anthropic 新闻</a><a href="#anthropic?section=research">研究</a><a href="#anthropic?section=engineering">工程</a><a href="#openai">OpenAI 新闻</a><a href="#${active}?view=saved">本站收藏</a></nav>`
+}
+function guideTopic(num){
+ const topic=guideThemes[num];
+ if(!topic)return guideIndex();
+ const rows=guideRows(topic);
+ rows.sort((a,b)=>Number(b.id===topic.id)-Number(a.id===topic.id));
+ return `<button class="gReturn" data-guide-action="back">${icon('back',16)} 返回指南</button><h3>${topic.title}</h3><p>两家共 ${rows.length} 篇可读。点标题进入正文。</p>
+ <div class="gJumps"><h4>直达重点小节</h4>${topic.jumps.map(([id,para,t])=>{
+  const item=idx.get(id);if(!item?.ready)return '';
+  return `<a href="${urlOf(item)}?p=${para}"><span><b>${esc(t)}</b><small>${labels[item.site]} · ${esc(item.title)}</small></span>${icon('next',17)}</a>`
+ }).join('')}</div>
+ <h4>全部相关文章</h4><div class="gStories">${rows.map(r=>`<a href="${urlOf(r)}"><small>${labels[r.site]} · ${stamp(r.date)} ${badge(r)}</small><b>${esc(r.title)}</b></a>`).join('')}</div>`
+}
+function openGuide(num){
+ if(!library.length)return;
+ const g=$('#readingGuide');
+ closeAll();$('#guideContent').innerHTML=num===undefined?guideIndex():guideTopic(num);
+ if(!g.open)g.showModal();
+ $('#guideOpen').setAttribute('aria-expanded','true');
+ $('#guideContent').scrollTop=0;
+ $('#guideClose').focus({preventScroll:true})
+}
+function guideAction(action){
+ if(action==='back'){openGuide();return}
+ $('#readingGuide').close();
+ if(action==='find'){showFind();return}
+ if(action==='body'){
+  const start=$('#introText')?.childElementCount?$('#introText'):$('#copy');
+  start?.scrollIntoView({block:'start'});return
+ }
+ if(action==='tools'||action==='toc'){
+  const panel=$(action==='tools'?'.readingpanel':'#chapters details');
+  if(panel){$('.paper')?.scrollIntoView({block:'start'});panel.open=true;panel.querySelector('summary')?.focus({preventScroll:true})}
+ }
+}
+function mountGuide(){
+ const box=$('#readingGuide');
+ if(!box)return;
+ $('#guideOpen').innerHTML=icon('book',18)+'阅读指南';
+ $('#guideOpen').onclick=()=>openGuide();
+ $('#guideClose').onclick=()=>box.close();
+ box.addEventListener('close',()=>$('#guideOpen').setAttribute('aria-expanded','false'));
+ box.addEventListener('click',e=>{
+  const btn=e.target.closest('button,a');
+  if(!btn){
+   if(e.target===box){const r=box.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)box.close()}
+   return
+  }
+  if('guideTopic'in btn.dataset)openGuide(Number(btn.dataset.guideTopic));
+  else if('guideAction'in btn.dataset)guideAction(btn.dataset.guideAction);
+  else if(btn.matches('a')){
+   if(btn.hash.startsWith('#read/')&&!current)history.replaceState({y:scrollY},'');
+   box.close();
+   if(btn.hash===location.hash){const el=document.getElementById('para'+getParam('p'));if(el&&getParam('p'))el.scrollIntoView();else scrollTo(0,0)}
+  }
+ });
+ document.addEventListener('keydown',e=>{
+  if((e.key==='?'||e.key==='？'||(e.shiftKey&&e.code==='Slash'))&&(!e.target.matches('input,select,textarea')||e.target.id==='query')&&!$('#finder').open){e.preventDefault();if(box.open)box.close();else openGuide()}
+ });
+ const args=new URLSearchParams(location.search);
+ if(args.has('guide')){
+  args.delete('guide');
+  history.replaceState(history.state,'',location.pathname+(args.size?'?'+args:'')+location.hash);
+  openGuide()
+ }
+}
+
 async function refresh(){
  const data=await fetch('/api/library').then(r=>r.json());
  const prev=library.map(r=>r.done).join();
@@ -397,7 +512,7 @@ async function refresh(){
  }
  if(!prev){
   pages=await fetch('/pages.json').then(r=>r.json());
-  window.addEventListener('hashchange',route);await route()
+  window.addEventListener('hashchange',route);await route();mountGuide()
  }else if(prev!==library.map(r=>r.done).join()&&!current&&!location.hash.startsWith('#about')&&!$('#finder').open&&!$('.dropdown[open]')&&scrollY<80){bar();home()}
 }
 history.scrollRestoration='manual';
