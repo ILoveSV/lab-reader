@@ -77,6 +77,7 @@ function home(reset=true){
  renderArt(); if(reset)scrollTo(0,0)
 }
 function controls(r){
+ if(!r.done)return '<div class="readingtools"><button data-mode="'+(mode==='en'?'pending':'en')+'">'+(mode==='en'?'收起英文原稿':'查看英文原稿')+'</button><span></span>'+saveBtn(r)+'</div>';
  if(!doc.english)return '<div class="readingtools"><span>中文直译</span><button data-font="-1" aria-label="缩小字号">A−</button><button data-font="1" aria-label="增大字号">A+</button>'+saveBtn(r)+'</div>';
  return '<div class="readingtools">'+(r.done?'<button data-mode="zh" class="'+(mode==='zh'?'chosen':'')+'">中文</button><button data-mode="both" class="'+(mode==='both'?'chosen':'')+'">对照</button>':'')+'<button data-mode="en" class="'+(mode==='en'?'chosen':'')+'">原文</button><span></span><button data-font="-1" aria-label="缩小字号">A−</button><button data-font="1" aria-label="增大字号">A+</button>'+saveBtn(r)+'</div>'
 }
@@ -92,7 +93,7 @@ function renderText(r){
   const twin=mode==='both'&&ch!==orig?'<p lang="en" class="parallel">'+esc(orig)+'</p>':'';
   content.push('<div class="piece '+type+'" id="'+id+'"><'+tag+'>'+esc(text)+'</'+tag+'>'+twin+'</div>')
  }
- const remainder=r.ready||en?'':'<div class="notice">已译到第 '+r.done+' 段，共 '+r.count+' 段。<button data-mode="en">查看英文原文</button></div>';
+ const remainder=r.ready||en||!r.done?'':'<div class="notice">已译到第 '+r.done+' 段，共 '+r.count+' 段。<button data-mode="en">查看英文原文</button></div>';
  $('#toolbar').innerHTML=controls(r);
  $('#chapters').innerHTML=toc.length?'<b>目录</b>'+toc.join(''):'';
  $('#copy').lang=en?'en':'zh-Hans';$('#copy').style.fontSize=fontSize+'px';
@@ -107,7 +108,7 @@ async function article(r,t){
  const next=library.filter(x=>x.ready&&x.id!==r.id&&x.site===r.site).sort((a,b)=>Number(b.group===r.group)-Number(a.group===r.group)).slice(0,2);
  document.title=r.title+' · '+labels[r.site];
  const head='<a class="back" href="#'+r.site+'" data-back>'+icon('back')+labels[r.site]+'</a><div class="readerHead"><div class="eyebrow">'+esc(r.topic)+'<span>／</span>'+stamp(r.date)+'</div><h1>'+esc(r.title)+'</h1><div class="credits">'+status(r)+'<span>约 '+r.mins+' 分钟</span>'+orig(r)+'</div></div>';
- mode=r.done?'zh':'en';
+ mode=r.done?'zh':'pending';
  $('#main').innerHTML='<div class="wrap reader">'+head+'<div class="columns"><aside id="chapters"></aside><article><div id="toolbar"></div>'+(r.short?'<p class="note">原页文字较短，演示、附件或完整报告请在原站查看。</p>':'')+(!r.done?'<div class="notice">这篇还在直译队列中。'+(r.zh?'<a href="'+esc(r.zh)+'" target="_blank" rel="noopener noreferrer">查看官方中文页 ↗</a>':'')+' <a href="#'+active+'?view=ready">先读已完成的译文 →</a></div>':'')+'<div id="copy"></div><div class="end"><span>来源 · '+labels[r.site]+'</span>'+orig(r)+'</div></article></div>'+(next.length?'<div class="related"><h2>继续阅读</h2>'+next.map(x=>row(x)).join('')+'</div>':'')+'</div>';
  if(doc)renderText(r);else $('#copy').innerHTML='<p>本机尚未导入这篇文章的原稿。请通过上方链接阅读。</p>';
  scrollTo(0,0);
@@ -188,6 +189,9 @@ async function refresh(){
  const data=await fetch('/api/library').then(r=>r.json());
  const prev=library.map(r=>r.done).join();
  library=data;idx=new Map(data.map(r=>[r.id,r]));
+ if(current&&doc&&idx.get(current)?.done>doc.done&&!$('.reload')){
+   const b=document.createElement('button');b.className='reload';b.textContent='新译文已到，点击继续阅读';b.onclick=()=>location.reload();$('#toolbar')?.append(b)
+ }
  if(!prev){window.addEventListener('hashchange',event=>{
    if(location.hash.startsWith('#read/')&&!event.oldURL.includes('#read/'))history.replaceState({from:event.oldURL},'');route()
  });route()}

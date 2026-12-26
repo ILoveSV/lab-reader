@@ -3,6 +3,7 @@
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlsplit, parse_qs
 from pathlib import Path
+from functools import lru_cache
 import argparse, webbrowser, json, threading, re, unicodedata, sys, urllib.request
 ROOT=Path(__file__).resolve().parent
 CACHE=ROOT/'.cache'
@@ -40,6 +41,14 @@ def body(id):
     return dict(id=id,blocks=doc,english=bool(english),**ready)
 def normalize(t):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
+def signature(id):
+    files=[CACHE/'books'/(id+'.json'),CACHE/'inputs'/(id+'.json'),ROOT/'translations'/(id+'.json')]
+    return tuple(f.stat().st_mtime_ns if f.is_file() else 0 for f in files)
+@lru_cache(maxsize=650)
+def searchable(id,times):
+    d=body(id)
+    if not d:return ''
+    return '\n'.join(normalize(s) for k,t,o in d['blocks'] for s in (t,o) if s)
 def find(q):
     q=normalize(q)[:100]
     if not q:return []
@@ -47,8 +56,7 @@ def find(q):
     for item in articles:
         if q in normalize(item['title']+' '+item['en']+' '+item['topic']+' '+' '.join(item['tags'])):
             result.append(item['id']); continue
-        d=body(item['id'])
-        if d and any(q in normalize(t) or q in normalize(o) for k,t,o in d['blocks']):result.append(item['id'])
+        if q in searchable(item['id'],signature(item['id'])):result.append(item['id'])
     return result
 class Reader(BaseHTTPRequestHandler):
     def reply(self, data,mime,code=200):

@@ -1,0 +1,47 @@
+{
+  "id": "bdc7b775ab8d2106",
+  "method": "direct",
+  "count": 10,
+  "rows": [
+    [
+      "p",
+      "今天，我们将 Agent Skills 捐赠给智能体 AI 基金会（AAIF）。这是一项为 AI 智能体提供专业知识和工作流程的开放标准。自我们于 2025 年 12 月发布这项标准以来，已有包括 ChatGPT、Cursor、GitHub Copilot 和 VS Code 在内的 70 多个智能体平台集成了 Agent Skills。"
+    ],
+    [
+      "h",
+      "以简洁的设计实现智能体互操作"
+    ],
+    [
+      "p",
+      "一项技能就是一个文件夹，其中包含一份教智能体处理特定任务或掌握特定领域知识的 SKILL.md 文件，以及所需的脚本或参考资料。我们在开发 Claude Code 的过程中设计了技能。Claude Code 能很好地处理通用知识工作，但常常缺少实际业务任务所需的流程知识。2025 年 10 月，我们推出技能后短短几周内，开发者就在 GitHub 上发布了数千项技能，还为 Codex、Cursor 和 OpenCode 编写了加载器。随后，我们用独立的 GitHub 组织和域名将 Agent Skills 作为开放标准发布，让任何智能体都能使用。迄今已有 100 万项技能发布，安装次数接近 2.8 亿。"
+    ],
+    [
+      "h",
+      "将 Agent Skills 捐赠给 AAIF"
+    ],
+    [
+      "p",
+      "我们致力于让 Agent Skills 保持开放，由社区推动，并对各供应商保持中立。今天，我们把这项标准捐赠给 Linux 基金会旗下的智能体 AI 基金会（AAIF）。去年，我们与 Block 和 OpenAI 共同创立了 AAIF，并向其捐赠了模型上下文协议（MCP）。今后，AAIF 将为这项标准提供中立的托管平台，确保社区对 Agent Skills 的发展方向有发言权。"
+    ],
+    [
+      "p",
+      "本次捐赠包括 Agent Skills 名称和标志、GitHub 组织，以及 agentskills.io 域名。即使不加入 AAIF，也可以继续使用这项标准或参与贡献。"
+    ],
+    [
+      "p",
+      "来自 Anthropic、Google、OpenAI 等公司的工程师将以个人身份维护标准，David Soria Parra 和 Mahesh Murag 担任首席维护者。"
+    ],
+    [
+      "h",
+      "下一步计划"
+    ],
+    [
+      "p",
+      "我们提议先制定一份路线图，涵盖按版本发布、正式的提案流程，以及供技能编写者和安装者参考的安全指南。和 MCP 一样，这个项目将继续优先考虑社区意见和决策透明度。你可以加入项目的 Discord，就拟议的规范变更提供反馈。"
+    ],
+    [
+      "p",
+      "感谢从一开始就用 Agent Skills 进行开发的开发者，也感谢将技能引入自家产品的团队。欢迎前往 agentskills.io 阅读规范，并在 GitHub 上参与讨论。"
+    ]
+  ]
+}
