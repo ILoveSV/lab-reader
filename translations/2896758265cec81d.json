@@ -1,0 +1,75 @@
+{
+  "id": "2896758265cec81d",
+  "method": "direct",
+  "count": 17,
+  "rows": [
+    [
+      "p",
+      "Atlassian 和 OpenAI 正在扩大合作，将 GPT‑6 系列的前沿模型引入 Atlassian 整个平台，驱动帮助团队规划、开发和交付工作的 AI 体验。结合两家公司的能力，双方共同的客户将能以更多方式搭配使用 Atlassian 产品和 OpenAI。"
+    ],
+    [
+      "p",
+      "根据新协议，OpenAI 前沿模型将为 Atlassian 平台和 Rovo 中的各类智能体提供支持。Rovo 将 OpenAI 的智能与 Atlassian 的 Teamwork Graph 结合起来。Teamwork Graph 是一个把人员、项目、文档和决策联系在一起的企业上下文层，能让 AI 深入理解一家公司的运作方式。"
+    ],
+    [
+      "p",
+      "此次合作扩展建立在双方始于 2023 年的合作基础上，恰逢 Atlassian 自身也在扩大 Codex 和 ChatGPT Enterprise 的使用。超过 3,000 名 Atlassian 开发者在终端、集成开发环境和代码审查流程中使用 Codex。通过以 Teamwork Graph 为基础的 Atlassian 插件，Codex 用户可以查阅相关工作项和技术文档，帮助开发者编写、测试和发布软件。"
+    ],
+    [
+      "p",
+      "随着 OpenAI 持续提升模型的能力、效率和性价比，这项协议让 Atlassian 可以更广泛地使用 OpenAI 最新的前沿模型，包括 GPT‑6 Astra 和 GPT‑5.6 系列。"
+    ],
+    [
+      "quote",
+      "“将 OpenAI 的前沿能力与 Atlassian 的 Teamwork Graph 结合，能让企业工作充分利用组织内部的背景信息。在我们建设开放平台的过程中，这次合作扩展给了客户一种顺畅的方式，让世界领先的模型可以直接依据他们的日常工作来发挥作用。”"
+    ],
+    [
+      "caption",
+      "——Atlassian AI 产品负责人 Jamil Valliani"
+    ],
+    [
+      "quote",
+      "“将 OpenAI 前沿模型与 Atlassian 结合，就能把强大的智能体能力汇聚到企业实际运营的情境中。通过合作，我们正让团队更容易从理解工作走到采取行动。”"
+    ],
+    [
+      "caption",
+      "——OpenAI API 产品负责人 Nikunj Handa"
+    ],
+    [
+      "p",
+      "随着合作扩大，OpenAI 将继续依靠 Jira 协助管理全公司的关键工作流程。两家公司希望共同将前沿智能引入企业已在使用的工具，让 AI 智能体自然地成为团队完成工作的一部分。"
+    ],
+    [
+      "h",
+      "把 OpenAI 模型与企业知识连接起来"
+    ],
+    [
+      "p",
+      "借助 OpenAI API，Atlassian 可以随着模型进步，直接把新的推理能力引入 Rovo，让客户在已经使用的工具里用上能力越来越强的 AI。"
+    ],
+    [
+      "p",
+      "例如，正在筹备产品发布的产品经理可以问 Rovo，团队进度是否符合计划。Rovo 可以借助 Teamwork Graph，关联 Jira 工单、Confluence 文档和相关讨论，找出工程阻碍，标记未按时完成的里程碑，提示哪些决策需要关注。OpenAI 模型帮助把这些信息转化为清晰的发布就绪评估和下一步行动建议，让团队少花时间拼凑信息，多花时间推动工作。"
+    ],
+    [
+      "p",
+      "合作范围也扩展到了 Atlassian 自有产品之外。借助适用于 ChatGPT 和 Codex 的 Atlassian 插件及 Teamwork Graph CLI 插件，客户可以把 ChatGPT 和 Codex 接入现有流程，让 AI 在相应权限范围内获取相关的项目信息、文档和开发背景。"
+    ],
+    [
+      "p",
+      "最近，Atlassian 推出了插件扩展（在新窗口中打开），能把 Jira 工作项、Confluence 内容和相关人员直接带进 ChatGPT 与 Codex 的提示词中。置顶的 Atlassian Home 还会展示分配给用户的工作、最近的 Loom 录屏、项目和 Bitbucket 拉取请求，帮助团队掌握相关背景并采取行动。"
+    ],
+    [
+      "h",
+      "迈向下一代 AI 辅助的团队协作"
+    ],
+    [
+      "p",
+      "两家公司正在探索与 Jira 更深入的集成，让团队更容易给 AI 智能体分配工作、跟踪进展、记录决策和审查结果。配合 Atlassian 衡量开发者生产率和工程绩效的平台 DX，这些能力可以帮助工程负责人衡量 AI 对开发速度、周期时长和开发者体验的影响，同时让人类掌握控制权。"
+    ],
+    [
+      "h",
+      "作者"
+    ]
+  ]
+}
