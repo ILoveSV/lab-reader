@@ -30,6 +30,7 @@ def status(item):
     skipped=sum(omitted(item['id'],n,t) for n,t in enumerate(v.get('blocks',[])))
     return dict(ready=ready,done=done,count=count,skipped=skipped)
 def body(id):
+    if index[id].get('listing'): return None
     raw=load(CACHE/'inputs'/(id+'.json'))
     v=manuscript(id)
     if not raw and not v:return None

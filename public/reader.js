@@ -23,7 +23,7 @@ const homeFilm={anthropic:['piloting-a-speed-limit','components-of-agent-memory'
 function stamp(d){const [y,m,day]=d.split('-');return y+'年'+Number(m)+'月'+Number(day)+'日'}
 const urlOf=r=>'#read/'+r.id;
 const getMeta=()=>new URLSearchParams(location.hash.split('?')[1]||'');
-const good=r=>r.ready?(r.skipped?'有删节':'已直译'):r.done?'翻译中':'待翻译';
+const good=r=>r.listing?'仅目录':r.ready?(r.skipped?'有删节':'已直译'):r.done?'翻译中':'待翻译';
 const status=r=>'<span class="state '+(r.ready&&!r.skipped?'ready':r.done?'part':'')+'">'+good(r)+'</span>';
 function orig(r){return '<a class="ext" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">英文原文 '+icon('out')+'</a>'+(r.zh?'<a class="ext" href="'+esc(r.zh)+'" target="_blank" rel="noopener noreferrer">官方中文页 '+icon('out')+'</a>':'')}
 function tip(message){$('#toast').textContent=message;$('#toast').classList.add('on');clearTimeout(tip.timer);tip.timer=setTimeout(()=>$('#toast').classList.remove('on'),2100)}
@@ -110,8 +110,8 @@ async function article(r,t){
  document.title=r.title+' · '+labels[r.site];
  const head='<a class="back" href="#'+r.site+'" data-back>'+icon('back')+labels[r.site]+'</a><div class="readerHead"><div class="eyebrow">'+esc(r.topic)+'<span>／</span>'+stamp(r.date)+'</div><h1>'+esc(r.title)+'</h1><div class="credits">'+status(r)+'<span>约 '+r.mins+' 分钟</span>'+orig(r)+'</div></div>';
  mode=r.done?'zh':'pending';
- $('#main').innerHTML='<div class="wrap reader">'+head+'<div class="columns"><aside id="chapters"></aside><article><div id="toolbar"></div>'+(r.skipped?'<p class="note">本篇有 '+r.skipped+' 个段落未译，已在原位置标出。</p>':'')+(r.short?'<p class="note">原页文字较短，演示、附件或完整报告请在原站查看。</p>':'')+(!r.done?'<div class="notice">这篇还在直译队列中。'+(r.zh?'<a href="'+esc(r.zh)+'" target="_blank" rel="noopener noreferrer">查看官方中文页 ↗</a>':'')+' <a href="#'+active+'?view=ready">先读已完成的译文 →</a></div>':'')+'<div id="copy"></div><div class="end"><span>来源 · '+labels[r.site]+'</span>'+orig(r)+'</div></article></div>'+(next.length?'<div class="related"><h2>继续阅读</h2>'+next.map(x=>row(x)).join('')+'</div>':'')+'</div>';
- if(doc)renderText(r);else $('#copy').innerHTML='<p>本机尚未导入这篇文章的原稿。请通过上方链接阅读。</p>';
+ $('#main').innerHTML='<div class="wrap reader">'+head+'<div class="columns"><aside id="chapters"></aside><article><div id="toolbar"></div>'+(r.skipped?'<p class="note">本篇有 '+r.skipped+' 个段落未译，已在原位置标出。</p>':'')+(r.short?'<p class="note">原页文字较短，演示、附件或完整报告请在原站查看。</p>':'')+(r.listing?'':!r.done?'<div class="notice">这篇还在直译队列中。'+(r.zh?'<a href="'+esc(r.zh)+'" target="_blank" rel="noopener noreferrer">查看官方中文页 ↗</a>':'')+' <a href="#'+active+'?view=ready">先读已完成的译文 →</a></div>':'')+'<div id="copy"></div><div class="end"><span>来源 · '+labels[r.site]+'</span>'+orig(r)+'</div></article></div>'+(next.length?'<div class="related"><h2>继续阅读</h2>'+next.map(x=>row(x)).join('')+'</div>':'')+'</div>';
+ if(doc)renderText(r);else if(r.listing)$('#copy').innerHTML='<p>此篇仅列出标题和原始网址，不提供密码学弱点研究的技术正文。</p>';else $('#copy').innerHTML='<p>本机尚未导入这篇文章的原稿。请通过上方链接阅读。</p>';
  scrollTo(0,0);
  if(places[r.id]>0&&doc&&places[r.id]<r.done){
   const btn=document.createElement('button');btn.className='resume';btn.dataset.jump=places[r.id];btn.textContent='接着上次读到的地方 ↓';$('.readerHead').append(btn)
