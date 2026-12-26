@@ -20,7 +20,7 @@ def img(src,url=''):
     if urlsplit(src).hostname in HOSTS[:2]:src=re.sub(r'([?&]w=)\d+',r'\g<1>1280',src)
     return src
 def image_tag(tag,url=''):
-    return img(tag.get('src','') or tag.get('poster',''),url) if tag else ''
+    return img(tag.get('poster','') or tag.get('src',''),url) if tag else ''
 def word(soup,box):
     paths=[t.get('d','') for t in soup.select('header svg[viewbox="'+box+'"] path')]
     assert paths and all(re.fullmatch(r'[A-Za-z0-9\.,\s+-]+',p) for p in paths)
@@ -87,6 +87,9 @@ def build():
         top=s.select_one('meta[property="og:image"]')
         og=img(top.get('content',''),r['url']) if top else ''
         if og:info['social']=og
+        if r['slug'] in ('conjectures','claude-opus-5-6-and-sonnet-5-6','claude-fable-and-mythos-5-2','claude-mythos-and-fable-5-1','animating-worlds'):
+            poster=image_tag(s.select_one('main video[poster]'),r['url'])
+            if poster:info['poster']=poster
         root=s.select_one('d-article') or s.article or s.main or s.body
         if 'institute.anthropic.com/your-thoughts' in r['url'] or 'deploymentsafety.openai.com' in r['url']:root=s.main or root
         if r['site']=='openai':
@@ -114,7 +117,7 @@ def build():
         for bad in root.select('script,style,nav,aside,footer,noscript,svg,button,form,[aria-hidden="true"],.section-authors,.byline,d-citation,[role="navigation"],[class*="_ConstellationPanelSlot"],[class*="_Accordion"]'):
             bad.decompose()
         lines=read(WORK/'inputs'/(id+'.json'),{}).get('blocks',[])
-        pos=0;figs=[];seen=set();levels={};links={}
+        pos=0;figs=[];seen=set();levels={};links={};notes={};refs={};captions={};accent={}
         for t in root.select('img,video[poster],h2,h3,h4,h5,h6,p,li,pre,tr,figcaption,blockquote,dt,dd'):
             if t.name in ('img','video'):
                 if t.find_parent(['header','a','pre','tr','nav','button','footer','film-tile-media']):continue
@@ -135,10 +138,29 @@ def build():
             for n in range(pos,min(len(lines),pos+6)):
                 if txt==lines[n][1]:
                     if t.name in ('h3','h4','h5','h6'):levels[n]=int(t.name[1])
+                    if txt in ('Authors','Author') and t.name in ('h2','h3','h4'):info['authorAt']=n
+                    if txt=='Footnotes' and t.name in ('h2','h3','h4'):info['notesAt']=n
+                    if t.name=='figcaption':
+                        fig=re.search(r'Figure (\d+)',t.get('style',''))
+                        if fig:captions[n]=int(fig[1])
+                    if t.name in ('p','li'):
+                        for a in t.select('sup a[href],a[role=doc-noteref]'):
+                            num=re.fullmatch(r'#(?:footnote-|citation-bottom-)(\d+)',a['href'])
+                            if num:refs.setdefault(n,[]).append(int(num[1]))
+                    if t.name=='p' and t.strong and len(plain(t.strong))>4 and plain(t.strong)==txt:accent[n]='bold'
                     dests=list(dict.fromkeys(linkid(a,r['site']) for a in t.select('a[href]') if a['href'].startswith(('/','https://openai.com/','https://www.anthropic.com/'))))
                     targets=[v for v in dests if v and v!=id and v in out]
                     if targets:links[n]=targets[:3]
                     pos=n+1;break
+        if 'notesAt' in info:
+            start=info['notesAt']+1
+            for n in range(start,len(lines)):
+                if lines[n][0]=='h':break
+                notes[n-start+1]=n
+            if notes:info['notes']=notes
+        if refs:info['refs']=refs
+        if captions:info['captions']=captions
+        if accent:info['accent']=accent
         if levels:info['levels']=levels
         if links:info['links']=links
         if figs:info['figures']=figs

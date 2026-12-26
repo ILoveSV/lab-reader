@@ -142,9 +142,45 @@ function tablestr(txt,first){
  const cells=txt.split(/\s*[|｜]\s*/);
  return cells.map((c,i)=>`<${first?'th':'td'}>${esc(c)}</${first?'th':'td'}>`).join('')
 }
+function addenda(types){
+ if(!doc?.extras?.length)return '';
+ return doc.extras.filter(([k])=>types.includes(k)).map(([k,t,e])=>{
+  const value=mode==='en'&&e?e:t;
+  const english=mode==='both'&&e&&e!==t?'<p class="parallel" lang="en">'+esc(e)+'</p>':'';
+  if(k==='action')return '<span class="inactive" aria-disabled="true">'+esc(value)+'</span>';
+  const tag=k==='title'?'h3':'div';
+  return `<${tag} class="sup-${k}">${esc(value)}${english}</${tag}>`
+ }).join('')
+}
+function references(value,n,data){
+ let text=esc(value);
+ for(const num of data.refs?.[n]||[]){
+  const dest=data.notes?.[num];if(!dest)continue;
+  const marker=`<sup><a href="#para${dest}" data-jump="${dest}" aria-label="脚注 ${num}">${num}</a></sup>`;
+  const raised=String(num).split('').map(c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[Number(c)]).join('');
+  if(text.includes(raised))text=text.replace(raised,marker);
+  else if(text.includes('['+num+']'))text=text.replace('['+num+']',marker);
+  else if(text.includes('〔'+num+'〕'))text=text.replace('〔'+num+'〕',marker);
+  else{
+   const re=new RegExp('([。？！.!?])'+num+'(?=\\s|$)');
+   if(re.test(text))text=text.replace(re,'$1'+marker);else text+=marker
+  }
+ }
+ return text
+}
 function renderText(r){
  const data=info(r),en=mode==='en',shown=en?doc.blocks:doc.blocks.slice(0,doc.done);
  const toc=[],content=[],figs={};
+ const full=isSpecial(r);
+ const intro=addenda(['intro']);
+ const deck=addenda(['subhead']);
+ const credit=addenda(['credit','title']);
+ const by=addenda(['byline']);
+ const actions=addenda(['action']);
+ if($('#supHeader'))$('#supHeader').innerHTML=(full==='mountain'?'':deck)+by+(actions?'<div class="actions">'+actions+'</div>':'');
+ if($('#mountainIntro'))$('#mountainIntro').innerHTML=deck;
+ if($('#introText'))$('#introText').innerHTML=intro;
+ const foot=Object.fromEntries(Object.entries(data.notes||{}).map(([n,i])=>[i,n]));
  if(!r.skipped&&r.ready&&!r.listing){
   for(const [n,u,ratio] of data.figures||[]){
     if(n>shown.length)continue;
@@ -159,8 +195,10 @@ function renderText(r){
   if(table&&(kind!=='tr'||figs[i])){content.push('</tbody></table></div>');table=false}
   content.push(figures(i));
   const twin=mode==='both'&&ch!==original&&original?`<p lang="en" class="parallel">${esc(original)}</p>`:'';
-  if(i===0&&data.deck&&$('#subtitle')){
-    $('#subtitle').innerHTML=`<div class="piece ${data.deck}" id="para0">${esc(val)}${twin}</div>`;
+  if(full==='mountain'&&i<3)continue;
+  if(full==='world'&&i===0&&$('#filmLine')){$('#filmLine').innerHTML=esc(val)+twin;continue}
+  if(((i===0&&data.deck)||(full==='world'&&i===1)||(r.slug==='how-we-built-intelligent-ui'&&i===6))&&$('#subtitle')){
+    $('#subtitle').innerHTML=`<div class="piece ${data.deck||'by'}" id="para0">${esc(val)}${twin}</div>`;
     continue
   }
   const id='para'+i;
@@ -174,11 +212,19 @@ function renderText(r){
   const tag={h:'h'+level,li:'p',code:'pre',quote:'blockquote',caption:'small'}[kind]||'p';
   if(kind==='h'&&val.length<150)toc.push(`<a data-jump="${i}" href="#${id}" class="level${level}">${esc(val)}</a>`);
   const metric=kind==='p'&&original.length<32&&/^[+−~<>≈$]?\d[\d,.–~+xKMB%×\s$]*$/i.test(original);
+  const noteNum=foot[i];
+  const origin=noteNum&&Object.keys(data.refs||{}).find(p=>data.refs[p].includes(Number(noteNum)));
+  const back=origin?` <a href="#para${origin}" data-jump="${origin}" aria-label="返回脚注出处">↩</a>`:'';
+  const cap=data.captions?.[i];
+  const prefix=cap&&!/^(?:图|Figure)/.test(val)?`<b>${en?'Figure ':'图 '}${cap}　</b>`:'';
   const links=(data.links?.[i]||[]).map(key=>idx.get(key)).filter(Boolean).map(x=>`<a class="inlineLink" href="${urlOf(x)}" title="${esc(x.title)}" aria-label="${esc(x.title)}">${icon('share',15)}</a>`).join('');
-  content.push(`<div class="piece ${metric?'metric':kind}" id="${id}"><${tag}>${esc(val)}${links}</${tag}>${twin}</div>`)
+  const label=noteNum&&!/^0?\d+/.test(val)?'<span class="noteNo">'+noteNum+'</span>':'';
+  const author=i===data.authorAt&&doc.author?'<p class="authorname">'+esc(doc.author)+'</p>':'';
+  content.push(`<div class="piece ${noteNum?'footnote':metric?'metric':kind} ${data.accent?.[i]||''} ${i===data.authorAt?'authorsection':''}" id="${id}"><${tag}>${label}${prefix}${references(val,i,data)}${links}${back}</${tag}>${twin}${author}</div>`)
  }
  if(table)content.push('</tbody></table></div>');
  content.push(figures(shown.length));
+ if(credit&&(r.ready||en))content.push('<section class="credits">'+credit+'</section>');
  if(!r.ready&&!en){
   content.push(`<div class="notice">${r.done?'已经译到第 '+r.done+' 段，共 '+r.count+' 段。':'这篇还在翻译队列中。'} ${doc.english?'<button data-mode="en">展开英文原文</button>':''} <a href="#${active}?view=ready">先读已完成的译文 →</a></div>`)
  }
@@ -187,19 +233,27 @@ function renderText(r){
  $('#copy').lang=en?'en':'zh-Hans';
  $('#copy').style.fontSize=((usingA()?18:16)+fontDelta)+'px';
  $('#copy').innerHTML=content.join('');
- $('.readerHead h1').textContent=en?r.en:r.title;
+ if(!full||full==='mountain'||full==='world')$('.readerHead h1').textContent=en?r.en:r.title;
  $('#toolsToggle').setAttribute('aria-label','阅读设置，'+good(r))
 }
+function isSpecial(r){
+ return ({'claude-opus-5-6-and-sonnet-5-6':'launch','conjectures':'leaf','scaling-agents':'mountain','animating-worlds':'world'})[r.slug]||''
+}
 function articleHeader(r){
- const data=info(r),a=usingA();
+ const data=info(r),a=usingA(),special=isSpecial(r);
+ const down='<button class="skipper" data-skip aria-label="跳到正文">↓</button>';
+ if(special==='mountain')return `<section class="story mountain readerHead"><div class="summit"><time>${stamp(r.date)}</time><h1>${esc(r.title)}</h1><div id="mountainIntro"></div></div>${down}</section>`;
+ if(special==='launch')return `<section class="story launch readerHead"><h1><span>Claude<br>Opus 5.6</span><span>Claude<br>Sonnet 5.6</span></h1>${down}</section>`;
+ if(special==='leaf')return `<section class="story leaf readerHead">${picture(data.poster,'','leafArt',true)}<h1>Claude<br>Conjectures</h1>${down}</section>`;
+ const film=special==='world'?`<section class="story world"><div id="filmLine">${esc(r.title)}</div>${down}</section>`:'';
  if(!a){
   const topics=data.topics?.map(t=>cats[t]).filter(Boolean)||[];
-  return `<div class="readerHead"><div class="datestamp"><time>${stamp(r.date)}</time>${(topics.length?topics:[r.topic]).map(t=>'<span>'+esc(t)+'</span>').join('')}</div><h1>${esc(r.title)}</h1><div id="subtitle"></div></div>`
+  return `${film}<div class="readerHead"><div class="datestamp"><time>${stamp(r.date)}</time>${(topics.length?topics:[r.topic]).map(t=>'<span>'+esc(t)+'</span>').join('')}</div><h1>${esc(r.title)}</h1><div id="subtitle"></div><div id="supHeader"></div></div>`
  }
  const topics=(data.topics||[]).filter(t=>pages.topics[t]);
  const details=`<aside class="facts"><div><b>发布于</b><time>${stamp(r.date)}</time></div><div><b>${r.url.includes('/news/')?'分类':'团队'}</b><a href="#anthropic?topic=${encodeURIComponent(r.topic)}">${esc(r.topic)}</a></div>${topics.length?'<div><b>主题</b><div>'+topics.map(t=>`<a href="#anthropic?subject=${encodeURIComponent(t)}">${esc(pages.topics[t])}</a>`).join('')+'</div></div>':''}</aside>`;
  const hero=data.hero||(!data.layout&&['conjectures','claude-opus-5-6-and-sonnet-5-6','scaling-agents','claude-fable-and-mythos-5-2'].includes(r.slug)?data.cover:'');
- return `<div class="readerHead"><h1>${esc(r.title)}</h1></div><div class="articleIntro ${hero?'':'textonly'}">${hero?picture(hero,'','wide',true):''}${details}</div>`
+ return `<div class="readerHead"><h1>${esc(r.title)}</h1><div id="supHeader"></div></div><div class="articleIntro ${hero?'':'textonly'}">${hero?picture(hero,'','wide',true):''}${details}</div>`
 }
 async function article(r,version){
  doc=null;
@@ -218,7 +272,7 @@ async function article(r,version){
  <button data-share>${icon('share',17)} 分享</button></div>
  <aside id="chapters"></aside>
  ${r.skipped?'<p class="notice">本篇有 '+r.skipped+' 段涉及删节，文中已逐处标记。</p>':''}
- <div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div></article>
+ <div id="introText"></div><div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div></article>
  ${next.length?'<section class="related"><h2>继续阅读</h2><div class="tiles">'+next.map(tile).join('')+'</div></section>':''}</div>`;
  if(doc)renderText(r);
  else{$('#toolbar').innerHTML=controls(r);$('#copy').innerHTML='<p class="notice">'+(r.listing?'本页只收录标题和原始网址。':'本机尚未导入这篇的正文。')+'</p>'}
@@ -232,6 +286,8 @@ async function route(){
  const version=++seq,[kind,id]=location.hash.slice(1).split('?')[0].split('/');
  current=kind==='read'&&idx.has(id)?id:'';
  active=current?idx.get(id).site:labels[kind]?kind:active;
+ document.documentElement.classList.remove('pastIntro');
+ document.documentElement.dataset.scene=current?isSpecial(idx.get(current)):'';
  $('#progress').style.width='0';screen=track=0;bar();
  if(current){await article(idx.get(current),version)}
  else if(kind==='about')about();
@@ -287,6 +343,7 @@ document.addEventListener('click',async e=>{
   tip(saved.includes(id)?'已收藏':'已取消收藏')
  }else if('search'in d)showFind();
  else if('share'in d){try{await navigator.clipboard.writeText(location.href);tip('本机阅读链接已复制')}catch{tip('可以复制浏览器地址栏中的本地链接')}}
+ else if('skip'in d)$('.paper')?.scrollIntoView({behavior:'smooth'});
  else if(d.more)change('n',d.more);
  else if(d.layout)change('layout',d.layout);
  else if('order'in d)change('order',d.order);
@@ -315,6 +372,7 @@ document.addEventListener('input',e=>{
  change('keyword',val);$('#localq').focus({preventScroll:true});$('#localq').setSelectionRange(at,at)
 });
 window.addEventListener('scroll',()=>{
+ document.documentElement.classList.toggle('pastIntro',scrollY>innerHeight-88);
  if(!current||!$('#copy'))return;
  $('#progress').style.width=Math.min(100,100*scrollY/Math.max(1,$('#copy').getBoundingClientRect().bottom+scrollY-innerHeight))+'%';
  clearTimeout(route.timer);const id=current;route.timer=setTimeout(()=>{

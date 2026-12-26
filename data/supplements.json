@@ -1,0 +1,1869 @@
+{
+  "3469fb61857b62c2": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "6528078b804e8acf",
+        "为了表达自己的观点，我用第一人称写了这篇博文。不过从头到尾，这项工作都是整个团队一起完成的。"
+      ],
+      [
+        "credit",
+        "b3687cc8e0c1acdb",
+        "这个项目由数学家和 Anthropic 研究人员合作完成，Shayne Longpre 和我共同牵头。我负责项目的数学方向，挑选有里程碑意义的定理，设定每一定义、命题和证明必须达到的标准，并全程以专家身份审核这个库。Agnes Beaudry 和 Nima Afkhami-Jeddi 为工具的使用提供专业指导，共同设计了支撑项目推进的评分与验证基础设施。Shayne Longpre 和 Tianyi Peng 负责 Anthropic 一侧的工程工作，设计并运行编写这个库的大规模智能体系统，针对数学家提供的机械检查和审计要求优化系统，审核 Lean 代码的生成流程，并在从评分基础设施到库的内外部审核各个环节，对输出进行错误分析。"
+      ],
+      [
+        "credit",
+        "1627f25a12a1df81",
+        "感谢纯粹与应用数学研究所以及与我一起参加“量子拓扑、特征簇与低维几何”项目的各位同仁。在我开展这项工作时，你们提供了世界一流、极富启发性的研究环境。总是埋头对着笔记本电脑，到了 12 月又玩起了失踪，我向各位道歉。我也要感谢 Xander Balwit、Joshua Batson、Tom Chivers、Jacob Austin、Alya Abbott 和 Siddharth Mishra-Sharma 对本文提出的编辑意见。利益关系披露：David Jordan 于 2026 年 7 月至 12 月担任 Anthropic 的有偿顾问。他现为从事对齐研究的非营利组织 Resolution 的研究科学家，同时保留在爱丁堡大学的教职。项目期间，Agnes Beaudry 和 Nima Afkhami-Jeddi 也以合同人员身份为 Anthropic 工作。"
+      ]
+    ]
+  },
+  "4fab33da78714cc2": {
+    "author": "OpenAI"
+  },
+  "6502fab165bc9cf8": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "dc5f558d431320c0",
+        "感谢我的合作者 Joshua Benabou（纽约大学西蒙斯青年研究员）、Joshua Foster（威斯康星大学教授）和 Orion Ning（加州大学伯克利分校研究生）为上述科学研究所做的工作。尤其要感谢牵头 CAL-Pathfinder 项目的伯克利实验物理学教授 Chiara Salemi，以及 CAL-Pathfinder 整个实验合作组。他们正在做一件我和 Claude 都做不到的事，亲手把实验装置建起来。我还要感谢 Xander Balwit、Juliana Cherston、Caitlin Love 和 Siddharth Mishra-Sharma 提出的编辑意见。利益关系披露：本文作者 Ben Safdi 将于 2027 年 1 月开始以合同人员身份与 Anthropic 合作。"
+      ]
+    ]
+  },
+  "bcb138e2775990be": {
+    "author": "OpenAI"
+  },
+  "f0d10c2831494cc6": {
+    "author": "OpenAI"
+  },
+  "2c3b122ae57e3ceb": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "de10b4788575911b",
+        "Jun Shern Chan, Francesco Mosconi"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "6eea3323fc555fa8",
+        "Jun Shern Chan 和 Francesco Mosconi 与 Anthropic 的同事们一道牵头开展了这项工作。Charles Yang 提供方向指导。Jake Eaton 提供编辑支持，Adam Farina 负责对外沟通。Brian Calvert、Ellie Lan、Jake Marcus 和 Rachel Wonnacott 提供了数据和实例。Sujay Jayakar 为形式化验证部分的讨论提出了意见。Monika Tuchowska 制作图表，Ryan Carl 创作封面，Kim Withee 负责协调。Jim Baker、Arthur Conmy、Milo Cress、Danny Hernandez、Vilas Jagannath、Holden Karnofsky、Dave Orr、Ethan Perez、Sara Price、Szymon Sacher、Akila Srinivasan、John Welsh 和 Heather Whitney 提供了反馈。"
+      ]
+    ]
+  },
+  "446ffdd3202a17c5": {
+    "author": "OpenAI"
+  },
+  "7686e777aa8296aa": {
+    "author": "OpenAI"
+  },
+  "7bcfd617ed679f32": {
+    "author": "OpenAI"
+  },
+  "88243b2551bd3a7b": {
+    "author": "Andrew Chen, Ethan Kay",
+    "extra": [
+      [
+        "subhead",
+        "befbe784eee23ade",
+        "新的回复系统让 ChatGPT 能以更丰富的视觉形式传达信息，为每个答案构建合适的界面。"
+      ]
+    ]
+  },
+  "59a3bc9939b05d6b": {
+    "author": "OpenAI"
+  },
+  "d83a856607b58afd": {
+    "author": "OpenAI"
+  },
+  "5bd559d3620895a8": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "30bc467cf00aa228": {
+    "author": "OpenAI"
+  },
+  "87588e29dd0215bb": {
+    "author": "OpenAI"
+  },
+  "aa3f083048a4981c": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "f22ba9d60f3c9b8e",
+        "Tamara Alrwais, Fayaz Ashraf, Mike Birkey, Keir Bradwell, Tess Cotter, Adam Farina, Rina Friedberg, Lindsay Harris, Johannes Hermle, Rebecca Hiscott, Hanah Ho, Mo Julapalli, Aisling Keenan, Devin Kuokka, Nathan Louie, Kelsey Nanan, Kerry Persen, Ashesh Rambachan, Ankur Rathi, Szymon Sacher, Nate Sann, David Saunders, Rita Sokolova, Jerome Swannack, Nadav Tadelis, Heather Whitney, Nathan Wilmers, Kim Withee, Jack Clark."
+      ]
+    ]
+  },
+  "4e15380ee7ce05b5": {
+    "author": "Hemanth Asirvatham, Elliott Mokski"
+  },
+  "e86aae62215a24bc": {
+    "author": "Dave Aitel"
+  },
+  "297804c941d40c1c": {
+    "author": "OpenAI"
+  },
+  "0bd92d5ec1998d78": {
+    "extra": [
+      [
+        "subhead",
+        "eacc7b06fedfbf6a",
+        "观察智能体工作八个月，让我们对 AI 在科学研究中的未来有了哪些认识？"
+      ],
+      [
+        "intro",
+        "f61112ff7ae0ac65",
+        "在历史上的大部分时期，科学家为未知世界绘制地图的速度，取决于他们亲身探索的速度。"
+      ],
+      [
+        "intro",
+        "8e4cfad8a8ba0cde",
+        "聊天机器人这类早期 AI 系统能帮上一点忙，一次帮着走一步。"
+      ],
+      [
+        "intro",
+        "d8575c5236d1f50e",
+        "如今，我们可以和一支支 AI 智能体团队合作，实现大得多的目标。"
+      ],
+      [
+        "intro",
+        "18b70efa2c24e485",
+        "智能体可以同时尝试许多条路。很多路走不通，但智能体团队每试一次都能有所收获。"
+      ],
+      [
+        "intro",
+        "34d9250362706af5",
+        "一旦某个团队走通了一条路，研究人员就可以循着这条路，找出接下来值得问的新问题。"
+      ],
+      [
+        "intro",
+        "07637bdbc6738cee",
+        "我们认为，研究人员将开始在广泛得多的领域里指挥更多支智能体团队。"
+      ],
+      [
+        "intro",
+        "1bfa0e691ed02644",
+        "这或许能帮他们以远超以往的速度，为未知世界绘出地图。"
+      ]
+    ]
+  },
+  "974ad9b2839a5e5f": {
+    "author": "OpenAI"
+  },
+  "db0dc8bb8f489155": {
+    "author": "OpenAI"
+  },
+  "062ab09e0119b326": {
+    "author": "Kai Chen, OpenAI"
+  },
+  "07658956d3a44794": {
+    "author": "Dean Ball"
+  },
+  "c530ccf1893932c2": {
+    "author": "OpenAI"
+  },
+  "41662e5aecd5b067": {
+    "author": "OpenAI"
+  },
+  "cf030aa2cfc26279": {
+    "author": "OpenAI"
+  },
+  "4009cd96dd729370": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "8bf41e859b409487",
+        "阅读预印本"
+      ]
+    ]
+  },
+  "cb335a570ca5c6d2": {
+    "author": "OpenAI"
+  },
+  "42e3253ec9e531e3": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "4105ca7a201fba52",
+        "本文由 Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain 和 Deep Ganguli 撰写。"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "63058da4ab2f5f3c",
+        "我们也感谢 Matt Botvinick、Keir Bradwell、Jack Clark、Adam Farina、Sofia Feld、Daniel Ford、Hanah Ho、Andrew Koh、Kerry Persen、Heather Whitney、Blake Wilson 和 Charles Yang 作出的贡献。"
+      ]
+    ]
+  },
+  "c8d864f0a976d222": {
+    "extra": [
+      [
+        "byline",
+        "e10db2cf469fb1cc",
+        "Jacob Goldman-Wetzler * , Eric Easley * , Grace L * , Neil Rathi *"
+      ],
+      [
+        "byline",
+        "2acad72b304406e8",
+        "Matthew Jagielski * , Yijin Hua * , Jonathan Hayase * , Aditya Singh *"
+      ],
+      [
+        "byline",
+        "c98abd59fb8107d0",
+        "Monty Evans , Wes Gurnee , Harish Kamath , Daryl S , Thomas Steinke , Adam Jermyn , Zihan Wang"
+      ],
+      [
+        "byline",
+        "36e40228f4f50aba",
+        "Arthur Conmy * , Nina Panickssery *"
+      ],
+      [
+        "byline",
+        "2ca8e6164d0816e5",
+        "* 核心贡献者"
+      ]
+    ]
+  },
+  "9aaa3714ce73d712": {
+    "author": "OpenAI"
+  },
+  "8e6b1c07d0ac437b": {
+    "author": "OpenAI"
+  },
+  "d07834eb3d561c92": {
+    "extra": [
+      [
+        "action",
+        "38f569a757439729",
+        "阅读报告"
+      ]
+    ]
+  },
+  "0f2d1c782b0ce8d4": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "801aeb64de700787",
+        "感谢 Jo Bovy 提供有益的建议，和我一起讨论。这次搜寻之所以得以开展，要归功于 TESS、Pan-STARRS1、兹威基瞬变源观测设施（ZTF）、昴星团望远镜的超广角主焦相机，以及艾萨克·牛顿望远镜银道面巡天背后的各个团队，他们将观测数据公之于众。我通过 MAST 和美国国家航空航天局与红外处理和分析中心共建的红外科学档案库（NASA/IPAC）检索 TESS、Pan-STARRS1 和 ZTF 数据。加拿大天文数据中心帮助我找到了昴星团望远镜和艾萨克·牛顿望远镜的观测资料，我通过 HSC Legacy Archive 和 IGAPS 访问了这些数据。还要感谢 Caitlin Love、Xander Balwit、Brice Menard 和 Siddharth Mishra-Sharma 对本文的编辑帮助。"
+      ]
+    ]
+  },
+  "ed1489c8631c87b3": {
+    "author": "OpenAI"
+  },
+  "9d9823e93f22dcd6": {
+    "author": "OpenAI"
+  },
+  "a394222af432e9a5": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "ff3c9a96b346c543",
+        "感谢 Drew Bent、Andy Braden、Julia Dallos、Sid Doshi、Jake Eaton、Adam Farina、Lindsay Harris、Johannes Hermle、Stephen Lee、Rads Mehta、Jared Mueller、Kerry Persen、Frances Pye、David Saunders、Carolyn Stein、Monika Tuchowska、Alec White、Blake Wilson、Kim Withee 和 Peter McCrory 为这项研究提供意见和帮助。"
+      ]
+    ]
+  },
+  "4f74d0be62886077": {
+    "author": "OpenAI"
+  },
+  "7dd96501f27b5a89": {
+    "author": "OpenAI"
+  },
+  "945434b71ed25cba": {
+    "author": "OpenAI"
+  },
+  "8010028bca7526e4": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "7ea3c43047fc1b86",
+        "Saffron Huang*, Jerry Hong*, Jane Leibrock, Mo Julapalli, Thomas Millar, Jake Eaton, Chelsea Larsson, Kunal Handa, Chloe Lubinski, Ryn Linthicum, Adam Farina, Miranda Zhang, Monika Tuchowska, Deep Ganguli, Michael Stern"
+      ],
+      [
+        "credit",
+        "f97f23db76d58e25",
+        "* 同等贡献"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "a1ea17160e099197",
+        "Saffron Huang 和 Jerry Hong 共同领导了这个项目。Jerry Hong 和 Jane Leibrock 设计了问卷与访谈，Saffron Huang 和 Jerry Hong 设计了纵向分析。数据由 Saffron Huang 和 Jerry Hong 分析。这篇博文由 Saffron Huang 撰写，Jake Eaton 提供编辑支持。Mo Julapalli 和 Thomas Millar 协助开展研究的工程开发和具体实施。Chelsea Larsson 和 Kunal Handa 参与研究设计。Chloe Lubinski 和 Ryn Linthicum 梳理了值得关注的领域，为后来确定调查指标提供了依据。Adam Farina 负责对外沟通。Miranda Zhang 协助运营。Jerry Hong 和 Monika Tuchowska 设计了图表。Deep Ganguli 和 Michael Stern 为项目提供建议和支持。"
+      ],
+      [
+        "credit",
+        "674d625e21214f9b",
+        "Suzanne Wang 和 Miles McCain 协助搭建了开展分析所需的基础设施。Heather Whitney、Ankur Rathi、Aisling Keenan、Lindsay Harris、Katie Kennedy 和 David Saunders 提供了法律和隐私方面的指导。此外，感谢 Ruth Appel、Ishita Dasgupta、Alex Foss、Jenn Guadagno、Esther Howe、Matt Kearney、Sarah Pollack、Szymon Sacher 和整个社会影响团队提供的有益想法、讨论、反馈和支持。"
+      ],
+      [
+        "credit",
+        "76fe7ca0be7f89dc",
+        "我们还感谢 Nathanael Fast（南加州大学）、Matt Killingsworth（宾夕法尼亚大学）、Tim Lomas（哈佛大学）和 Jacqueline Nesi（布朗大学）提出意见并参与讨论。"
+      ],
+      [
+        "credit",
+        "4474740593afe9e2",
+        "这项工作离不开 Anthropic 每一位同事的贡献。"
+      ]
+    ]
+  },
+  "b29cd02dde08de01": {
+    "author": "Elliott Mokski, Suproteem Sarkar"
+  },
+  "5bd1befd09e03063": {
+    "author": "OpenAI"
+  },
+  "02aec8b53abe4b23": {
+    "author": "OpenAI"
+  },
+  "0578a492dd719d53": {
+    "author": "OpenAI"
+  },
+  "ed36a6f663ddfbb0": {
+    "author": "OpenAI"
+  },
+  "a435f3dde9cf1dba": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "69fbec9981f84b43": {
+    "extra": [
+      [
+        "credit",
+        "b1d45db89eb5beeb",
+        "本文由 Lance Martin、Jake Eaton、Arvin Aminpour、Emma Webb、Bharat Mediratta 和 Ravi Trivedi 撰写，Caitlin Love 提供编辑指导和反馈。"
+      ],
+      [
+        "credit",
+        "3318205004536fe5",
+        "在这里查阅我们的 Messages API 文档。"
+      ]
+    ]
+  },
+  "ac2f786b30f6d457": {
+    "author": "OpenAI"
+  },
+  "7758c04a629331bf": {
+    "author": "OpenAI"
+  },
+  "7e14b56be6744308": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "36fb5b1c7a9ff4c8": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "ab5f06526b3f9b37",
+        "感谢各位 Anthropic 客户抽出时间，坦诚地与我们交流他们如何把 AI 用到实际工作中。感谢 Kia Amiri、Scott Booth、Keir Bradwell、Yena Cho、Brian Clarke、Eleanor Dorfman、Adam Farina、Rebecca Hiscott、Hanah Ho、Tyler Kivley、Caitlin Love、Kerry Persen、Celeste Ridlen、Szymon Sacher、David Saunders、Carolyn Stein、Monika Tuchowska、Scott White、Heather Whitney 和 Kim Withee 提供了非常有益的意见和帮助。感谢 Nanita Balagopal、Craig Barry、Alyssa Bonadies、Carolyn Briggs、Travis Bryant、Emily Cole、Tania Ehrsam、Maddie Field、Emily Gray、Bets Hudson、Don Hutchinson、Kelly Kevin、Bill Kolman、Kelly Loftus、Brian Malconian、Katie McNamara、Cope Ono、Camy Pearson、Dartagnan Phan、Naresh Pillay、Meghana Reddy、Conrad Sager、Gurneev Sareen、Lucy Stebbins、Chase Taylor、Michael Taylor、Drew Visconti、Josh Walden 和 Robby Weitzman 协助促成访谈。"
+      ]
+    ]
+  },
+  "b0689cf87ab570a4": {
+    "author": "OpenAI"
+  },
+  "1a10f1676d46fc01": {
+    "author": "Jakub Pachocki"
+  },
+  "c1a2af93db54bfcf": {
+    "author": "OpenAI"
+  },
+  "9342dbf934e428aa": {
+    "author": "Okay Zed, Cyrus Forbes"
+  },
+  "a890a236270cc5e3": {
+    "author": "OpenAI"
+  },
+  "184d931227f2504d": {
+    "author": "Dean Ball"
+  },
+  "58da586369f33999": {
+    "author": "OpenAI"
+  },
+  "67952d9a918d2536": {
+    "author": "OpenAI"
+  },
+  "99be0c0a7e074380": {
+    "author": "OpenAI"
+  },
+  "68ddb817fe4001c0": {
+    "author": "OpenAI"
+  },
+  "a1de396d3910fa2e": {
+    "author": "OpenAI"
+  },
+  "8f6af8c44a4a1bfb": {
+    "author": "OpenAI"
+  },
+  "0e7f690aa4ff229b": {
+    "author": "OpenAI"
+  },
+  "3047d7657748ea76": {
+    "author": "OpenAI"
+  },
+  "b43ef08ac3ed4f7a": {
+    "author": "OpenAI"
+  },
+  "3b3be741a87f5e21": {
+    "author": "OpenAI"
+  },
+  "2d7a5d6b20fff3cd": {
+    "author": "OpenAI"
+  },
+  "dd659f011024f04f": {
+    "author": "OpenAI"
+  },
+  "d91fd06de7b8771e": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "a64111d15d153224",
+        "下载要点"
+      ],
+      [
+        "action",
+        "086d951c73edcef4",
+        "阅读完整报告"
+      ]
+    ]
+  },
+  "ff7833693fa2a067": {
+    "author": "OpenAI"
+  },
+  "9fe6d2ae73e55f52": {
+    "author": "OpenAI"
+  },
+  "21b4758ab52123ac": {
+    "author": "OpenAI"
+  },
+  "21e886491b30cfff": {
+    "author": "OpenAI"
+  },
+  "60f3c7381bc61eae": {
+    "author": "OpenAI"
+  },
+  "3d4aeac88b69acfa": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "2e8f421d2ee2a3df": {
+    "author": "Nathaniel Craig"
+  },
+  "33b95c2112c46efd": {
+    "author": "OpenAI"
+  },
+  "3007f82c38138e35": {
+    "extra": [
+      [
+        "credit",
+        "3cfe17e17e4a9baa",
+        "本文由 Ruth Appel、Evan Frondorf、Jeremy Hadfield、Rebecca Hiscott、Kamya Jagadish、Shayne Longpre、Madeleine Tucker 和 Brett Wittmershaus 撰写。"
+      ],
+      [
+        "credit",
+        "2c0a09f6dce012c2",
+        "我们也感谢 Michael Aciman、Brianna、Ryan Carl、Thomas Chang、Chris Doenlen、Jake Eaton、Miles McCain、Kira Riehm、Jonah Rubin、Alexandra Sanderford、Gian Segato、Monika Tuchowska 和 Emma Webb 作出的贡献。"
+      ]
+    ]
+  },
+  "7d4d71d056da0286": {
+    "author": "OpenAI"
+  },
+  "b9840fd67063a36a": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "d7c1da8cb7dc41da": {
+    "author": "OpenAI"
+  },
+  "35bcc4b3dafe10f2": {
+    "author": "OpenAI"
+  },
+  "ac94b61a25ade5ed": {
+    "author": "OpenAI"
+  },
+  "0f0020abcf733229": {
+    "author": "OpenAI"
+  },
+  "991ad48e8559b2fe": {
+    "author": "OpenAI"
+  },
+  "69d4d9d74efa0162": {
+    "author": "Tom Duff Gordon, Leah Belsky",
+    "extra": [
+      [
+        "action",
+        "38f569a757439729",
+        "阅读报告"
+      ]
+    ]
+  },
+  "f3fc54cd1d78c100": {
+    "author": "Caroline Chin, Shagun Kala, Nadav Kunievsky, Teng Liu, Alex Martin Richmond, Carl Shan",
+    "extra": [
+      [
+        "action",
+        "a64111d15d153224",
+        "下载要点"
+      ],
+      [
+        "action",
+        "086d951c73edcef4",
+        "阅读完整报告"
+      ]
+    ]
+  },
+  "0c77ff5e2b269a81": {
+    "extra": [
+      [
+        "credit",
+        "82800333fb1da574",
+        "本文由 Anthropic 的研究人员和工程师（包括 Mike Cretella、Connor Jennings 和 Brent Yi）与 Diode Computers 的 Craig Chen 及其团队合作完成。自 2025 年起，Anthropic 就与 Diode 的电气工程师合作设计印制电路板（PCB）。Xander Balwit、Tom Chivers、Rebecca Hiscott 和 Caitlin Love 提供了编辑支持。"
+      ]
+    ]
+  },
+  "caa9073cefb43725": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "a78c2cdf0e47af58",
+        "在 AWS Marketplace 查看"
+      ]
+    ]
+  },
+  "952d2516af2e9054": {
+    "author": "OpenAI"
+  },
+  "8a424d75a52656da": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "4d052b1e5a090de0",
+        "感谢 Xander Balwit、Tom Chivers 和 Siddharth Mishra-Sharma 审阅本文并提供编辑指导。"
+      ]
+    ]
+  },
+  "f0247d2be6d23fda": {
+    "extra": [
+      [
+        "credit",
+        "9565feb224cfaeda",
+        "本文由 Lance Martin 撰写，Caitlin Love、Tom Chivers、Rebecca Hiscott、Jake Eaton 和 Blake Wilson 提供编辑指导。感谢 Barry Zhang、Theodora Chu、Daliang Li、Mahesh Murag、Jake Noble、Ravi Trivedi、Tina Vachovsky、Brad Abrams、Henry de Valence、Jeremy Fox、Matt Bell、Allen Li、Chris Gorgolewski、Eugene Yan、Artur Renault、Wei Zhang 和 Kevin Chen 参与有益的讨论并作出贡献，也感谢 David Hershey 推出的《Claude 玩宝可梦》。图表由 Monika Tuchowska 制作。"
+      ]
+    ]
+  },
+  "a0a44ed09dc9a108": {
+    "author": "OpenAI"
+  },
+  "5f721228af3682c2": {
+    "author": "OpenAI"
+  },
+  "7951c5b8003d194f": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "a1d883768db39ff3",
+        "Cristian Alamos, Bailey Bova, Tom Chivers, Lauren Cottrell, Eleanor Dorfman, Adam Farina, Deep Ganguli, Rebecca Hiscott, Chad Jones, Anneke Jong, Aisling Keenan, Anton Korinek, Eva Lyubich, Paruul Maheshwary, Miles McCain, Teddy McGuire, Ankur Rathi, Santi Ruiz, Szymon Sacher, David Saunders, Monika Tuchowska, Nick Turner, Heather Whitney, Kim Withee, Jack Clark."
+      ]
+    ]
+  },
+  "616c68177b707eae": {
+    "author": "OpenAI"
+  },
+  "14e90e72d3401ddf": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "1dc1a0c40c716243",
+        "如何申请使用 Daybreak"
+      ],
+      [
+        "action",
+        "63058e1353fc5249",
+        "阅读系统卡"
+      ]
+    ]
+  },
+  "25fa4dd18ec78a48": {
+    "author": "OpenAI"
+  },
+  "49b5a8702a50f62b": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "fecbd4086ae50cb3",
+        "Januka Athukoralage、Peter Yoon、Nicholas Perry、Matthew Durrant 和 Anthropic 生命科学团队。利益关系披露：Rome 博士担任有偿顾问，为稿件提供反馈。"
+      ]
+    ]
+  },
+  "1be4fdd8e6ca80f0": {
+    "author": "OpenAI"
+  },
+  "a3433e936d2c04bf": {
+    "author": "OpenAI"
+  },
+  "fbaa86a829ad59fd": {
+    "author": "OpenAI"
+  },
+  "295354ff422b0d4d": {
+    "author": "OpenAI"
+  },
+  "25493a43cba550c7": {
+    "author": "OpenAI"
+  },
+  "019edb616369c332": {
+    "author": "OpenAI"
+  },
+  "277870ffc8d71544": {
+    "author": "OpenAI"
+  },
+  "5d33ed0c66ace544": {
+    "author": "OpenAI"
+  },
+  "0d297090385ad5a7": {
+    "author": "OpenAI"
+  },
+  "bca108e4c77bd86b": {
+    "author": "OpenAI"
+  },
+  "5a014341bc3fc0f1": {
+    "author": "OpenAI"
+  },
+  "945f879ef3a469b4": {
+    "author": "OpenAI"
+  },
+  "f3c86b7c7d650db1": {
+    "extra": [
+      [
+        "byline",
+        "371ce992d1be0329",
+        "Richard Qi, Monte MacDiarmid, Evan Hubinger"
+      ]
+    ]
+  },
+  "84abd1857de5dfd9": {
+    "author": "OpenAI"
+  },
+  "a86d24c59c826150": {
+    "author": "OpenAI"
+  },
+  "574dbaf7fc8731e4": {
+    "author": "OpenAI"
+  },
+  "9349f418e7bc7ab4": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "1487c0976ffb6dd8",
+        "阅读更新后的《规范》"
+      ]
+    ]
+  },
+  "0f01adb2acab0a67": {
+    "author": "OpenAI"
+  },
+  "a395c7da350b5086": {
+    "author": "OpenAI"
+  },
+  "e2ed7680c50ae3f0": {
+    "author": "Hemanth Asirvatham, Elliott Mokski"
+  },
+  "723372c8dc681795": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "f23e57eb8b64e1fb",
+        "本项目由 Amaç Herdağdelen、Hailey Joren 和 Alex Tamkin 牵头。Tom Chivers 和 Arjun Panickssery 为这篇博文提供了编辑支持。"
+      ],
+      [
+        "credit",
+        "0c746280b5059bbb",
+        "我们感谢 Joe Benton、Mojmir Stehlik 和 Avery Griffin 通过 Anthropic 研究员计划促成了这个项目。也感谢 Matthew Jörke、Onur Altındağ 和 Vishakh Padmakumar 对实验设计提出反馈。"
+      ]
+    ]
+  },
+  "2ef1fbc3458e029d": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "c8c5d0a0728b6639",
+        "Nicholas Carlini, David Dworken, Xinyang Ge, Ben Morris, Milad Nasr, Chris Rohlf, Luna Tong"
+      ]
+    ]
+  },
+  "c417f8e3d39d0b89": {
+    "author": "OpenAI"
+  },
+  "35e334c198740f74": {
+    "author": "OpenAI"
+  },
+  "8eb6001a836a6e50": {
+    "author": "OpenAI"
+  },
+  "7d972df501d01ba1": {
+    "author": "OpenAI"
+  },
+  "27334100e818b985": {
+    "author": "OpenAI"
+  },
+  "742d30efdc4090c1": {
+    "author": "OpenAI"
+  },
+  "e16222d83dd92652": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "e454fb0c23ddff28",
+        "Paul C. Bogdan, Allison Qi, Daniel Smilkov"
+      ],
+      [
+        "credit",
+        "5c9013d712316267",
+        "Thomas Henighan, Keir Bradwell, Jake Eaton"
+      ],
+      [
+        "credit",
+        "f1bb46b885bd4754",
+        "Sara Price, Jack Lindsey, Subhash Kantamneni*"
+      ],
+      [
+        "credit",
+        "bd3577a0db8cc09d",
+        "* 通信请联系 subhash@anthropic.com。"
+      ]
+    ]
+  },
+  "ee4c22366ef7e7ab": {
+    "author": "OpenAI"
+  },
+  "f8c156dba7886826": {
+    "author": "OpenAI"
+  },
+  "1a543055a02f9816": {
+    "author": "OpenAI"
+  },
+  "891b7e0bbf66f86d": {
+    "author": "OpenAI"
+  },
+  "6400feb681472530": {
+    "author": "Colin Jarvis",
+    "extra": [
+      [
+        "action",
+        "1445799c033a2d17",
+        "了解更多"
+      ],
+      [
+        "action",
+        "b6bf097372d01e95",
+        "观看直播"
+      ]
+    ]
+  },
+  "eda525050cea8fce": {
+    "author": "OpenAI"
+  },
+  "3f1a11956436b167": {
+    "author": "OpenAI"
+  },
+  "95dedf578de78f3e": {
+    "author": "OpenAI"
+  },
+  "de9db6f384cbc788": {
+    "author": "OpenAI"
+  },
+  "b1215e1aefc04c61": {
+    "author": "OpenAI"
+  },
+  "64ddfb139fec8a1c": {
+    "author": "OpenAI"
+  },
+  "ea92da5c121ecb45": {
+    "author": "Ritendra Datta, Karthik Gopalratnam"
+  },
+  "e270f5ba4688033d": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "f7bb1f73f927c5ed",
+        "阅读蓝图"
+      ]
+    ]
+  },
+  "1725d137aa3debc0": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "1cfb6291fa158d05": {
+    "author": "OpenAI"
+  },
+  "1dbe22633003a2af": {
+    "author": "OpenAI"
+  },
+  "f67896274fc0d873": {
+    "extra": [
+      [
+        "credit",
+        "14d4d31f7b67d4f3",
+        "Scott Booth, Meredith Callan, Yena Cho, Adam Farina, Ben Fowler, Ryan Heller, Aisling Keenan, Eva Lyubich, Maxim Massenkoff, Matt Mohn (Morning Consult), Matt Monday (Morning Consult), Kerry Persen, Sarah Pollack, Santi Ruiz, Monika Tuchowska, Heather Whitney, Nathan Wilmers, Kim Withee, Charles Yang, Jack Clark, Dario Amodei"
+      ]
+    ]
+  },
+  "ac92bb3d5c094ace": {
+    "extra": [
+      [
+        "credit",
+        "8b63e5f3f77388c2",
+        "感谢各位 Anthropic 员工抽空接受访谈，讲述他们的工作发生了哪些变化。感谢 Kate Astbury、Shehzad Bashir、Zoe Blumenfeld、Scott Booth、Henry Brill、Yena Cho、Henry de Valence、Adam Farina、Johannes Hermle、Zoe Hitzig、Hasnain Lakhani、Eva Lyubich、Kerry Persen、Kristina Pham、Sarah Pollack、Hannah Pritchett、Georg Rilinger、Santi Ruiz、Szymon Sacher、Florian Scholz、Meg Tong、Monika Tuchowska、Helen Wang、Kim Withee、Charles Yang 和 Jack Clark 提供非常有益的意见和帮助。"
+      ]
+    ]
+  },
+  "918cdd953ecffda0": {
+    "extra": [
+      [
+        "credit",
+        "170b1a0a782eb8b3",
+        "我们想在这里向已故的 Jerry Solinas 致意。他被人称作“邪恶的网络梗”和“美国国家安全局那些吓人怪物里的 Yo La Tengo”，却能对这些称呼付之一笑。另感谢 Filippo Valsorda 组织了 NIST 椭圆曲线种子悬赏活动。"
+      ]
+    ]
+  },
+  "9e63539289a31c86": {
+    "extra": [
+      [
+        "action",
+        "adca7eac62f70edf",
+        "用 OpenAI 开始构建"
+      ]
+    ]
+  },
+  "32165ee6af8945a5": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "481db98c4e000f21",
+        "申请使用权限"
+      ]
+    ]
+  },
+  "a60f4a701f887ae8": {
+    "author": "OpenAI"
+  },
+  "200a5d3dd39c6bfb": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "888087de6fa82295",
+        "交互式探索数据"
+      ],
+      [
+        "action",
+        "b005053587bf32ef",
+        "下载 PDF"
+      ]
+    ]
+  },
+  "ff44501d216cdf26": {
+    "extra": [
+      [
+        "credit",
+        "e2a9c28dd503d5d4",
+        "本文由 Nick G. 与源代码管理团队的 S.G.、R.K.、Dan C.、Garrett H.、Ben L.、Colin M. 和 Joe P. 撰写。感谢 Vilas J. 和 Sergiu D. 在这次雄心勃勃的探索中支持源代码管理团队，也感谢 Amir O. 早期为 Antique 作出的贡献。"
+      ]
+    ]
+  },
+  "4d1871c0e2f96e26": {
+    "extra": [
+      [
+        "credit",
+        "7fe392c246b1d102",
+        "绘制这张地图所用的测量数据来自美国国家航空航天局的 GALEX 和 Swift、韩国的 FIMS/SPEAR、欧洲的 TD-1，以及欧洲航天局的普朗克和盖亚任务。感谢参与这些任务以及推动数据公开的每一个人。许多在 Claude Science 中工作的智能体耐心地一点点拼出了这张图。我所做的仅仅是在这个过程中给它们提供指导。"
+      ]
+    ]
+  },
+  "d9e485b409fe8517": {
+    "author": "OpenAI"
+  },
+  "661f64ddb5f472a2": {
+    "author": "OpenAI"
+  },
+  "a097ef0d441a7216": {
+    "author": "OpenAI"
+  },
+  "00427e47df5ef306": {
+    "author": "OpenAI"
+  },
+  "f57eff9c23a4454b": {
+    "author": "OpenAI"
+  },
+  "2896758265cec81d": {
+    "author": "OpenAI"
+  },
+  "2d8e70fb45cef747": {
+    "author": "OpenAI"
+  },
+  "c38af6e5cae43e23": {
+    "author": "OpenAI"
+  },
+  "882596cbc7639eb4": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "0a1a9915f1bf1a41": {
+    "extra": [
+      [
+        "credit",
+        "ac15f1245f536b52",
+        "如果没有以下人类同行的指导与合作，我与 Claude 和 BootLoops 一起取得的科学成果绝不会有如今这么有意思。他们是 Isaiah Andrews、Nima Arkani-Hamed、Michael Desai、Scott Edwards、Noam Elkies、Cecilia Garraffo、Matthew Gordon、Thomas Grimm、Martin Hemberg、Mikhail Ivanov、David Johnston、Gary King、Paul Lewis、Brendan Meade、Amara McCune、Joe Pater、Subhabrata Sen、Siddharth Mishra-Sharma、James O’Dwyer、Kevin Ryan、Jesse Shapiro 和 Xiaoyuan Zhang。"
+      ],
+      [
+        "title",
+        "a2c6c8f120f4f175",
+        "利益关系披露"
+      ],
+      [
+        "credit",
+        "2d7016dc6fca7176",
+        "这个项目开展期间，Schwartz 一直担任 Anthropic 的访问研究员。BootLoops 由 Matthew Schwartz 本人拥有和维护，不属于 Anthropic 的项目。"
+      ]
+    ]
+  },
+  "b8087b88cb63ae7f": {
+    "author": "Hemanth Asirvatham, Elliott Mokski"
+  },
+  "637d3dfa247fa816": {
+    "author": "OpenAI"
+  },
+  "2167384f51e2a446": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "ce43ddffc7da364d": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "7dce73b8dd001b83",
+        "Russell Legate-Yang 和 Maxim Massenkoff。"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "c8fe59ae2e9d53ad",
+        "James Akl, Tess Cotter, Sholto Douglas, Adam Farina, Megan Giacobetti, Ryan Heller, Johannes Hermle, Zoë Hitzig, Ben Jones, Chad Jones, Anton Korinek, Jan Leike, Eva Lyubich, Peter McCrory, Kerry Persen, Sarah Pollack, Santi Ruiz, Szymon Sacher, Monika Tuchowska, Zhengdong Wang, Heather Whitney, Nathan Wilmers, Kim Withee."
+      ]
+    ]
+  },
+  "90249c2a3882c6d3": {
+    "author": "OpenAI"
+  },
+  "061338e668ed6974": {
+    "author": "OpenAI"
+  },
+  "d6b9f5e651b1891e": {
+    "author": "OpenAI"
+  },
+  "dec620cb7225d243": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "dbaffca2d956c1b7",
+        "创建你的 dot"
+      ],
+      [
+        "action",
+        "604abea32b499a4c",
+        "联系销售团队"
+      ]
+    ]
+  },
+  "50d71cd52400f551": {
+    "author": "OpenAI"
+  },
+  "2fc54b690d7b20a2": {
+    "author": "OpenAI"
+  },
+  "0adf5bb2a473897d": {
+    "author": "OpenAI"
+  },
+  "c4f6b71acc4936ff": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "5361311af5a47b03",
+        "本文由 Zoë Hitzig、Sylvie Carr、Tess Cotter、Kevin Troy、Kyle Turman、Maxim Massenkoff 和 Peter McCrory 撰写。"
+      ],
+      [
+        "credit",
+        "c619672509be5de1",
+        "谨向 Mike Birkey、Meredith Callan、Katie Ennis、Adam Farina、Charlie Hale、Ryan Heller、Johannes Hermle、Hanah Ho、Rebecca Hiscott、Aaron Levin、Bianca Linder、Eva Lyubich、Kelsey Nanan、Kerry Persen、Szymon Sacher、Dylan Shields、Monika Tuchowska、Heather Whitney、Nathan Wilmers、Kim Withee 和 Carolyn Zou 致谢。"
+      ]
+    ]
+  },
+  "52e46e8371e1f699": {
+    "author": "OpenAI"
+  },
+  "9328fa400dd37e6b": {
+    "author": "OpenAI"
+  },
+  "347b65ce144a221e": {
+    "author": "OpenAI"
+  },
+  "3d7b9aab56c8f4fe": {
+    "author": "OpenAI"
+  },
+  "bb71e409dd7f29f7": {
+    "author": "OpenAI"
+  },
+  "0765deb144589280": {
+    "author": "OpenAI"
+  },
+  "5ab590850491008e": {
+    "author": "OpenAI"
+  },
+  "f9027d80e820682e": {
+    "author": "OpenAI"
+  },
+  "73461b3e97af0d93": {
+    "author": "OpenAI"
+  },
+  "60efaf744a4d6c2c": {
+    "author": "Lama Ahmad"
+  },
+  "aa4e3404842fac59": {
+    "extra": [
+      [
+        "intro",
+        "873840300a550fe0",
+        "在刚果民主共和国东部的布滕博，一名社区卫生工作者带着笔记本挨家挨户走访，记录发热、康复和死亡的情况。每天，她都通过 WhatsApp 把当天的记录发给卫生区负责人。她统计的数字成了疫情简报中的数据，应对人员靠这份简报判断埃博拉疫情正往哪里蔓延，该把援助送到哪里。直到不久前，为了编出这份简报，团队还得一直忙到深夜。"
+      ],
+      [
+        "intro",
+        "a5f4750490d45661",
+        "一种尚无确认有效疫苗的罕见埃博拉病毒株正在刚果民主共和国东部蔓延。世界各地的卫生组织正在借助 Claude 争分夺秒地应对疫情。"
+      ],
+      [
+        "intro",
+        "dd18c237f3c0c9de",
+        "摄影由 Elijah Muweza、Hugh Kinsella Cunningham、Moses Sawasawa 和 Nichole Sobiecki/VII/Redux 提供。"
+      ]
+    ]
+  },
+  "08ffdb24bebd9aa2": {
+    "author": "OpenAI"
+  },
+  "10538c022345675d": {
+    "author": "OpenAI"
+  },
+  "2f8d9b98fc157bb3": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "72497d9d013742c2",
+        "了解 OpenAI Academy"
+      ]
+    ]
+  },
+  "a00923bf4ddda715": {
+    "extra": [
+      [
+        "action",
+        "f7bb1f73f927c5ed",
+        "阅读蓝图"
+      ]
+    ]
+  },
+  "192794312f979cbd": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "7bce2fd3ba920128",
+        "探索法律行业解决方案"
+      ],
+      [
+        "action",
+        "43bbf065073ec855",
+        "联系法律行业销售团队"
+      ]
+    ]
+  },
+  "044e6af5229b5573": {
+    "extra": [
+      [
+        "intro",
+        "0d86daba212faebc",
+        "AI 系统的能力越来越强，人们也越来越多地用它们来开发下一代 AI 系统。"
+      ],
+      [
+        "intro",
+        "fc7e20c045e6b164",
+        "我们希望让公众看清这项技术的进步速度。"
+      ],
+      [
+        "intro",
+        "d6c42c2beaf029a6",
+        "为此，我们公布三项测量结果，帮助公众跟踪前沿 AI 实验室内部的研发进程。AI 研发工作有多少由 AI 自己完成，AI 智能体的行动受到多么有效的监督，以及算力是如何分配的。"
+      ]
+    ]
+  },
+  "b0366f9850a9d166": {
+    "author": "OpenAI"
+  },
+  "6ac27c68838b29ee": {
+    "author": "OpenAI"
+  },
+  "4410122683c56925": {
+    "author": "OpenAI"
+  },
+  "f3899afd4d6a0a2d": {
+    "author": "OpenAI"
+  },
+  "7d2872733a614740": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "38f569a757439729",
+        "阅读报告"
+      ]
+    ]
+  },
+  "46fcf5bb7b99520f": {
+    "author": "Jon Lee, Chaomin Yu, Ben Ries"
+  },
+  "39842fa0b34b37cb": {
+    "author": "OpenAI"
+  },
+  "6a886414536a09e3": {
+    "extra": [
+      [
+        "action",
+        "d60256dc15558324",
+        "安装 Data 智能体"
+      ]
+    ]
+  },
+  "3802aa15c4b6ae22": {
+    "author": "OpenAI"
+  },
+  "b32e9b8471353987": {
+    "author": "OpenAI"
+  },
+  "b8a75fb67d817922": {
+    "author": "OpenAI"
+  },
+  "415f8f1af13b2f4b": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "510144a68b0c63ed",
+        "Paul C. Bogdan, Richard Qi, Jake Eaton, Sam Kennedy, Fabien Roger, Alex Glynn, Runjin Chen, Ben Wright, Otto Stegmaier, Jon Kutasov, Dan Foreman-Mackey, Trenton Bricken"
+      ],
+      [
+        "credit",
+        "f3bc823e009dd2e5",
+        "Sylvie Carr, Shan Carter, Monte MacDiarmid, Samuel Marks, Adam Pearce, Elana Simon"
+      ],
+      [
+        "credit",
+        "ec99507f73153d92",
+        "Nicholas Carlini, Collin Burns, Jack Lindsey, Sara Price*, Subhash Kantamneni*‡"
+      ],
+      [
+        "credit",
+        "66367cf12acb9e10",
+        "* 并列资深作者。‡ 通信请联系 subhash@anthropic.com。"
+      ]
+    ]
+  },
+  "a7c183de5112de47": {
+    "author": "Chris Lehane"
+  },
+  "3eb3e9557eb7038e": {
+    "author": "OpenAI"
+  },
+  "503e9c2326e78f3e": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "04a8057be8d9a8e7",
+        "阅读技术案例研究"
+      ]
+    ]
+  },
+  "a00fc889a2dd293b": {
+    "author": "Sarah Friar"
+  },
+  "1dcea8b0f8acab14": {
+    "author": "OpenAI"
+  },
+  "4a36ea7ba6bb268a": {
+    "author": "OpenAI"
+  },
+  "2c827cba158d2f26": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "650cfae5bcd19643",
+        "阅读论文"
+      ]
+    ]
+  },
+  "7948c39493cbd65e": {
+    "author": "OpenAI"
+  },
+  "073b13b14ae0138b": {
+    "author": "OpenAI"
+  },
+  "e0f75446731d598c": {
+    "author": "Jakub Pachocki"
+  },
+  "3784d7aba9718af9": {
+    "author": "OpenAI"
+  },
+  "e94fc2f0f03f5691": {
+    "extra": [
+      [
+        "credit",
+        "9eb2762e44f6bb04",
+        "在费马大定理的漫长历史和形式化数学的发展历程中，我们的形式化工作只占很小的一部分。Andrew Wiles 与 Richard Taylor 给出的首个完整证明，凝聚了三百多年的数学成果，融合了 Gerhard Frey、Jean-Pierre Serre、Ken Ribet、Barry Mazur、Robert Langlands、Jerrold Tunnell、Yutaka Taniyama、Goro Shimura 和 André Weil 等人的思想。Claude 的证明沿用了 Henri Darmon、Fred Diamond 和 Richard Taylor 的阐述方式。"
+      ],
+      [
+        "credit",
+        "986b97f14f40fc46",
+        "我们的证明改编了由 Kevin Buzzard 领导的伦敦帝国理工学院费马大定理项目和 flt-regular 项目的部分成果。Lean 和 Mathlib 各自都凝聚着人们出于热爱而倾注的心血，数百位数学家为之作出了贡献，其中许多人与 Lean FRO 合作。感谢 Kevin Buzzard 审阅证明并提出意见。"
+      ]
+    ]
+  },
+  "fc40ddafdd41e0cc": {
+    "author": "OpenAI"
+  },
+  "39210f987919e80e": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "4787b1135cc79cc8",
+        "阅读完整系统卡"
+      ]
+    ]
+  },
+  "3bda12e16fd31e0e": {
+    "extra": [
+      [
+        "action",
+        "9f425a2cb1f7db76",
+        "了解 ChatGPT Business"
+      ]
+    ]
+  },
+  "b0cbef382238cdd5": {
+    "author": "OpenAI"
+  },
+  "f2694bfa96c49e91": {
+    "author": "OpenAI"
+  },
+  "c0364833b41073ca": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "38e05825d0481675",
+        "进一步了解 ChatGPT for Healthcare"
+      ]
+    ]
+  },
+  "9b8561d9322b2262": {
+    "extra": [
+      [
+        "byline",
+        "5608cc3e56f60deb",
+        "Monte MacDiarmid, Evan Hubinger"
+      ],
+      [
+        "byline",
+        "a55c032ddc7621e3",
+        "通信请联系 rqi@anthropic.com"
+      ]
+    ]
+  },
+  "4862f3d2c68fb1ad": {
+    "author": "Ann O’Leary"
+  },
+  "8a7cdd78fd483859": {
+    "author": "OpenAI"
+  },
+  "b42ac281ecaf56c0": {
+    "author": "OpenAI"
+  },
+  "cb1db0d5c74b6e9e": {
+    "author": "OpenAI"
+  },
+  "35305757066a6f71": {
+    "extra": [
+      [
+        "credit",
+        "206703652a5cbd53",
+        "MHS 最初源于 Anthropic 公益应用团队的 Alek Kemeny 和霍华德·休斯医学研究所珍妮利亚研究园区博士后研究员 Arco Bast 的一次合作。当时 Bast 正在一套装置上开展复杂的脑成像实验。这套装置把不同厂商的激光器、电动调焦器和专用相机组合在一起，却没有统一的接口。为了加快实验进度，他开发了一个共享内存字典，让仪器之间能够以内存读写的速度通信。Kemeny 与 Bast 携手把 AI 模型接入这个接口。Arm 高级首席工程师、该公司 MHS 首席架构师 Alexander Tsyplikhin 与同事开发了开源框架 Device Connect，让智能体能在网络上发现和操作设备，随后将这个框架引入项目。之后，Kemeny、Bast 和 Tsyplikhin 与 Anthropic、Arm 及珍妮利亚研究园区的工程师们一起，把接口与框架结合起来，创建了 MHS。"
+      ],
+      [
+        "credit",
+        "21d6f6fe1dcad57f",
+        "感谢迄今为这项工作作出贡献的每一个人，其中包括 Aaron Boswell、Ben Arthur、Boaz Mohar、Gagan Bhat、Kavya Chennoju、Mark Kittisopikul、Nadine Yasser、Nick Purcell、Shaneil Parsad、Sourav Pati、Takashi Kawase 和 Virginie Ruetten 等。我们期待与行业伙伴继续推进 MHS，也期待很快能与开源社区一起开展这项工作。"
+      ]
+    ]
+  },
+  "5c8d75ef9c12c059": {
+    "author": "OpenAI"
+  },
+  "fe23f369e01db08d": {
+    "author": "OpenAI"
+  },
+  "f4efc55098543f59": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "b45ab315178817cb",
+        "Kunal Handa 领导了这个项目，与合作伙伴共同制定他们的研究方案，起草研究指南和合同，运行合作伙伴的 Anthropic Insights 研究，协助搭建支持伙伴研究的技术基础设施，参与 Anthropic Insights 输出的内部审核，并撰写了这篇博文。Miranda Zhang 协调合作关系和沟通工作，参与了项目的各个环节。Gabriel Nicholas 协调第三方隐私审计和 Anthropic Insights 输出的内部审核，也参与了各个环节的工作。Miles McCain 撰写了如何解读 Anthropic Insights 输出的指南，开发了支持合作伙伴研究的技术基础设施，参与了 Anthropic Insights 输出的内部审核，并对博文和隐私威胁模型提出反馈。Ryan Heller 参与建设了支持合作伙伴研究的技术基础设施。Saffron Huang 参与了 Anthropic Insights 输出的内部审核，提供了关键反馈并参与讨论。Thomas Millar 和 Suzanne Wang 参与建设支持合作伙伴研究的技术基础设施，也参与了 Anthropic Insights 输出的内部审核。Shan Carter、Mo Julapalli、Matt Kearney、Sarah Pollack 和 Judy Shen 参与了 Anthropic Insights 输出的内部审核。Matthew Jagielski 参与构建隐私威胁模型。Shaoyi Zhang 参与建设支持合作伙伴研究的技术基础设施。Heather Whitney、Ankur Rathi、Aisling Keenan 和 David Saunders 在整个项目期间提供了法律和隐私方面的指导。Jake Eaton 和 Sylvie Carr 参与了博文的构思与写作。Jack Clark 和 Michael Stern 自始至终提供了宝贵的指导和支持，参与了讨论。Deep Ganguli 在项目各阶段都提供了细致的指导、组织支持和反馈。"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "db9346e26c8374cb",
+        "此外，我们还要感谢 Miriam Chaum、Ishita Dasgupta、Esin Durmus、Adam Farina、Zoe Hitzig、Jerry Hong、Devin Kuokka、Hendson Lin、Maxim Massenkoff、Peter McCrory、Maryam Quasto、Nitarshan Rajkumar、Amie Rotherham、Divya Siddarth、Taylor Sorensen、Jerome Swannack、Alex Tamkin、Molly Villagra、Scott White 和 Charles Yang 提供的有益想法、讨论、反馈和支持。"
+      ],
+      [
+        "credit",
+        "087d33bde524a4fe",
+        "感谢参与本计划合作的各位伙伴，他们是斯坦福大学社会与语言技术实验室的 Vishakh Padmakumar、Yijia Shao、Jennifer Wang、Diyi Yang 和 Dora Zhao，牛津大学人类信息处理实验室的 Tsvetomira Dumbalska、Hannah Rose Kirk 和 Christopher Summerfield，以及 METR 的 Joel Becker（现就职于 Anthropic）、Daniel Paleka 和 Parker Whitfill。"
+      ],
+      [
+        "credit",
+        "aa22c56d7eb7b632",
+        "感谢 Zexi Yao、Bozhidar Stevanoski、Peter Romov、Euodia Dodd、Xiaoxue Yang 和 Nataša Krčo 开展第三方隐私审计。"
+      ]
+    ]
+  },
+  "fa2791fbc9af008f": {
+    "author": "OpenAI"
+  },
+  "832a12c8f33a104e": {
+    "author": "OpenAI"
+  },
+  "34e62ff4c7cf4def": {
+    "author": "OpenAI"
+  },
+  "51cfe3db04ed0bd3": {
+    "author": "Sarah Friar"
+  },
+  "b9406ae170bd9133": {
+    "author": "OpenAI"
+  },
+  "62003111f3b592c5": {
+    "author": "OpenAI"
+  },
+  "33eae878317d27dc": {
+    "author": "OpenAI"
+  },
+  "abd52c9f1dde403e": {
+    "author": "OpenAI"
+  },
+  "68bd2e32c09542cb": {
+    "author": "Dean Ball"
+  },
+  "df8f12302a5b421a": {
+    "author": "OpenAI"
+  },
+  "8393c843a171d723": {
+    "author": "OpenAI"
+  },
+  "f0aa91974e0ad6ca": {
+    "author": "OpenAI"
+  },
+  "6d4ec902c728a021": {
+    "author": "OpenAI"
+  },
+  "9c25f4ae7a186d68": {
+    "author": "OpenAI"
+  },
+  "c3b0ed374d416807": {
+    "author": "OpenAI"
+  },
+  "1380f7766171a5a6": {
+    "author": "Greg Brockman"
+  },
+  "22405ea1e27b33a1": {
+    "author": "OpenAI"
+  },
+  "3ff02964da6b7f4f": {
+    "author": "OpenAI"
+  },
+  "c0986f6628d189a1": {
+    "author": "OpenAI"
+  },
+  "6eaab463a55def87": {
+    "author": "OpenAI"
+  },
+  "c2a971b100a9b52c": {
+    "extra": [
+      [
+        "byline",
+        "d3b7636a69f61a4a",
+        "Emery Cooper 1 , Caspar Oesterheld 1 , Chi Nguyen 1 , Alex Kastner 1"
+      ],
+      [
+        "byline",
+        "ccf03a464e2c281b",
+        "Joe Benton 2 , Ethan Perez 2"
+      ],
+      [
+        "byline",
+        "beef1cacc2483def",
+        "1 Redwood Research　2 Anthropic"
+      ]
+    ]
+  },
+  "e063daae6225e156": {
+    "extra": [
+      [
+        "action",
+        "f02c92c33c2f30f0",
+        "阅读工作论文"
+      ]
+    ]
+  },
+  "b19ec562c455e753": {
+    "author": "OpenAI"
+  },
+  "5d3aff0aba5d0b8a": {
+    "author": "OpenAI"
+  },
+  "3d196224ab27a2df": {
+    "author": "OpenAI"
+  },
+  "5367cc95a8fd9817": {
+    "author": "Sarah Friar"
+  },
+  "081601c279be28d3": {
+    "author": "OpenAI"
+  },
+  "29b0e61ec6cd1ed3": {
+    "author": "OpenAI"
+  },
+  "2a5c0cad5d8b2f9d": {
+    "author": "OpenAI"
+  },
+  "e66cc71d0943fe40": {
+    "author": "OpenAI"
+  },
+  "b1c9322e571fec76": {
+    "author": "OpenAI"
+  },
+  "0c4923a8268d927d": {
+    "author": "OpenAI"
+  },
+  "3763c3e63f841c3b": {
+    "author": "OpenAI"
+  },
+  "c99ec862b4e71599": {
+    "author": "OpenAI"
+  },
+  "129511f54188e7df": {
+    "author": "OpenAI"
+  },
+  "4a9b73e77846b899": {
+    "author": "OpenAI"
+  },
+  "deec56a13e2b9b57": {
+    "author": "Justin Uberti, Zahan Malkani"
+  },
+  "e299630b866e2d7e": {
+    "extra": [
+      [
+        "action",
+        "650cfae5bcd19643",
+        "阅读论文"
+      ],
+      [
+        "action",
+        "e7e2c4df4b0fe513",
+        "阅读推理过程详解"
+      ]
+    ]
+  },
+  "f8ec64126bdac17b": {
+    "author": "OpenAI"
+  },
+  "966cd163f8692d8c": {
+    "author": "Sarah Friar"
+  },
+  "ff7c1653ce2eb767": {
+    "author": "OpenAI"
+  },
+  "dca7adc62d79fe1c": {
+    "author": "OpenAI"
+  },
+  "265c6a0134aba9b6": {
+    "author": "OpenAI"
+  },
+  "47da73cdc4f72b4c": {
+    "author": "OpenAI"
+  },
+  "eb71f165025c2507": {
+    "author": "Matthew Ferrari, Phil Tillet, Ahmed Ibrahim, Joe Gershenson, Steve Coffey"
+  },
+  "824b5ba22f1e74f5": {
+    "author": "OpenAI"
+  },
+  "db9d0913513df69e": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "38f569a757439729",
+        "阅读报告"
+      ]
+    ]
+  },
+  "bf70d809f9542eee": {
+    "author": "OpenAI"
+  },
+  "082c4173c70b0451": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "46373231c1bd609e",
+        "访问山茶花计划网站"
+      ]
+    ]
+  },
+  "932591afba7f1cf5": {
+    "author": "OpenAI"
+  },
+  "577ddf6b90e6d70b": {
+    "author": "OpenAI"
+  },
+  "839f7a51d7b587ae": {
+    "author": "OpenAI"
+  },
+  "3064e426d18ccd85": {
+    "author": "OpenAI"
+  },
+  "d925d8c91f460a44": {
+    "author": "OpenAI"
+  },
+  "a5ab872c216c2f94": {
+    "author": "OpenAI"
+  },
+  "c5c5248230951857": {
+    "author": "Sarah Friar"
+  },
+  "a907415b440a72c9": {
+    "author": "Lauren Jonas"
+  },
+  "49857bbbb2f8af4d": {
+    "author": "OpenAI"
+  },
+  "23b1197c74335456": {
+    "author": "Chris Lehane"
+  },
+  "f8df3e0d3cc81402": {
+    "author": "OpenAI"
+  },
+  "0a5ca4c5b5238e08": {
+    "author": "OpenAI"
+  },
+  "dbe42569b9cac6f1": {
+    "extra": [
+      [
+        "credit",
+        "72fd62d474752e82",
+        "Matt Kearney, Miranda Zhang, Shan Carter, Judy Hanwen Shen, Kunal Handa, Jerry Hong, Saffron Huang, Miles McCain, Thomas Millar, Michael Stern, Mo Julapalli, Suzanne Wang, Devin Kuokka, Andrea Vallone, Shaoyi Zhang, Jim Baker, Kevin Troy, Matt Botvinick, Hanah Ho, Monika Tuchowska, Sarah Pollack, Jake Eaton, Deep Ganguli, Esin Durmus"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "ab6fa8a5c661de7a",
+        "感谢以下各位在这项工作的不同阶段提供反馈，分别是 Amanda Askell、Joe Carlsmith、Jack Clark、Ishita Dasgupta、Andrew Lampinen、Shayne Longpre、David Saunders、Taylor Sorensen 和 Heather Whitney。"
+      ]
+    ]
+  },
+  "b98a594ec40e8f26": {
+    "author": "OpenAI"
+  },
+  "2015b07b78a1afec": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "cf7028aae697cf47",
+        "下载 ChatGPT 桌面应用"
+      ]
+    ]
+  },
+  "e19fbb75eb44457e": {
+    "author": "OpenAI"
+  },
+  "306dbf9d1ee2111d": {
+    "extra": [
+      [
+        "byline",
+        "37155d76ca629c2e",
+        "Ethan Roland 1* , Murat Cubuktepe 1* , Erick Martinez 1*"
+      ],
+      [
+        "byline",
+        "5a6c8ce032b3e26b",
+        "Stijn Servaes 1 , Keenan Pepper 1 , Mike Vaiana 1 , Diogo Schwerz de Lucena 1 , Judd Rosenblatt 1"
+      ],
+      [
+        "byline",
+        "f0971d40d859ab93",
+        "Addie Foote 2"
+      ],
+      [
+        "byline",
+        "4f4eab11d36cf014",
+        "Cem Anil 3 , Alex Cloud 3"
+      ],
+      [
+        "byline",
+        "3975291d605bffc7",
+        "1 AE Studio　2 独立研究者　3 Anthropic　* 同等贡献"
+      ]
+    ]
+  },
+  "e00d55023af7c16f": {
+    "author": "OpenAI"
+  },
+  "e9167e656930e3f1": {
+    "author": "OpenAI"
+  },
+  "3447f8d32f7ed63d": {
+    "author": "OpenAI"
+  },
+  "3fb14968493dc682": {
+    "author": "OpenAI"
+  },
+  "068c9bc43551fee5": {
+    "author": "OpenAI"
+  },
+  "0b8dc2473cab870c": {
+    "author": "OpenAI"
+  },
+  "f1f7d4f8001b4288": {
+    "author": "By Nathan Bronson, Member of Technical Staff"
+  },
+  "247324a6d137edef": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "action",
+        "086d951c73edcef4",
+        "阅读完整报告"
+      ]
+    ]
+  },
+  "5f8ae94d3d52ae74": {
+    "author": "OpenAI"
+  },
+  "41879d61cf677bab": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "ed80ff71ad0645d2",
+        "Maxim Massenkoff, Eva Lyubich, Szymon Sacher, Zoe Hitzig, Shaoyi Zhang, Ryan Heller, Peter McCrory."
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "9fa75c964251c3b1",
+        "Scott Booth, Keir Bradwell, Meredith Callan, Dexter Callender III, Boris Cherny, Chris Doenlen, Eleanor Dorfman, Jake Eaton, Evan Frondorf, Deep Ganguli, Romello Goodman, Ankit Gupta, Kunal Handa, Rebecca Hiscott, Andrew Ho, Hanah Ho, Jerry Hong, Saffron Huang, Mo Julapalli, Katie Kennedy, Jennifer Martinez, Miles McCain, Kelsey Nanan, Tyler Neylon, Adnan Pirzada, Dianne Penn, Kerry Persen, Sarah Pollack, Ankur Rathi, Santi Ruiz, David Saunders, Ankit Siva, Michael Stern, Ami Vora, Scott White, Heather Whitney, Kim Withee, Ryan Zauk, Jack Clark."
+      ]
+    ]
+  },
+  "30f48121decc708b": {
+    "author": "OpenAI"
+  }
+}

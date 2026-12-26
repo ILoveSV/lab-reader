@@ -382,3 +382,69 @@ th{font-weight:600;background:var(--pale)}
  .meta{gap:10px;font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Original editorial openings and attribution */
+@media(min-width:1025px){.panel>.smallnav{display:none}}
+#supHeader:empty,#introText:empty{display:none}
+#supHeader{max-width:690px;margin-inline:auto}
+.sup-subhead{font:20px/1.48 var(--sans);margin-top:20px;text-wrap:balance}
+.sup-byline{font-size:14px;line-height:1.5;color:var(--low);margin-top:14px;text-wrap:balance}
+.sup-byline+.sup-byline{margin-top:4px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:28px}
+.actions>span{padding:10px 20px;border-radius:24px;background:var(--pale);font:500 14px/1.4 var(--sans);white-space:normal}
+.actions>span:first-child{color:white;background:black}
+#introText{font:22px/1.6 var(--serif);margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border)}
+.sup-intro+.sup-intro{margin-top:18px}
+.credits{font:14px/1.65 var(--sans);color:var(--low);border-top:1px solid var(--border);margin-top:56px;padding-top:20px}
+.credits h3{font:570 16px/1.4 var(--sans);color:var(--ink);margin-block:24px 12px}
+.credits .sup-credit+.sup-credit{margin-top:12px}
+#copy .authorsection{margin-top:56px;padding-top:24px;border-top:1px solid var(--border)}
+#copy .authorsection h2{font:500 14px/1.5 var(--sans);color:var(--low);letter-spacing:0}
+.authorname{font-size:16px;margin-top:8px;font-weight:500}
+#copy .bold{font-weight:650}
+#copy sup{font-size:70%;line-height:0;padding:0 .12em}
+#copy sup a,.footnote a{border-bottom:1px solid #9997}
+#copy .footnote{font:14px/1.6 var(--sans);color:var(--low)}
+.noteNo{display:inline-block;min-width:1.6em;color:var(--ink)}
+.story{width:100vw;position:relative;margin-left:calc((100% - 100vw)/2);height:calc(100svh - var(--top));overflow:hidden;display:flex;justify-content:center;align-items:center;isolation:isolate}
+.story.readerHead{padding:0;margin-bottom:72px}
+.story.launch,.story.world,.story.leaf{background:#0b0b0b;color:white}
+.story.world{background:#000}
+.story.launch h1{font:500 clamp(54px,5.25vw,104px)/1 var(--serif);letter-spacing:-.05em}
+.story.launch h1 span{display:block}
+.story.launch h1 span+span{margin-top:.46em}
+.story.leaf h1{font:500 clamp(56px,6vw,120px)/1.04 var(--serif);letter-spacing:-.035em}
+.leafArt{position:absolute;z-index:-1;inset:0;height:100%;background:#121212;filter:brightness(.68)}
+.leafArt img{width:100%;height:100%;object-fit:cover}
+.story .skipper{position:absolute;bottom:24px;left:calc(50% - 18px);width:36px;height:36px;font-size:18px;color:inherit}
+.story #filmLine{max-width:min(85%,770px);text-align:center;text-wrap:balance;font-size:clamp(34px,3.7vw,70px);line-height:1.17;font-weight:500;letter-spacing:-.03em}
+.story.mountain{margin-top:calc(-1 * var(--top));height:100svh;justify-content:flex-start;text-align:left;padding-inline:max(var(--gutter),calc((100vw - var(--page))/2))}
+.mountain:before{content:"";position:absolute;z-index:-1;inset:0;background:url("https://www.anthropic.com/fx/ridge/still.webp?v=2") 73% 58.5% /auto min(100svh,62.5vw) no-repeat;mask-image:linear-gradient(90deg,transparent 1%,#0002 12%,#0005 27%,#0009 41%,#000d 52%,#000 61%),linear-gradient(#000 80%,#000c 84%,#0003 89%,transparent 93%);mask-composite:intersect}
+.summit{width:36%;max-width:510px}
+.summit h1{font:500 clamp(36px,3.92vw,76px)/1.1 var(--serif);max-width:100%;text-wrap:balance;margin:16px 0 0}
+.summit time{color:var(--low);font-size:13px}
+.summit .sup-subhead{font:22px/1.4 var(--serif)}
+html:is([data-scene=launch],[data-scene=leaf],[data-scene=world]):not(.pastIntro) #mast{--bg:#0b0b0b;--ink:#fff;--low:#bbb;--pale:#262624;--border:#393937;--tint:#30302f;color:#faf9f5}
+html:is([data-scene=launch],[data-scene=leaf]):not(.pastIntro) #mast nav :is(summary,.inactive,button,.newslink){color:#faf9f5}
+html[data-scene=world]:not(.pastIntro) #mast{--bg:#000}
+html[data-scene=world]:not(.pastIntro) .login{background:#222}
+html[data-scene=world]:not(.pastIntro) .trial{background:white;color:black}
+@media(max-width:1024px){
+ .summit{width:48%}
+ .story.mountain:before{background-image:url("https://www.anthropic.com/fx/ridge/still-tall.webp?v=2");background-size:auto 112svh}
+}
+@media(max-width:720px){
+ [data-site=anthropic] .facts{display:block;margin-top:32px}
+ [data-site=anthropic] .facts>div{display:grid;grid-template-columns:50% 1fr;border-top:1px solid var(--border);padding-block:12px;font-size:13px}
+ [data-site=anthropic] .facts>div:nth-child(n+3){display:none}
+ [data-site=openai] .readerHead{padding-top:40px;padding-bottom:72px}
+ [data-site=openai] .datestamp{margin-bottom:32px}
+ [data-site=openai] .readerHead h1{font-size:36px;line-height:1.18}
+ .summit{width:100%;text-align:center;max-width:440px;margin-inline:auto}
+ .story.mountain{align-items:flex-start;padding-top:calc(var(--top) + 32px)}
+ .story.mountain:before{background-image:url("https://www.anthropic.com/fx/ridge/still-narrow.webp?v=2");background-size:auto 124svh;background-position:center 90%;mask-image:linear-gradient(transparent 31%,#000 55%,#000 83%,transparent 97%)}
+ .summit .sup-subhead,#introText{font-size:18px}
+ .story.leaf h1{font-size:44px}
+ .story.launch h1{font-size:51px}
+ .story.mountain h1{font-size:36px}
+ .story #filmLine{font-size:30px}
+}

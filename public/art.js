@@ -62,6 +62,7 @@ function menu(title,html,cls='',label=''){
 function privateMenu(){
  const other=active==='anthropic'?'openai':'anthropic',items=library.filter(r=>r.site===active);
  return `<small>私人中文版 · ${items.filter(r=>r.ready).length} / ${items.length} 篇可读</small>
+ ${active==='anthropic'?'<a class="smallnav" href="#anthropic">新闻</a><a class="smallnav" href="#anthropic?section=research">研究</a><a class="smallnav" href="#anthropic?section=engineering">工程</a>':''}
  <button data-search>搜索文章 <span>⌘ K</span></button>
  <a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a>
  <a href="#${active}?view=saved" class="navSave">我的收藏 ${icon('save',16)}</a>

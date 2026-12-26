@@ -12,6 +12,8 @@ def load(path, fallback=None):
     return json.loads(path.read_text('utf8'))
 articles=load(ROOT/'data/articles.json',[])
 index={d['id']:d for d in articles}
+supplements=load(ROOT/'data/supplements.json',{})
+extra_english=load(CACHE/'supp.en.json',{})
 def manuscript(id):
     v=load(CACHE/'books'/(id+'.json'))
     if not v:
@@ -44,7 +46,9 @@ def body(id):
     else:return None
     for n,(k,t,o) in enumerate(doc):
         if omitted(id,n,t): doc[n]=['caption',t or '〔该段未译〕','〔该段有删节〕']
-    return dict(id=id,blocks=doc,english=bool(english),**ready)
+    more=supplements.get(id,{})
+    extras=[[k,t,extra_english.get(key,'') if english else ''] for k,key,t in more.get('extra',[])]
+    return dict(id=id,blocks=doc,english=bool(english),author=more.get('author',''),extras=extras,**ready)
 def normalize(t):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
 def signature(id):
@@ -54,7 +58,7 @@ def signature(id):
 def searchable(id,times):
     d=body(id)
     if not d:return ''
-    return '\n'.join(normalize(s) for k,t,o in d['blocks'] for s in (t,o) if s)
+    return normalize(d.get('author',''))+'\n'+'\n'.join(normalize(s) for k,t,o in d['blocks']+d['extras'] for s in (t,o) if s)
 def find(q):
     q=normalize(q)[:100]
     if not q:return []

@@ -204,6 +204,16 @@
     "project-deal": "https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=1280&q=70&fm=webp&fit=max",
     "claude-on-mars": "https://assets.claude.com/abd2e56dedd42b609ec27783edba421fa2bfee4e.png?w=1280&q=70&fm=webp&fit=max"
   },
+  "short": {
+    "1e64b36b869d8d72": "OpenAI 与 Salesforce 扩大合作",
+    "485b3725f878d0a2": "面向金融服务业的 ChatGPT",
+    "7bcfd617ed679f32": "推出 GPT-6.2 Cyber",
+    "9aaa3714ce73d712": "在 ChatGPT 中预防与暴力有关的伤害",
+    "deec56a13e2b9b57": "使用 GPT Live 进行连续语音交互",
+    "a0a44ed09dc9a108": "与 Hacktron 合作加强 OpenAI 的安全防护",
+    "87588e29dd0215bb": "2026 年全球选后报告",
+    "6400feb681472530": "前线部署工程在 OpenAI 意味着什么"
+  },
   "topics": {
     "discovery": "科学发现",
     "beneficial-deployments": "公益应用",
@@ -363,6 +373,32 @@
       "summary": "43",
       "layout": "article",
       "hero": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 172,
+      "notes": {
+        "1": 173,
+        "2": 174,
+        "3": 175,
+        "4": 176
+      },
+      "refs": {
+        "25": [
+          1,
+          2
+        ],
+        "28": [
+          3
+        ],
+        "31": [
+          4
+        ]
+      },
+      "captions": {
+        "16": 1,
+        "29": 2,
+        "30": 3,
+        "39": 4,
+        "146": 5
+      },
       "links": {
         "4": [
           "e94fc2f0f03f5691"
@@ -380,6 +416,7 @@
       "cover": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "7c825765ca7384c2": {
+      "poster": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/8f12a07c-6c81-4a96-8cd7-44ce49e0be62.webp",
       "links": {
         "3": [
           "9935b53850acd722"
@@ -423,6 +460,17 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 1217,
+      "notesAt": 1218,
+      "notes": {
+        "1": 1219,
+        "2": 1220
+      },
+      "refs": {
+        "176": [
+          2
+        ]
+      },
       "levels": {
         "18": 3,
         "20": 4,
@@ -565,6 +613,12 @@
         "reward-hacking",
         "open-source"
       ],
+      "captions": {
+        "11": 1,
+        "18": 2,
+        "23": 3,
+        "45": 4
+      },
       "levels": {
         "32": 3,
         "35": 3,
@@ -612,6 +666,35 @@
         "measurement-and-mitigation",
         "coding"
       ],
+      "notesAt": 60,
+      "notes": {
+        "1": 61,
+        "2": 62,
+        "3": 63,
+        "4": 64
+      },
+      "refs": {
+        "5": [
+          1
+        ],
+        "6": [
+          2
+        ],
+        "19": [
+          3
+        ],
+        "36": [
+          4
+        ]
+      },
+      "captions": {
+        "8": 1,
+        "10": 2,
+        "16": 3,
+        "20": 4,
+        "31": 5,
+        "37": 6
+      },
       "links": {
         "1": [
           "8a91476189cc19d3"
@@ -690,6 +773,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 48,
       "levels": {
         "15": 3,
         "26": 3,
@@ -743,6 +827,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 13,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4GgiEAKFwa2vcg6AZ8kzbc/48cacd889f0ccebbde640dc1e045dd93/canada-office-card.png?w=1280&q=90&fm=webp"
     },
     "dddb47cfb9befdde": {
@@ -756,6 +841,27 @@
         "race-to-the-top",
         "training"
       ],
+      "notesAt": 44,
+      "notes": {
+        "1": 45,
+        "2": 46,
+        "3": 47,
+        "4": 48
+      },
+      "refs": {
+        "7": [
+          1
+        ],
+        "8": [
+          2
+        ],
+        "31": [
+          3
+        ],
+        "36": [
+          4
+        ]
+      },
       "figures": [
         [
           6,
@@ -783,6 +889,24 @@
     },
     "41ecf1ddd79d7eb6": {
       "summary": "0",
+      "poster": "https://assets.claude.com/328f775a2daff8ae16f4ba53080ecdee8929d1da.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
+      "notesAt": 219,
+      "notes": {
+        "1": 220,
+        "2": 221,
+        "3": 222
+      },
+      "refs": {
+        "96": [
+          1
+        ],
+        "166": [
+          2
+        ],
+        "191": [
+          3
+        ]
+      },
       "levels": {
         "90": 3,
         "95": 3,
@@ -828,32 +952,27 @@
       "figures": [
         [
           93,
-          "https://assets.claude.com/ea883d166550aecc428c0d71b59caa27435a8a60.mp4",
-          0
-        ],
-        [
-          93,
-          "https://assets.claude.com/de9bb588c62cd7c208f17810da86c88aa95a7397.mp4",
+          "https://assets.claude.com/328f775a2daff8ae16f4ba53080ecdee8929d1da.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
           0
         ],
         [
           97,
-          "https://assets.claude.com/8bc8352d7245e17dc2bcc38d72424bb4b215cd8e.mp4",
+          "https://assets.claude.com/a4a0fd0be2ee0a704e2443c73cb5cf053fdb1337.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
           0
         ],
         [
           97,
-          "https://assets.claude.com/8da90e9347304ca67c474bbd4408e14457f4c501.mp4",
+          "https://assets.claude.com/0f7efe08322c50aea56f9df8646e1f6960dce8c8.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
           0
         ],
         [
           97,
-          "https://assets.claude.com/e22eb2e716f62ef2084a6d43f7b53518ededf865.mp4",
+          "https://assets.claude.com/dab63e752d6435547e58a5071ecfbf5db45db159.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
           0
         ],
         [
           97,
-          "https://assets.claude.com/886fae760071841226c7635869d644ba76ba9bb4.mp4",
+          "https://assets.claude.com/b851aa3f6f6efb48b296e393cc87530ebccc73be.jpg?rect=0%2C0%2C1080%2C1080&w=1280&h=1080&fm=webp",
           0
         ],
         [
@@ -888,6 +1007,61 @@
         "measurement-and-mitigation",
         "transparency"
       ],
+      "notesAt": 224,
+      "notes": {
+        "1": 225,
+        "2": 226,
+        "3": 227,
+        "4": 228
+      },
+      "refs": {
+        "2": [
+          1
+        ],
+        "8": [
+          2
+        ],
+        "27": [
+          3
+        ],
+        "34": [
+          4
+        ]
+      },
+      "captions": {
+        "12": 1,
+        "15": 2,
+        "21": 3,
+        "23": 4,
+        "35": 5,
+        "46": 6,
+        "50": 7,
+        "57": 8,
+        "65": 9,
+        "74": 10,
+        "79": 11,
+        "83": 12
+      },
+      "accent": {
+        "102": "bold",
+        "103": "bold",
+        "104": "bold",
+        "115": "bold",
+        "132": "bold",
+        "161": "bold",
+        "162": "bold",
+        "163": "bold",
+        "168": "bold",
+        "177": "bold",
+        "184": "bold",
+        "194": "bold",
+        "195": "bold",
+        "196": "bold",
+        "199": "bold",
+        "202": "bold",
+        "208": "bold",
+        "211": "bold"
+      },
       "levels": {
         "13": 3,
         "25": 3,
@@ -1037,6 +1211,7 @@
       "topics": [
         "science"
       ],
+      "authorAt": 23,
       "links": {
         "0": [
           "9935b53850acd722"
@@ -1060,6 +1235,7 @@
         "88f5bfc0a828ea1a",
         "4009cd96dd729370"
       ],
+      "authorAt": 58,
       "levels": {
         "13": 3,
         "21": 3,
@@ -1127,6 +1303,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 60,
       "levels": {
         "24": 4,
         "27": 4,
@@ -1161,6 +1338,9 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5G1IixGDdTlYxvgLxfmXK3/e6c2197087baae6320a73c560ed25834/gpt-6-2-cyber-sunrise-card.png?w=1280&q=90&fm=webp"
     },
     "9b8db670bd3ef029": {
+      "accent": {
+        "508": "bold"
+      },
       "levels": {
         "17": 3,
         "34": 3,
@@ -1560,6 +1740,23 @@
         "research",
         "safety-alignment"
       ],
+      "notesAt": 51,
+      "notes": {
+        "1": 52,
+        "2": 53,
+        "3": 54,
+        "4": 55
+      },
+      "refs": {
+        "11": [
+          1,
+          2
+        ],
+        "26": [
+          3,
+          4
+        ]
+      },
       "levels": {
         "24": 3,
         "31": 3,
@@ -1595,6 +1792,7 @@
       "topics": [
         "engineering"
       ],
+      "authorAt": 143,
       "levels": {
         "31": 3,
         "33": 4,
@@ -1643,6 +1841,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 51,
       "links": {
         "7": [
           "3fb14968493dc682"
@@ -1688,6 +1887,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 26,
       "levels": {
         "5": 3
       },
@@ -1735,12 +1935,60 @@
         "4fab33da78714cc2",
         "485b3725f878d0a2"
       ],
+      "authorAt": 20,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1280&h=900&fit=fill"
     },
     "ff99b5a74103e413": {
       "summary": "46",
       "layout": "article",
       "hero": "https://assets.claude.com/f269d61ba80cc2922bce0017213e6db29409697e.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 186,
+      "notes": {
+        "1": 187,
+        "2": 188,
+        "3": 189,
+        "4": 190,
+        "5": 191,
+        "6": 192
+      },
+      "refs": {
+        "27": [
+          1
+        ],
+        "90": [
+          2
+        ],
+        "109": [
+          3
+        ],
+        "120": [
+          4
+        ],
+        "160": [
+          5
+        ],
+        "175": [
+          6
+        ]
+      },
+      "captions": {
+        "25": 1,
+        "92": 2,
+        "93": 3,
+        "111": 4,
+        "125": 5,
+        "158": 6
+      },
+      "accent": {
+        "41": "bold",
+        "42": "bold",
+        "43": "bold",
+        "44": "bold",
+        "45": "bold",
+        "46": "bold",
+        "47": "bold",
+        "48": "bold"
+      },
       "levels": {
         "17": 3,
         "26": 3,
@@ -1806,6 +2054,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 83,
       "levels": {
         "12": 3,
         "31": 3,
@@ -1853,6 +2102,7 @@
     },
     "699859a80f98f8df": {
       "summary": "1",
+      "poster": "https://assets.claude.com/aacf9f6622eaace511246bdbe028296ab8f0eedf.jpg?w=1280&q=70&fm=webp&fit=max",
       "levels": {
         "41": 3,
         "44": 4,
@@ -1881,7 +2131,7 @@
       "figures": [
         [
           26,
-          "https://assets.claude.com/bd2a75836a9e9a06b51d3211b7e1274263f6725e.mp4",
+          "https://assets.claude.com/aacf9f6622eaace511246bdbe028296ab8f0eedf.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
@@ -1981,6 +2231,28 @@
         "partnerships",
         "national-security"
       ],
+      "notesAt": 125,
+      "notes": {
+        "1": 126
+      },
+      "refs": {
+        "104": [
+          1
+        ]
+      },
+      "captions": {
+        "33": 1,
+        "41": 2,
+        "58": 3,
+        "59": 4,
+        "70": 5,
+        "87": 6,
+        "102": 7,
+        "105": 8,
+        "113": 9,
+        "114": 10,
+        "116": 11
+      },
       "levels": {
         "6": 3,
         "10": 3
@@ -2063,6 +2335,12 @@
         "transparency",
         "claude-code"
       ],
+      "captions": {
+        "18": 1,
+        "20": 2,
+        "22": 3,
+        "24": 4
+      },
       "figures": [
         [
           18,
@@ -2098,6 +2376,112 @@
         "economic-growth",
         "how-people-use-ai"
       ],
+      "notesAt": 213,
+      "notes": {
+        "1": 214,
+        "2": 215,
+        "3": 216,
+        "4": 217,
+        "5": 218,
+        "6": 219,
+        "7": 220,
+        "8": 221,
+        "9": 222,
+        "10": 223,
+        "11": 224,
+        "12": 225,
+        "13": 226,
+        "14": 227,
+        "15": 228,
+        "16": 229,
+        "17": 230,
+        "18": 231,
+        "19": 232,
+        "20": 233,
+        "21": 234,
+        "22": 235,
+        "23": 236,
+        "24": 237,
+        "25": 238,
+        "26": 239,
+        "27": 240
+      },
+      "refs": {
+        "9": [
+          1
+        ],
+        "14": [
+          2
+        ],
+        "16": [
+          3,
+          4
+        ],
+        "17": [
+          5
+        ],
+        "22": [
+          6,
+          7
+        ],
+        "23": [
+          8,
+          9
+        ],
+        "24": [
+          10
+        ],
+        "29": [
+          11
+        ],
+        "40": [
+          12
+        ],
+        "42": [
+          13
+        ],
+        "44": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "48": [
+          18
+        ],
+        "49": [
+          19
+        ],
+        "50": [
+          20
+        ],
+        "52": [
+          21
+        ],
+        "54": [
+          22,
+          23
+        ],
+        "55": [
+          24,
+          25,
+          26
+        ]
+      },
+      "captions": {
+        "19": 1,
+        "21": 2,
+        "30": 3,
+        "32": 4,
+        "35": 5,
+        "39": 6,
+        "41": 7,
+        "45": 8,
+        "51": 9,
+        "53": 10,
+        "56": 11,
+        "61": 12
+      },
       "links": {
         "6": [
           "36fb5b1c7a9ff4c8"
@@ -2221,6 +2605,7 @@
         "intelligence-age"
       ],
       "deck": "text",
+      "authorAt": 58,
       "figures": [
         [
           2,
@@ -2291,6 +2676,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 39,
       "links": {
         "30": [
           "fbaa86a829ad59fd"
@@ -2323,6 +2709,20 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 40,
+      "notesAt": 41,
+      "notes": {
+        "1": 42,
+        "2": 43
+      },
+      "refs": {
+        "1": [
+          1
+        ],
+        "4": [
+          2
+        ]
+      },
       "links": {
         "3": [
           "6023038a8912cd08"
@@ -2355,6 +2755,19 @@
     },
     "0bd92d5ec1998d78": {
       "summary": "40",
+      "notesAt": 125,
+      "notes": {
+        "1": 126,
+        "2": 127
+      },
+      "refs": {
+        "76": [
+          1
+        ],
+        "81": [
+          2
+        ]
+      },
       "links": {
         "3": [
           "044e6af5229b5573",
@@ -2397,6 +2810,7 @@
         "295354ff422b0d4d",
         "c3b0ed374d416807"
       ],
+      "authorAt": 8,
       "figures": [
         [
           4,
@@ -2412,6 +2826,7 @@
         "c0986f6628d189a1"
       ],
       "deck": "text",
+      "authorAt": 44,
       "links": {
         "5": [
           "039a4975e102cb53"
@@ -2447,6 +2862,20 @@
         "safety-alignment"
       ],
       "deck": "by",
+      "authorAt": 43,
+      "notesAt": 44,
+      "notes": {
+        "1": 45,
+        "2": 46
+      },
+      "refs": {
+        "11": [
+          1
+        ],
+        "37": [
+          2
+        ]
+      },
       "levels": {
         "21": 3,
         "29": 3,
@@ -2478,6 +2907,7 @@
         "intelligence-age"
       ],
       "deck": "by",
+      "authorAt": 27,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1fV5SNj3mDZlci8hbFVspt/868408c278119b065f274594c5fc3a6e/is-insurance-the-answer-cover.png?w=1280&q=90&fm=webp"
     },
     "5410625b4f9dcddc": {
@@ -2552,6 +2982,7 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1280&h=900&fit=fill"
     },
     "c530ccf1893932c2": {
+      "authorAt": 61,
       "levels": {
         "25": 3,
         "32": 3,
@@ -2958,6 +3389,15 @@
         "transparency",
         "reward-hacking"
       ],
+      "notesAt": 18,
+      "notes": {
+        "1": 19
+      },
+      "refs": {
+        "1": [
+          1
+        ]
+      },
       "levels": {
         "9": 3
       },
@@ -2997,6 +3437,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 12,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2VW1IH7kwX0CIEuM8E9die/23274f2e87bca3f79525f8ca98adbb03/investing-in-san-francisco-cover.png?w=1280&q=90&fm=webp"
     },
     "cf030aa2cfc26279": {
@@ -3009,6 +3450,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "1": [
           "ed36a6f663ddfbb0"
@@ -3030,6 +3472,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 35,
       "figures": [
         [
           11,
@@ -3061,6 +3504,7 @@
         "6400feb681472530"
       ],
       "deck": "text",
+      "authorAt": 3,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5y1AQZMAW0Y5I3hQS12aWB/ce21bebb9b2b2838394de86a4cc571a0/firmware-vulnerability-research-with-codex-cover.png?w=1280&q=90&fm=webp"
     },
     "fa18a197ceedd8ab": {
@@ -3078,6 +3522,71 @@
         "claude-opus",
         "claude-code"
       ],
+      "notesAt": 170,
+      "notes": {
+        "1": 171,
+        "2": 172,
+        "3": 173,
+        "4": 174,
+        "5": 175
+      },
+      "refs": {
+        "30": [
+          1
+        ],
+        "62": [
+          2
+        ],
+        "67": [
+          3
+        ],
+        "108": [
+          4
+        ],
+        "135": [
+          5
+        ]
+      },
+      "captions": {
+        "29": 1,
+        "49": 2,
+        "61": 3,
+        "66": 4,
+        "81": 5,
+        "86": 6,
+        "113": 7,
+        "132": 8,
+        "160": 9
+      },
+      "accent": {
+        "7": "bold",
+        "8": "bold",
+        "9": "bold",
+        "32": "bold",
+        "34": "bold",
+        "36": "bold",
+        "42": "bold",
+        "44": "bold",
+        "68": "bold",
+        "70": "bold",
+        "77": "bold",
+        "79": "bold",
+        "89": "bold",
+        "91": "bold",
+        "93": "bold",
+        "101": "bold",
+        "103": "bold",
+        "120": "bold",
+        "122": "bold",
+        "124": "bold",
+        "128": "bold",
+        "130": "bold",
+        "142": "bold",
+        "144": "bold",
+        "146": "bold",
+        "153": "bold",
+        "155": "bold"
+      },
       "links": {
         "4": [
           "5fe21d2b4ecab0b0",
@@ -3171,6 +3680,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 30,
       "links": {
         "1": [
           "a86d24c59c826150"
@@ -3213,6 +3723,12 @@
       "topics": [
         "ai-adoption"
       ],
+      "notesAt": 43,
+      "authorAt": 46,
+      "notes": {
+        "1": 44,
+        "2": 45
+      },
       "links": {
         "0": [
           "25493a43cba550c7"
@@ -3237,6 +3753,35 @@
         "global-affairs",
         "company-announcements"
       ],
+      "notesAt": 62,
+      "notes": {
+        "1": 63,
+        "2": 64,
+        "3": 65,
+        "4": 66,
+        "5": 67,
+        "6": 68
+      },
+      "refs": {
+        "4": [
+          1
+        ],
+        "18": [
+          2
+        ],
+        "34": [
+          3
+        ],
+        "38": [
+          4
+        ],
+        "40": [
+          5
+        ],
+        "42": [
+          6
+        ]
+      },
       "levels": {
         "30": 3,
         "35": 3,
@@ -3255,6 +3800,46 @@
         "agents",
         "coding"
       ],
+      "notesAt": 30,
+      "notes": {
+        "1": 31,
+        "2": 32,
+        "3": 33,
+        "4": 34,
+        "5": 35,
+        "6": 36,
+        "7": 37,
+        "8": 38,
+        "9": 39,
+        "10": 40
+      },
+      "refs": {
+        "3": [
+          2
+        ],
+        "4": [
+          3,
+          4
+        ],
+        "5": [
+          5,
+          6
+        ],
+        "8": [
+          7
+        ],
+        "21": [
+          9
+        ],
+        "28": [
+          10
+        ]
+      },
+      "captions": {
+        "1": 1,
+        "6": 2,
+        "20": 3
+      },
       "links": {
         "12": [
           "e49faaf95243e182"
@@ -3286,6 +3871,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 28,
       "links": {
         "3": [
           "de9db6f384cbc788"
@@ -3323,12 +3909,39 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 5,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6IxY662lnaZansOYahraPR/944ebce591f1e329775a9007130d67bb/millennium-expands-openai-access-cover.png?w=1280&q=90&fm=webp"
     },
     "a394222af432e9a5": {
       "summary": "50",
       "layout": "article",
       "hero": "https://assets.claude.com/f3c2d160aca624141f45c66ddaa66ebbd685fac6.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 57,
+      "notes": {
+        "1": 58,
+        "2": 59
+      },
+      "refs": {
+        "10": [
+          1
+        ],
+        "30": [
+          2
+        ]
+      },
+      "captions": {
+        "15": 1,
+        "18": 2,
+        "20": 3,
+        "23": 4,
+        "28": 5,
+        "31": 6,
+        "34": 7,
+        "41": 8
+      },
+      "accent": {
+        "0": "bold"
+      },
       "links": {
         "22": [
           "7951c5b8003d194f"
@@ -3402,6 +4015,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 6,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/Y0ZjSM8rBgj7Z3F9cncxV/06cf367b11a162c8180823d0bdff0daf/joint-statement-openai-anthropic-cryptography-cover.png?w=1280&q=90&fm=webp"
     },
     "a01aee818330be8c": {
@@ -3438,6 +4052,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 10,
       "links": {
         "7": [
           "3802aa15c4b6ae22"
@@ -3475,6 +4090,15 @@
       "summary": "52",
       "layout": "article",
       "hero": "https://assets.claude.com/e58bec1c4f7c64f79771cd9acc6719ae8cb06557.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 32,
+      "notes": {
+        "1": 33
+      },
+      "refs": {
+        "4": [
+          1
+        ]
+      },
       "levels": {
         "6": 3,
         "10": 3
@@ -3521,6 +4145,20 @@
         "safety-evaluations",
         "open-source"
       ],
+      "notesAt": 29,
+      "notes": {
+        "1": 30
+      },
+      "refs": {
+        "4": [
+          1
+        ]
+      },
+      "captions": {
+        "5": 1,
+        "14": 2,
+        "19": 3
+      },
       "links": {
         "0": [
           "8ed1599eb95bc766"
@@ -3554,6 +4192,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 39,
       "levels": {
         "9": 3,
         "17": 3,
@@ -3624,6 +4263,22 @@
         "how-people-use-ai",
         "human-flourishing"
       ],
+      "notesAt": 76,
+      "notes": {
+        "1": 77
+      },
+      "refs": {
+        "8": [
+          1
+        ]
+      },
+      "captions": {
+        "9": 1,
+        "19": 2,
+        "26": 3,
+        "29": 4,
+        "33": 5
+      },
       "links": {
         "75": [
           "f4efc55098543f59"
@@ -3673,6 +4328,12 @@
         "claude-code",
         "agents"
       ],
+      "captions": {
+        "24": 1,
+        "28": 2,
+        "29": 3,
+        "65": 4
+      },
       "levels": {
         "7": 3,
         "14": 3,
@@ -3720,6 +4381,24 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 17,
+      "notesAt": 18,
+      "notes": {
+        "1": 19,
+        "2": 20,
+        "3": 21
+      },
+      "refs": {
+        "2": [
+          1
+        ],
+        "3": [
+          2
+        ],
+        "13": [
+          3
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1280&h=900&fit=fill"
     },
     "cb268dfcb2ffdabc": {
@@ -3767,6 +4446,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 3,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5wDtbOaMHJ2NEE0g0RzKDz/e84ec68c58680cf5003d755ba417a421/cover.png?w=1280&q=90&fm=webp"
     },
     "29451cfad35c65c6": {
@@ -3809,6 +4489,16 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 46,
+      "notesAt": 47,
+      "notes": {
+        "1": 48
+      },
+      "refs": {
+        "43": [
+          1
+        ]
+      },
       "links": {
         "16": [
           "dec620cb7225d243"
@@ -3838,6 +4528,7 @@
         "company-announcements",
         "security"
       ],
+      "authorAt": 14,
       "links": {
         "1": [
           "caa9073cefb43725"
@@ -3857,6 +4548,13 @@
         "open-source",
         "transparency"
       ],
+      "captions": {
+        "9": 1,
+        "15": 2,
+        "21": 3,
+        "26": 4,
+        "29": 5
+      },
       "figures": [
         [
           9,
@@ -3916,6 +4614,7 @@
         "company-announcements"
       ],
       "deck": "by",
+      "authorAt": 10,
       "links": {
         "7": [
           "1a10f1676d46fc01"
@@ -3957,6 +4656,24 @@
         "agents",
         "compute-energy"
       ],
+      "captions": {
+        "7": 1,
+        "11": 2,
+        "16": 3,
+        "21": 4,
+        "24": 5,
+        "27": 6,
+        "30": 7,
+        "33": 8,
+        "35": 9,
+        "42": 10,
+        "47": 11,
+        "51": 12,
+        "55": 13,
+        "65": 14,
+        "74": 15,
+        "76": 16
+      },
       "levels": {
         "8": 3,
         "14": 3,
@@ -4071,6 +4788,7 @@
       "topics": [
         "science"
       ],
+      "authorAt": 81,
       "levels": {
         "34": 3,
         "37": 3,
@@ -4149,6 +4867,7 @@
         "science"
       ],
       "deck": "text",
+      "authorAt": 29,
       "figures": [
         [
           5,
@@ -4242,6 +4961,23 @@
         "economic-futures",
         "claude-for-enterprise"
       ],
+      "notesAt": 92,
+      "notes": {
+        "1": 93
+      },
+      "refs": {
+        "18": [
+          1
+        ]
+      },
+      "captions": {
+        "19": 1,
+        "24": 2,
+        "53": 3,
+        "57": 4,
+        "66": 5,
+        "76": 6
+      },
       "levels": {
         "63": 3,
         "69": 3,
@@ -4296,6 +5032,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 28,
       "figures": [
         [
           1,
@@ -4334,6 +5071,30 @@
         "safety-alignment"
       ],
       "deck": "by",
+      "authorAt": 18,
+      "notesAt": 19,
+      "notes": {
+        "1": 20,
+        "2": 21,
+        "3": 22,
+        "4": 23,
+        "5": 24
+      },
+      "refs": {
+        "1": [
+          1
+        ],
+        "4": [
+          2,
+          3
+        ],
+        "5": [
+          4
+        ],
+        "8": [
+          5
+        ]
+      },
       "links": {
         "3": [
           "e0f75446731d598c"
@@ -4360,6 +5121,15 @@
         "485b3725f878d0a2"
       ],
       "deck": "text",
+      "notesAt": 53,
+      "notes": {
+        "1": 54
+      },
+      "refs": {
+        "13": [
+          1
+        ]
+      },
       "levels": {
         "18": 3,
         "19": 4,
@@ -4429,6 +5199,7 @@
         "science"
       ],
       "deck": "text",
+      "authorAt": 33,
       "figures": [
         [
           1,
@@ -4458,6 +5229,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 85,
       "levels": {
         "21": 3,
         "23": 4,
@@ -4512,6 +5284,7 @@
         "6400feb681472530"
       ],
       "deck": "text",
+      "authorAt": 3,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2XdjFlF0ZNzLOArWC3W5h7/ad44c2e7d9bd6961e8de80666930f244/deploying-daybreak-red-cover.png?w=1280&q=90&fm=webp"
     },
     "e308a84a77ae00d8": {
@@ -4533,6 +5306,7 @@
         "intelligence-age"
       ],
       "deck": "by",
+      "authorAt": 27,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/40cLJb2v1njK0JUSAQyVLu/225cbe091659a0e229a4d6ba8a1c7277/the-silent-consensus-card-soft-focus-v3.png?w=1280&q=90&fm=webp"
     },
     "53d809d7420a3923": {
@@ -4565,6 +5339,13 @@
         "research",
         "safety-alignment"
       ],
+      "authorAt": 94,
+      "notesAt": 95,
+      "notes": {
+        "1": 96,
+        "2": 97,
+        "3": 98
+      },
       "levels": {
         "24": 3,
         "30": 4,
@@ -4650,6 +5431,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 170,
       "levels": {
         "16": 4,
         "22": 4,
@@ -4718,6 +5500,7 @@
         "f3899afd4d6a0a2d"
       ],
       "deck": "text",
+      "authorAt": 80,
       "levels": {
         "13": 3,
         "28": 3,
@@ -4815,6 +5598,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 27,
       "links": {
         "0": [
           "b9406ae170bd9133"
@@ -4835,6 +5619,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 9,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4SnfEKjmVoRPgSgiCy8IzI/1f454e874489f6c318c078766456ac70/le-groupe-figaro-and-openai-announce-partnership-cover.png?w=1280&q=90&fm=webp"
     },
     "5fe21d2b4ecab0b0": {
@@ -4847,6 +5632,13 @@
         "reasoning",
         "beneficial-deployments"
       ],
+      "captions": {
+        "18": 1,
+        "21": 2,
+        "27": 3,
+        "50": 4,
+        "52": 5
+      },
       "links": {
         "31": [
           "e49faaf95243e182"
@@ -4882,6 +5674,11 @@
       "cover": "https://assets.claude.com/6d8063c48d1b3397632daa51c8240476aad8cba3.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "8f6af8c44a4a1bfb": {
+      "authorAt": 60,
+      "notesAt": 61,
+      "notes": {
+        "1": 62
+      },
       "levels": {
         "19": 3,
         "21": 3,
@@ -4926,6 +5723,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 16,
       "links": {
         "12": [
           "9328fa400dd37e6b"
@@ -4943,6 +5741,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 32,
       "levels": {
         "14": 3,
         "16": 3,
@@ -4973,6 +5772,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 42,
       "levels": {
         "15": 3
       },
@@ -5003,6 +5803,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 16,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5c0RdO1eMpASEH79fHuJkt/2d8c656bd772ba036a6049d7cf9a2f0e/introducing-openai-for-chile-cover.png?w=1280&q=90&fm=webp"
     },
     "4e6009943a7de781": {
@@ -5032,6 +5833,7 @@
         "9935b53850acd722",
         "446ffdd3202a17c5"
       ],
+      "authorAt": 25,
       "links": {
         "7": [
           "d91fd06de7b8771e"
@@ -5062,6 +5864,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 31,
       "levels": {
         "9": 3
       },
@@ -5085,6 +5888,7 @@
         "science"
       ],
       "deck": "text",
+      "authorAt": 48,
       "links": {
         "42": [
           "2d7a5d6b20fff3cd"
@@ -5110,6 +5914,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 15,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/34LfcwNBjpeCtav2XM8FhI/462f77d234875c50af8cc3368e9c529c/lvmh-media-division-partnership-seo-v2.png?w=1280&h=900&fit=fill"
     },
     "9fe6d2ae73e55f52": {
@@ -5121,6 +5926,30 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 40,
+      "notesAt": 41,
+      "notes": {
+        "1": 42,
+        "2": 43,
+        "3": 44,
+        "4": 45,
+        "5": 46
+      },
+      "refs": {
+        "15": [
+          1
+        ],
+        "16": [
+          2
+        ],
+        "25": [
+          3
+        ],
+        "31": [
+          4,
+          5
+        ]
+      },
       "levels": {
         "4": 3,
         "11": 3,
@@ -5150,6 +5979,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 43,
       "levels": {
         "9": 3,
         "10": 4,
@@ -5170,6 +6000,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 79,
       "levels": {
         "48": 3,
         "50": 3,
@@ -5205,6 +6036,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 18,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7j93AvZKxba2iNSQCVuVP8/911c09306e272d78d8139431c58d8ac1/the-king-s-trust-and-openai-launch-1m-partnership-cover.png?w=1280&q=90&fm=webp"
     },
     "3d4aeac88b69acfa": {
@@ -5240,6 +6072,15 @@
       "topics": [
         "science"
       ],
+      "authorAt": 32,
+      "refs": {
+        "17": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
       "links": {
         "0": [
           "33b95c2112c46efd"
@@ -5260,6 +6101,7 @@
         "64ddfb139fec8a1c",
         "00427e47df5ef306"
       ],
+      "authorAt": 11,
       "links": {
         "7": [
           "2c827cba158d2f26",
@@ -5276,6 +6118,23 @@
       "summary": "57",
       "layout": "article",
       "hero": "https://assets.claude.com/bab5121b9ac9a4bc3d4f5a212714bb21736398e8.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 79,
+      "notes": {
+        "1": 80,
+        "2": 81,
+        "3": 82
+      },
+      "refs": {
+        "3": [
+          1
+        ],
+        "52": [
+          2
+        ],
+        "59": [
+          3
+        ]
+      },
       "levels": {
         "6": 3,
         "9": 3,
@@ -5349,6 +6208,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "1": [
           "dec620cb7225d243"
@@ -5434,10 +6294,12 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 6,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6HZUyiPHKA2TTITsjtH4Ma/171dabc64ded09753292449f8d599c10/a-global-commitment-to-secure-a-better-future-for-every-child-cover.png?w=1280&q=90&fm=webp"
     },
     "35bcc4b3dafe10f2": {
       "deck": "text",
+      "authorAt": 12,
       "cover": "https://cdn.openai.com/mdx-assets/d82e4111-da6a-4d2b-a846-db3958b5df75/chatgpt-ads-increases-its-market-presence-in-44-countries-seo.e1ce21ae.png"
     },
     "65b96c238445cded": {
@@ -5478,6 +6340,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 28,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1xM6UVTcHLBSPyEgaezNtb/9e28e813c1d3f25564da209e17526702/chatgpt-plus-for-veterans-social.png?w=1280&h=900&fit=fill"
     },
     "55ff14dc4213127d": {
@@ -5514,6 +6377,16 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 20,
+      "notesAt": 21,
+      "notes": {
+        "1": 22
+      },
+      "refs": {
+        "8": [
+          1
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5hU7ON7hfir24W1E1vtQLV/8eb49679510e09c2d19d0ad918229de4/helping-caregivers-use-ai-in-everyday-life-social.png?w=1280&h=900&fit=fill"
     },
     "991ad48e8559b2fe": {
@@ -5526,6 +6399,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "16": [
           "6ac27c68838b29ee"
@@ -5565,6 +6439,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 17,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/31dARlakgeBjEGDjdpJO19/7f707711c640f606dafacb1854d2a673/closing-the-ai-guidance-gap-in-education-social.png?w=1280&h=900&fit=fill"
     },
     "9092d5eb66f29547": {
@@ -5592,6 +6467,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 46,
       "levels": {
         "17": 3,
         "34": 3
@@ -5622,6 +6498,34 @@
     },
     "1f23fe23a180f18b": {
       "summary": "19",
+      "poster": "https://assets.claude.com/4ebdefdcc0b9be552f65cd329eccebf277ddab74.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 162,
+      "notes": {
+        "1": 163,
+        "2": 164,
+        "3": 165,
+        "4": 166,
+        "5": 167,
+        "6": 168
+      },
+      "refs": {
+        "75": [
+          1,
+          2
+        ],
+        "90": [
+          3
+        ],
+        "99": [
+          4
+        ],
+        "135": [
+          5
+        ],
+        "138": [
+          6
+        ]
+      },
       "levels": {
         "85": 3,
         "88": 3,
@@ -5650,22 +6554,22 @@
       "figures": [
         [
           55,
-          "https://assets.claude.com/36cbf7ed8431034d95a61bc6757fa975b26f0daf.webm",
+          "https://assets.claude.com/4ebdefdcc0b9be552f65cd329eccebf277ddab74.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
           90,
-          "https://assets.claude.com/e35c7ec272d23ba30b360fa1130e5fc03d0f26cc.webm",
+          "https://assets.claude.com/0fb9a8c6c671f641fbfcd750d5cc880d8157a325.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
           106,
-          "https://assets.claude.com/f079d087caf0316cf32a0e3e1864311c16887395.webm",
+          "https://assets.claude.com/7ae03318539393ac87d87de9b26b479a01a44256.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
           108,
-          "https://assets.claude.com/55746b9b0dd3e76d36a38998162cc852d5f92edc.webm",
+          "https://assets.claude.com/f71d5d0e5e379d30dc7eafefb4b1e77b9846e6cc.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ]
       ],
@@ -5682,6 +6586,28 @@
         "partnerships",
         "discovery"
       ],
+      "notesAt": 34,
+      "notes": {
+        "1": 35,
+        "2": 36
+      },
+      "refs": {
+        "0": [
+          1
+        ],
+        "17": [
+          2
+        ]
+      },
+      "captions": {
+        "5": 1,
+        "10": 2,
+        "15": 3,
+        "23": 4,
+        "28": 5,
+        "29": 6,
+        "30": 7
+      },
       "links": {
         "32": [
           "25493a43cba550c7"
@@ -5734,6 +6660,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 9,
       "links": {
         "1": [
           "b1215e1aefc04c61"
@@ -5753,6 +6680,7 @@
         "0f01adb2acab0a67",
         "2fc54b690d7b20a2"
       ],
+      "authorAt": 36,
       "levels": {
         "13": 3,
         "14": 3,
@@ -5826,6 +6754,12 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/R7jAHAGqWOWrYCWsKdqvh/ae1842d55734f243d187c8c3e3a93c19/kuken-social.png?w=1280&h=900&fit=fill"
     },
     "81209450b91a7acb": {
+      "notesAt": 29,
+      "notes": {
+        "1": 30,
+        "2": 31,
+        "3": 32
+      },
       "figures": [
         [
           1,
@@ -5849,6 +6783,28 @@
         "research-programs",
         "life-sciences"
       ],
+      "notesAt": 48,
+      "notes": {
+        "1": 49,
+        "2": 50,
+        "3": 51
+      },
+      "refs": {
+        "28": [
+          1
+        ],
+        "31": [
+          2
+        ],
+        "42": [
+          3
+        ]
+      },
+      "captions": {
+        "18": 1,
+        "30": 2,
+        "44": 3
+      },
       "figures": [
         [
           30,
@@ -5872,6 +6828,23 @@
         "context-engineering",
         "agent-memory"
       ],
+      "captions": {
+        "5": 1,
+        "10": 2,
+        "17": 3,
+        "25": 4,
+        "33": 5,
+        "40": 6,
+        "43": 7,
+        "46": 8,
+        "49": 9,
+        "53": 10,
+        "56": 11,
+        "58": 12,
+        "63": 13,
+        "68": 14,
+        "75": 15
+      },
       "levels": {
         "6": 3,
         "11": 3,
@@ -5972,6 +6945,38 @@
         "safety-evaluations",
         "claude-opus"
       ],
+      "notesAt": 70,
+      "notes": {
+        "1": 71,
+        "2": 72,
+        "3": 73,
+        "4": 74,
+        "5": 75
+      },
+      "refs": {
+        "6": [
+          1
+        ],
+        "8": [
+          2
+        ],
+        "20": [
+          3
+        ],
+        "22": [
+          4
+        ],
+        "28": [
+          5
+        ]
+      },
+      "captions": {
+        "10": 1,
+        "13": 2,
+        "19": 3,
+        "23": 4,
+        "35": 6
+      },
       "levels": {
         "9": 3,
         "14": 3,
@@ -6028,6 +7033,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 8,
       "links": {
         "0": [
           "081601c279be28d3"
@@ -6045,6 +7051,7 @@
         "7686e777aa8296aa",
         "88f5bfc0a828ea1a"
       ],
+      "authorAt": 103,
       "levels": {
         "11": 3,
         "31": 3,
@@ -6176,6 +7183,62 @@
         "productivity",
         "claude-code"
       ],
+      "notesAt": 133,
+      "notes": {
+        "1": 134,
+        "2": 135,
+        "3": 136,
+        "4": 137,
+        "5": 138,
+        "6": 139,
+        "7": 140,
+        "8": 141,
+        "9": 142
+      },
+      "refs": {
+        "21": [
+          1,
+          2
+        ],
+        "23": [
+          3
+        ],
+        "25": [
+          4
+        ],
+        "28": [
+          5
+        ],
+        "30": [
+          6
+        ],
+        "32": [
+          7
+        ],
+        "40": [
+          8
+        ],
+        "42": [
+          9
+        ]
+      },
+      "captions": {
+        "24": 1,
+        "26": 2,
+        "31": 3,
+        "34": 4,
+        "39": 5,
+        "41": 6,
+        "43": 7,
+        "49": 8,
+        "53": 9,
+        "56": 10,
+        "59": 11,
+        "61": 12,
+        "70": 13,
+        "75": 14,
+        "86": 15
+      },
       "levels": {
         "65": 3,
         "71": 3,
@@ -6287,6 +7350,12 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 46,
+      "refs": {
+        "3": [
+          1
+        ]
+      },
       "levels": {
         "4": 4
       },
@@ -6346,6 +7415,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 51,
       "links": {
         "3": [
           "fbaa86a829ad59fd",
@@ -6387,6 +7457,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 19,
       "links": {
         "4": [
           "082c4173c70b0451",
@@ -6396,6 +7467,10 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3tfG1ium2HchPnPJartCV6/bd2d0a4c101b0a41440cc45adefa35cd/setting-a-new-standard-for-responsible-ai-infrastructure-social.png?w=1280&h=900&fit=fill"
     },
     "2d1d326185a62641": {
+      "notesAt": 25,
+      "notes": {
+        "1": 26
+      },
       "figures": [
         [
           1,
@@ -6427,6 +7502,11 @@
         "agents",
         "research-programs"
       ],
+      "captions": {
+        "7": 1,
+        "17": 2,
+        "26": 3
+      },
       "links": {
         "0": [
           "73e86071f981e7f0"
@@ -6460,6 +7540,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 11,
       "links": {
         "2": [
           "277870ffc8d71544"
@@ -6484,6 +7565,7 @@
         "product-releases",
         "security"
       ],
+      "authorAt": 11,
       "links": {
         "9": [
           "5d3aff0aba5d0b8a"
@@ -6501,6 +7583,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 101,
       "levels": {
         "36": 3,
         "38": 4,
@@ -6554,6 +7637,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 27,
       "figures": [
         [
           14,
@@ -6581,6 +7665,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 31,
       "links": {
         "4": [
           "039a4975e102cb53"
@@ -6620,6 +7705,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 12,
       "figures": [
         [
           1,
@@ -6639,6 +7725,27 @@
         "open-source",
         "coding"
       ],
+      "notesAt": 95,
+      "notes": {
+        "1": 96,
+        "2": 97,
+        "3": 98,
+        "4": 99
+      },
+      "refs": {
+        "13": [
+          1
+        ],
+        "28": [
+          2
+        ],
+        "30": [
+          3
+        ],
+        "72": [
+          4
+        ]
+      },
       "levels": {
         "26": 3,
         "29": 3,
@@ -6661,6 +7768,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 164,
       "levels": {
         "11": 3,
         "16": 3,
@@ -6718,6 +7826,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 20,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/0147SbQFof5ozkgFJTdG0j/1daae8bb107fb504ef83be52e10e550f/introducing-the-grid-protectors-program-social.png?w=1280&h=900&fit=fill"
     },
     "0d297090385ad5a7": {
@@ -6728,6 +7837,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 9,
       "links": {
         "3": [
           "bca108e4c77bd86b"
@@ -6756,6 +7866,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 24,
       "levels": {
         "5": 3,
         "7": 3,
@@ -6773,6 +7884,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 27,
       "levels": {
         "8": 3,
         "11": 3,
@@ -6853,6 +7965,7 @@
         "company-announcements",
         "global-affairs"
       ],
+      "authorAt": 10,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/MWZNeudWSxYE1AOyORvmG/e5efa65f5cba9117c53a77ab1be52d82/dan-driscoll-joins-openai-cover.png?w=1280&q=90&fm=webp"
     },
     "f3c86b7c7d650db1": {
@@ -6925,6 +8038,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 7,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4fvNR0KxKmPYu4fRXtEgKp/4a522ef61a6f983b0b65ad39c2a71e4c/websites-toeexpress-ai-training-preferences-social.png?w=1280&h=900&fit=fill"
     },
     "a86d24c59c826150": {
@@ -6936,6 +8050,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 19,
       "links": {
         "13": [
           "c3b0ed374d416807"
@@ -6956,6 +8071,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 73,
       "levels": {
         "24": 3,
         "26": 3,
@@ -6989,6 +8105,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 24,
       "links": {
         "1": [
           "e0f75446731d598c"
@@ -7006,6 +8123,7 @@
         "security",
         "safety-alignment"
       ],
+      "authorAt": 69,
       "levels": {
         "9": 3,
         "12": 3,
@@ -7111,6 +8229,11 @@
       "cover": "https://assets.claude.com/904110e8f07a85310dc0ff53da796e740348466b.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "16681fd606d5f699": {
+      "notesAt": 26,
+      "notes": {
+        "1": 27,
+        "2": 28
+      },
       "figures": [
         [
           1,
@@ -7135,6 +8258,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 21,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/Gp8jNpLlW9YG0p7vG3UfM/c73fa4b5caa4ad978b022dc0123b801b/openai-servicenow-partnership-expansion-social.png?w=1280&h=900&fit=fill"
     },
     "e2ed7680c50ae3f0": {
@@ -7144,6 +8268,7 @@
         "200a5d3dd39c6bfb"
       ],
       "deck": "text",
+      "authorAt": 113,
       "levels": {
         "24": 3,
         "30": 3,
@@ -7321,6 +8446,12 @@
         "sycophancy",
         "alignment"
       ],
+      "captions": {
+        "6": 1,
+        "25": 2,
+        "29": 3,
+        "32": 4
+      },
       "figures": [
         [
           6,
@@ -7388,6 +8519,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 16,
       "links": {
         "2": [
           "db7b9e6fe248e314"
@@ -7427,6 +8559,7 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3MXN8yaWRaIYfhebDhB9oe/234b309da77eba8ac8bce11f880a31df/greptile-connections-card.png?w=1280&q=90&fm=webp"
     },
     "35e334c198740f74": {
+      "authorAt": 18,
       "cover": "https://cdn.openai.com/mdx-assets/71f084db-a08b-48c5-b96e-5fbdc21a1a00/terra-art-card-16x9.0394724b.png"
     },
     "8eb6001a836a6e50": {
@@ -7438,6 +8571,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 40,
       "links": {
         "16": [
           "00427e47df5ef306"
@@ -7454,6 +8588,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 8,
       "links": {
         "0": [
           "d6b9f5e651b1891e"
@@ -7474,6 +8609,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 20,
       "levels": {
         "16": 4
       },
@@ -7508,6 +8644,7 @@
       "related": [
         "49857bbbb2f8af4d"
       ],
+      "authorAt": 17,
       "figures": [
         [
           18,
@@ -7532,6 +8669,31 @@
         "reward-hacking",
         "partnerships"
       ],
+      "captions": {
+        "10": 1,
+        "22": 2,
+        "46": 3,
+        "48": 4,
+        "53": 5,
+        "56": 6,
+        "58": 7,
+        "60": 8,
+        "62": 9,
+        "66": 10,
+        "68": 11,
+        "70": 12,
+        "72": 13,
+        "74": 14,
+        "76": 15,
+        "80": 16,
+        "83": 17,
+        "85": 18,
+        "88": 19,
+        "92": 20,
+        "95": 21,
+        "100": 22,
+        "102": 23
+      },
       "levels": {
         "44": 3,
         "54": 3,
@@ -7689,6 +8851,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 148,
       "levels": {
         "45": 3,
         "49": 3,
@@ -7726,6 +8889,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 65,
       "levels": {
         "15": 3,
         "17": 3,
@@ -7788,6 +8952,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 10,
       "links": {
         "7": [
           "10538c022345675d"
@@ -7834,6 +8999,47 @@
         "open-source",
         "partnerships"
       ],
+      "notesAt": 64,
+      "notes": {
+        "1": 65,
+        "2": 66,
+        "3": 67,
+        "4": 68,
+        "5": 69,
+        "6": 70,
+        "7": 71
+      },
+      "refs": {
+        "6": [
+          1
+        ],
+        "14": [
+          2
+        ],
+        "16": [
+          3
+        ],
+        "17": [
+          4
+        ],
+        "24": [
+          5
+        ],
+        "29": [
+          6
+        ],
+        "37": [
+          7
+        ]
+      },
+      "captions": {
+        "15": 1,
+        "18": 2,
+        "20": 3,
+        "45": 4,
+        "48": 5,
+        "50": 6
+      },
       "levels": {
         "32": 3,
         "35": 3,
@@ -7869,6 +9075,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 40,
       "levels": {
         "19": 4,
         "28": 3,
@@ -7899,6 +9106,7 @@
         "ai-adoption"
       ],
       "deck": "text",
+      "authorAt": 67,
       "links": {
         "45": [
           "839f7a51d7b587ae",
@@ -7951,6 +9159,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 11,
       "links": {
         "0": [
           "2015b07b78a1afec"
@@ -8000,6 +9209,7 @@
         "safety-alignment",
         "company-announcements"
       ],
+      "authorAt": 17,
       "links": {
         "9": [
           "df8f12302a5b421a"
@@ -8022,6 +9232,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 13,
       "figures": [
         [
           14,
@@ -8041,6 +9252,7 @@
         "security",
         "product-releases"
       ],
+      "authorAt": 41,
       "links": {
         "3": [
           "1380f7766171a5a6"
@@ -8061,6 +9273,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "2": [
           "8393c843a171d723",
@@ -8079,6 +9292,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 26,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5UED38veljkDWUT9l9b6eR/5d17087c963ea51bf01c1fbd754f19d9/scaling-ai-biological-data-cover.png?w=1280&q=90&fm=webp"
     },
     "3fe372fb2e8166f0": {
@@ -8099,6 +9313,7 @@
         "engineering"
       ],
       "deck": "by",
+      "authorAt": 67,
       "levels": {
         "22": 3,
         "30": 3,
@@ -8153,6 +9368,7 @@
         "global-affairs",
         "security"
       ],
+      "authorAt": 7,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7s66NRbeeddt0jh03kqYVr/e24d600e7890401b9ee82255ec7cb915/empowering-cyber-defenders-cover.png?w=1280&q=90&fm=webp"
     },
     "483ab5238e88e578": {
@@ -8193,6 +9409,23 @@
         "research-programs",
         "global-health"
       ],
+      "notesAt": 42,
+      "notes": {
+        "1": 43,
+        "2": 44,
+        "3": 45
+      },
+      "refs": {
+        "3": [
+          1
+        ],
+        "21": [
+          2
+        ],
+        "27": [
+          3
+        ]
+      },
       "levels": {
         "9": 3,
         "19": 4,
@@ -8214,11 +9447,6 @@
         ]
       },
       "figures": [
-        [
-          1,
-          "https://assets.claude.com/ed77ef7e1a1fc40d96df2ffb4eeaad008ccb702f.mp4",
-          0
-        ],
         [
           15,
           "https://assets.claude.com/a75592f9509840d8fe7b9137d4b76197342f9395.png?w=1280&q=70&fm=webp&fit=max",
@@ -8293,6 +9521,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 11,
       "figures": [
         [
           12,
@@ -8311,6 +9540,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 26,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1wQpFFie9sKfVWvApPYyn5/db28adb6a2dfdfdef39fb548fca8913d/low_resource_programming__SEO_Card__3_.png?w=1280&h=900&fit=fill"
     },
     "a0595c813318ccae": {
@@ -8341,6 +9571,43 @@
         "productivity",
         "economic-growth"
       ],
+      "notesAt": 74,
+      "notes": {
+        "1": 75,
+        "2": 76,
+        "3": 77,
+        "4": 78,
+        "5": 79,
+        "6": 80
+      },
+      "refs": {
+        "9": [
+          1,
+          2
+        ],
+        "29": [
+          3
+        ],
+        "45": [
+          4
+        ],
+        "48": [
+          5
+        ],
+        "56": [
+          6
+        ]
+      },
+      "captions": {
+        "18": 1,
+        "22": 2,
+        "26": 3,
+        "32": 4,
+        "37": 5,
+        "42": 6,
+        "53": 7,
+        "59": 8
+      },
       "levels": {
         "14": 3,
         "27": 4,
@@ -8420,6 +9687,25 @@
         "agents",
         "how-people-use-ai"
       ],
+      "notesAt": 83,
+      "notes": {
+        "1": 84
+      },
+      "refs": {
+        "13": [
+          1
+        ]
+      },
+      "captions": {
+        "17": 1,
+        "25": 2,
+        "27": 3,
+        "32": 4,
+        "36": 5,
+        "45": 6,
+        "48": 7,
+        "52": 8
+      },
       "levels": {
         "2": 3,
         "7": 3,
@@ -8623,6 +9909,23 @@
         "partnerships",
         "race-to-the-top"
       ],
+      "notesAt": 25,
+      "notes": {
+        "1": 26,
+        "2": 27,
+        "3": 28
+      },
+      "refs": {
+        "13": [
+          1
+        ],
+        "14": [
+          2
+        ],
+        "22": [
+          3
+        ]
+      },
       "links": {
         "1": [
           "5ec4e61a2a5169eb"
@@ -8644,6 +9947,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 61,
       "levels": {
         "20": 3,
         "22": 3,
@@ -8665,6 +9969,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 13,
       "figures": [
         [
           10,
@@ -8694,6 +9999,19 @@
         "how-people-use-ai",
         "limits-on-abuse"
       ],
+      "notesAt": 30,
+      "notes": {
+        "1": 31,
+        "2": 32
+      },
+      "refs": {
+        "3": [
+          1
+        ],
+        "5": [
+          2
+        ]
+      },
       "levels": {
         "2": 3,
         "21": 3,
@@ -8803,6 +10121,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 10,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1KGRRdbE0ggm4hqHd64ywl/f55ce61c0c7e3097ed6ed3744248c343/the-eus-next-chapter-in-ai-is-agentic-cover.png?w=1280&q=90&fm=webp"
     },
     "ff44501d216cdf26": {
@@ -8815,6 +10134,19 @@
         "productivity",
         "claude-code"
       ],
+      "notesAt": 54,
+      "notes": {
+        "1": 55,
+        "2": 56
+      },
+      "refs": {
+        "13": [
+          2
+        ],
+        "23": [
+          1
+        ]
+      },
       "levels": {
         "5": 3,
         "12": 3,
@@ -8917,6 +10249,11 @@
         "agents",
         "measurement-and-mitigation"
       ],
+      "accent": {
+        "55": "bold",
+        "56": "bold",
+        "57": "bold"
+      },
       "levels": {
         "13": 3,
         "24": 3,
@@ -9206,6 +10543,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 82,
       "levels": {
         "10": 3,
         "16": 3,
@@ -9287,6 +10625,23 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/59gWIyg4DMtitwWO9AW6Af/9c66b1544d2b8d55f98703da82eeb5cf/false-front-operations-social.png?w=1280&h=900&fit=fill"
     },
     "98206229e61a13c2": {
+      "notesAt": 80,
+      "notes": {
+        "1": 81,
+        "2": 82
+      },
+      "refs": {
+        "1": [
+          1
+        ],
+        "2": [
+          2
+        ]
+      },
+      "accent": {
+        "47": "bold",
+        "48": "bold"
+      },
       "links": {
         "67": [
           "a3c8e138d995ff55",
@@ -9305,6 +10660,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 31,
       "links": {
         "2": [
           "c3b0ed374d416807"
@@ -9368,6 +10724,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 40,
       "levels": {
         "3": 3,
         "8": 3,
@@ -9443,6 +10800,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 8,
       "links": {
         "1": [
           "2c827cba158d2f26"
@@ -9457,6 +10815,24 @@
         "88f5bfc0a828ea1a"
       ],
       "deck": "text",
+      "authorAt": 26,
+      "notesAt": 27,
+      "notes": {
+        "1": 28,
+        "2": 29,
+        "3": 30
+      },
+      "refs": {
+        "4": [
+          1
+        ],
+        "9": [
+          2
+        ],
+        "11": [
+          3
+        ]
+      },
       "links": {
         "1": [
           "039a4975e102cb53"
@@ -9473,6 +10849,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 16,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3fWFo3Rbu3ABBh0ctAldTR/1790adae24af280abbb937cd88cb4957/atlassian-card-official.png?w=1280&q=90&fm=webp"
     },
     "d2b5b29b4c815525": {
@@ -9500,6 +10877,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 26,
       "figures": [
         [
           1,
@@ -9536,6 +10914,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 92,
       "levels": {
         "3": 3,
         "11": 3,
@@ -9667,6 +11046,7 @@
         "577ddf6b90e6d70b"
       ],
       "deck": "text",
+      "authorAt": 76,
       "levels": {
         "41": 3,
         "53": 3
@@ -9735,6 +11115,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 17,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6sZopZBu8aHeeYeb8H6IS1/945a5ed2fcd3a837554c8ac49a38cdf6/how-albertsons-companies-is-reimagining-retail-from-the-inside-out-seo.png?w=1280&h=900&fit=fill"
     },
     "2167384f51e2a446": {
@@ -9779,6 +11160,65 @@
         "economic-futures",
         "measurement-and-mitigation"
       ],
+      "notesAt": 275,
+      "notes": {
+        "1": 276,
+        "2": 277,
+        "3": 278,
+        "4": 279,
+        "5": 280,
+        "6": 281,
+        "7": 282,
+        "8": 283,
+        "9": 284,
+        "10": 285,
+        "11": 286,
+        "12": 287,
+        "13": 288,
+        "14": 289,
+        "15": 290,
+        "16": 291,
+        "17": 292,
+        "18": 293,
+        "19": 294,
+        "20": 295,
+        "21": 296,
+        "22": 297,
+        "23": 298,
+        "24": 299,
+        "25": 300,
+        "26": 301,
+        "27": 302,
+        "28": 303,
+        "29": 304,
+        "30": 305,
+        "31": 306,
+        "32": 307,
+        "33": 308,
+        "34": 309,
+        "35": 310,
+        "36": 311,
+        "37": 312,
+        "38": 313,
+        "39": 314,
+        "40": 315,
+        "41": 316,
+        "42": 317,
+        "43": 318,
+        "44": 319,
+        "45": 320,
+        "46": 321
+      },
+      "captions": {
+        "26": 1,
+        "34": 2,
+        "42": 3,
+        "45": 4,
+        "55": 5,
+        "62": 6,
+        "76": 7,
+        "83": 8
+      },
       "levels": {
         "99": 4
       },
@@ -9835,6 +11275,16 @@
       "topics": [
         "security"
       ],
+      "authorAt": 21,
+      "notesAt": 22,
+      "notes": {
+        "1": 23
+      },
+      "refs": {
+        "6": [
+          1
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7MP5Bq8wKRpAAnnhqfdA8o/3ca1f00ae7ec16c5a569eb6195e24c90/disrupting-a-coordinated-model-distillation-campaign-seo.png?w=1280&h=900&fit=fill"
     },
     "061338e668ed6974": {
@@ -9847,6 +11297,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 39,
       "links": {
         "2": [
           "52e46e8371e1f699"
@@ -9937,6 +11388,35 @@
         "safety-evaluations",
         "open-source"
       ],
+      "notesAt": 33,
+      "notes": {
+        "1": 34,
+        "2": 35,
+        "3": 36,
+        "4": 37
+      },
+      "refs": {
+        "9": [
+          1
+        ],
+        "16": [
+          2
+        ],
+        "18": [
+          3
+        ],
+        "20": [
+          4
+        ]
+      },
+      "captions": {
+        "5": 1,
+        "10": 2,
+        "12": 3,
+        "19": 4,
+        "25": 5,
+        "27": 6
+      },
       "figures": [
         [
           5,
@@ -9976,6 +11456,7 @@
         "73461b3e97af0d93",
         "6071f63e21f64254"
       ],
+      "authorAt": 54,
       "levels": {
         "2": 3,
         "10": 3,
@@ -10016,6 +11497,7 @@
         "product-releases",
         "company-announcements"
       ],
+      "authorAt": 56,
       "levels": {
         "31": 3,
         "35": 3,
@@ -10057,6 +11539,24 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2TCcE1IdEPpWT2vaC3PDWu/e78bceb30c38422b1461a2326838e762/Art_Card___1_1_1080x1080.png?w=1280&q=90&fm=webp"
     },
     "96828b99e24f336d": {
+      "notesAt": 107,
+      "notes": {
+        "1": 108,
+        "2": 109,
+        "3": 110,
+        "4": 111
+      },
+      "refs": {
+        "35": [
+          2
+        ],
+        "40": [
+          3
+        ]
+      },
+      "accent": {
+        "76": "bold"
+      },
       "levels": {
         "96": 3,
         "100": 3
@@ -10121,6 +11621,7 @@
         "company-announcements",
         "safety-alignment"
       ],
+      "authorAt": 33,
       "links": {
         "3": [
           "34e62ff4c7cf4def"
@@ -10143,6 +11644,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 46,
       "links": {
         "0": [
           "e0f75446731d598c"
@@ -10162,6 +11664,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 30,
       "links": {
         "4": [
           "4a36ea7ba6bb268a"
@@ -10273,6 +11776,112 @@
         "research-programs",
         "claude-s-character"
       ],
+      "notesAt": 110,
+      "notes": {
+        "1": 111,
+        "2": 112,
+        "3": 113,
+        "4": 114,
+        "5": 115,
+        "6": 116,
+        "7": 117,
+        "8": 118,
+        "9": 119,
+        "10": 120,
+        "11": 121,
+        "12": 122,
+        "13": 123,
+        "14": 124,
+        "15": 125,
+        "16": 126,
+        "17": 127,
+        "18": 128,
+        "19": 129,
+        "20": 130,
+        "21": 131,
+        "22": 132,
+        "23": 133,
+        "24": 134,
+        "25": 135,
+        "26": 136,
+        "27": 137
+      },
+      "refs": {
+        "14": [
+          1
+        ],
+        "19": [
+          2
+        ],
+        "21": [
+          3
+        ],
+        "22": [
+          4
+        ],
+        "23": [
+          5,
+          6
+        ],
+        "24": [
+          7
+        ],
+        "28": [
+          8
+        ],
+        "29": [
+          9
+        ],
+        "35": [
+          10
+        ],
+        "36": [
+          11
+        ],
+        "39": [
+          12
+        ],
+        "41": [
+          13
+        ],
+        "44": [
+          15
+        ],
+        "45": [
+          16,
+          17
+        ],
+        "50": [
+          19,
+          20
+        ],
+        "56": [
+          21
+        ],
+        "58": [
+          22
+        ],
+        "62": [
+          23,
+          24
+        ],
+        "65": [
+          25
+        ],
+        "71": [
+          26
+        ],
+        "78": [
+          27
+        ]
+      },
+      "captions": {
+        "17": 1,
+        "26": 2,
+        "42": 4,
+        "46": 5,
+        "60": 6
+      },
       "figures": [
         [
           17,
@@ -10332,6 +11941,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 18,
       "links": {
         "6": [
           "2f8d9b98fc157bb3"
@@ -10378,6 +11988,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 10,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5TR3Q7ZcZJbqxGHYfksNSt/de1f57d45927c818631c58ffedb01346/openai-extends-cyber-access-to-ukraine-for-civilian-defense-seo.png?w=1280&h=900&fit=fill"
     },
     "4e56c7312349a760": {
@@ -10428,6 +12039,7 @@
         "global-affairs",
         "safety-alignment"
       ],
+      "authorAt": 36,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/MD52BCLFjD4H7Kf1wiCnz/56e1b7f4a0eaa3f90e62d36799987269/sam-altman-s-remarks-at-the-united-nations-security-council-seo.png?w=1280&h=900&fit=fill"
     },
     "3d7b9aab56c8f4fe": {
@@ -10437,6 +12049,10 @@
         "88f5bfc0a828ea1a"
       ],
       "deck": "text",
+      "authorAt": 56,
+      "accent": {
+        "31": "bold"
+      },
       "links": {
         "54": [
           "c3b0ed374d416807"
@@ -10454,6 +12070,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 19,
       "links": {
         "16": [
           "8a7cdd78fd483859"
@@ -10470,6 +12087,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 10,
       "links": {
         "2": [
           "dca7adc62d79fe1c"
@@ -10487,6 +12105,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 20,
       "figures": [
         [
           8,
@@ -10497,6 +12116,15 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/54XrkC2PjMSkrDcHjY0L2j/403cfe92efa0592525d62bded987ce5c/grab-and-openai-bring-practical-ai-skills-to-southeast-asia-cover.png?w=1280&q=90&fm=webp"
     },
     "ec3fa700ebba74f4": {
+      "accent": {
+        "26": "bold",
+        "29": "bold",
+        "102": "bold",
+        "104": "bold",
+        "114": "bold",
+        "116": "bold",
+        "123": "bold"
+      },
       "levels": {
         "147": 3,
         "154": 3,
@@ -10540,6 +12168,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 22,
       "figures": [
         [
           7,
@@ -10556,6 +12185,7 @@
         "9935b53850acd722"
       ],
       "deck": "text",
+      "authorAt": 62,
       "levels": {
         "6": 3,
         "14": 3,
@@ -10599,6 +12229,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 48,
       "links": {
         "1": [
           "e0f75446731d598c"
@@ -10647,6 +12278,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 17,
       "links": {
         "0": [
           "2c827cba158d2f26"
@@ -10672,6 +12304,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 38,
       "links": {
         "0": [
           "e0f75446731d598c"
@@ -10706,6 +12339,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 26,
       "levels": {
         "7": 3,
         "10": 3,
@@ -10846,6 +12480,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 53,
       "levels": {
         "8": 3,
         "16": 3
@@ -10859,6 +12494,29 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5nKwJBPqWZBjTJ2BWxguU/96ed72fb0f3b5f4c468e1a1009bbf30f/introducing-astra-for-law-seo-image.png?w=1280&h=900&fit=fill"
     },
     "044e6af5229b5573": {
+      "notesAt": 74,
+      "notes": {
+        "1": 75,
+        "2": 76,
+        "3": 77,
+        "4": 78
+      },
+      "refs": {
+        "12": [
+          1
+        ],
+        "43": [
+          2
+        ]
+      },
+      "accent": {
+        "24": "bold",
+        "25": "bold",
+        "26": "bold",
+        "29": "bold",
+        "32": "bold",
+        "35": "bold"
+      },
       "levels": {
         "53": 3,
         "60": 3,
@@ -10883,6 +12541,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 21,
       "links": {
         "17": [
           "3447f8d32f7ed63d"
@@ -10900,6 +12559,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 22,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/fHwkKLVG8WFHvuUPqMXtz/1c49ba0859fe1e1e21f5d64f692490f5/reimagining-advertising-with-ai-cover.png?w=1280&q=90&fm=webp"
     },
     "27cd99b1dbe34420": {
@@ -10921,6 +12581,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 56,
       "levels": {
         "34": 3,
         "36": 4,
@@ -10986,6 +12647,7 @@
         "research",
         "safety-alignment"
       ],
+      "authorAt": 38,
       "links": {
         "1": [
           "34e62ff4c7cf4def",
@@ -11007,6 +12669,16 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 24,
+      "notesAt": 25,
+      "notes": {
+        "1": 26
+      },
+      "refs": {
+        "10": [
+          1
+        ]
+      },
       "levels": {
         "12": 3
       },
@@ -11021,6 +12693,18 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2jmyTNjTKCj9B3jyQBjFMr/24da3865e110be70e6e93b196cfd752c/blog-art-card-option040-v001.png?w=1280&q=90&fm=webp"
     },
     "a9839c0abb074999": {
+      "poster": "https://assets.claude.com/e646a57f206ecd4def44f1b5bae87d2973ebe8ca.jpg?w=1280&q=70&fm=webp&fit=max",
+      "notesAt": 137,
+      "notes": {
+        "1": 138,
+        "2": 139,
+        "3": 140
+      },
+      "refs": {
+        "84": [
+          3
+        ]
+      },
       "links": {
         "100": [
           "35305757066a6f71",
@@ -11073,7 +12757,7 @@
       "figures": [
         [
           85,
-          "https://assets.claude.com/dd1483b60a862b1acb3ed4359631ec99653a84c7.webm",
+          "https://assets.claude.com/e646a57f206ecd4def44f1b5bae87d2973ebe8ca.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
@@ -11122,6 +12806,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 111,
       "levels": {
         "67": 3,
         "71": 4,
@@ -11151,6 +12836,23 @@
         "privacy",
         "safeguards"
       ],
+      "notesAt": 74,
+      "notes": {
+        "1": 75,
+        "2": 76,
+        "3": 77
+      },
+      "refs": {
+        "11": [
+          1
+        ],
+        "14": [
+          2
+        ],
+        "23": [
+          3
+        ]
+      },
       "levels": {
         "12": 3,
         "19": 3,
@@ -11200,6 +12902,7 @@
         "applied-ai"
       ],
       "deck": "text",
+      "authorAt": 27,
       "figures": [
         [
           28,
@@ -11290,6 +12993,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 24,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2DbgwJ93neBePatQjKO2h7/d63008264f83f3dcc786fe98410151be/government-blog-card-option-051-review-1080x1080.png?w=1280&q=90&fm=webp"
     },
     "b32e9b8471353987": {
@@ -11302,6 +13006,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 42,
       "levels": {
         "8": 4,
         "24": 3,
@@ -11334,6 +13039,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 45,
       "levels": {
         "39": 4
       },
@@ -11356,6 +13062,58 @@
         "transparency",
         "safeguards"
       ],
+      "notesAt": 232,
+      "notes": {
+        "1": 233
+      },
+      "refs": {
+        "16": [
+          1
+        ]
+      },
+      "captions": {
+        "17": 1,
+        "24": 2,
+        "57": 3,
+        "62": 4,
+        "65": 5,
+        "67": 6,
+        "69": 7,
+        "71": 8,
+        "75": 9,
+        "78": 10,
+        "80": 11,
+        "83": 12,
+        "87": 13,
+        "89": 14,
+        "94": 15,
+        "96": 16,
+        "99": 17,
+        "101": 18,
+        "104": 19,
+        "108": 20,
+        "110": 21,
+        "112": 22,
+        "117": 23,
+        "120": 24,
+        "123": 25,
+        "125": 26,
+        "129": 27,
+        "133": 28,
+        "139": 29,
+        "141": 30,
+        "149": 31,
+        "151": 32,
+        "162": 33,
+        "170": 34,
+        "174": 35,
+        "195": 36,
+        "204": 37,
+        "205": 38,
+        "209": 39,
+        "211": 40,
+        "218": 41
+      },
       "levels": {
         "25": 4,
         "29": 4,
@@ -11644,6 +13402,7 @@
         "global-affairs"
       ],
       "deck": "by",
+      "authorAt": 49,
       "links": {
         "7": [
           "e0f75446731d598c"
@@ -11696,6 +13455,16 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 14,
+      "notesAt": 15,
+      "notes": {
+        "1": 16
+      },
+      "refs": {
+        "3": [
+          1
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/182NzFWut4sS5hBGtIVsq5/c2620026fe60121fe6543a992c7477ea/paul-christiano-joins-openai-foundation-board--seo-v001.png?w=1280&h=900&fit=fill"
     },
     "eaff98a3f9771085": {
@@ -11714,6 +13483,7 @@
         "applied-ai"
       ],
       "deck": "text",
+      "authorAt": 20,
       "figures": [
         [
           4,
@@ -11758,6 +13528,7 @@
         "company-announcements"
       ],
       "deck": "by",
+      "authorAt": 37,
       "links": {
         "2": [
           "039a4975e102cb53"
@@ -11802,6 +13573,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 45,
       "figures": [
         [
           31,
@@ -11820,6 +13592,16 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 28,
+      "notesAt": 29,
+      "notes": {
+        "1": 30
+      },
+      "refs": {
+        "2": [
+          1
+        ]
+      },
       "links": {
         "19": [
           "0adf5bb2a473897d"
@@ -11836,6 +13618,20 @@
       "topics": [
         "research"
       ],
+      "authorAt": 30,
+      "notesAt": 31,
+      "notes": {
+        "1": 32,
+        "2": 33
+      },
+      "refs": {
+        "16": [
+          1
+        ],
+        "22": [
+          2
+        ]
+      },
       "links": {
         "28": [
           "3784d7aba9718af9"
@@ -11860,6 +13656,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 94,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6rLDhv1Xqytih40afkEb2u/0680cc29163ad5f451a44dd2d51aea37/4bzz6p65ky7zwfd4pe42ou-seo__3_.png?w=1280&h=900&fit=fill"
     },
     "a1b72811dd254b50": {
@@ -11887,6 +13684,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 20,
       "links": {
         "13": [
           "932591afba7f1cf5"
@@ -11912,6 +13710,20 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 57,
+      "notesAt": 58,
+      "notes": {
+        "1": 59,
+        "2": 60
+      },
+      "refs": {
+        "6": [
+          1
+        ],
+        "27": [
+          2
+        ]
+      },
       "links": {
         "35": [
           "1380f7766171a5a6"
@@ -11932,6 +13744,7 @@
         "research",
         "safety-alignment"
       ],
+      "authorAt": 51,
       "links": {
         "7": [
           "9c25f4ae7a186d68"
@@ -11955,6 +13768,23 @@
         "reasoning",
         "partnerships"
       ],
+      "notesAt": 43,
+      "notes": {
+        "1": 44,
+        "2": 45,
+        "3": 46
+      },
+      "refs": {
+        "2": [
+          1
+        ],
+        "8": [
+          2
+        ],
+        "15": [
+          3
+        ]
+      },
       "levels": {
         "37": 4
       },
@@ -11986,6 +13816,7 @@
         "security"
       ],
       "deck": "text",
+      "authorAt": 26,
       "links": {
         "7": [
           "1380f7766171a5a6"
@@ -12012,6 +13843,27 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3tumELHx5xEpvmjgMZ41FN/e05ac82314544e6f43955a3e17160862/legora-seo-image.png?w=1280&h=900&fit=fill"
     },
     "039a4975e102cb53": {
+      "refs": {
+        "13": [
+          3
+        ],
+        "15": [
+          4
+        ],
+        "39": [
+          9,
+          10
+        ],
+        "44": [
+          13
+        ],
+        "45": [
+          14
+        ],
+        "46": [
+          15
+        ]
+      },
       "levels": {
         "66": 3,
         "71": 3,
@@ -12073,6 +13925,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 14,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4yt4SoYcLzQmJlCi8mhR0V/b0c0bd94bb9255bc363f08e1abea7d75/safety-overview-gpt-6-astra-seo.png?w=1280&h=900&fit=fill"
     },
     "3bda12e16fd31e0e": {
@@ -12123,6 +13976,7 @@
         "ai-adoption"
       ],
       "deck": "text",
+      "authorAt": 28,
       "links": {
         "25": [
           "e063daae6225e156"
@@ -12147,6 +14001,7 @@
         "safety-alignment",
         "security"
       ],
+      "authorAt": 47,
       "links": {
         "0": [
           "e66cc71d0943fe40"
@@ -12173,6 +14028,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 38,
       "figures": [
         [
           1,
@@ -12215,6 +14071,35 @@
         "safeguards",
         "race-to-the-top"
       ],
+      "notesAt": 69,
+      "notes": {
+        "1": 70,
+        "2": 71,
+        "3": 72,
+        "4": 73,
+        "5": 74,
+        "6": 75
+      },
+      "refs": {
+        "9": [
+          1
+        ],
+        "10": [
+          2
+        ],
+        "11": [
+          3
+        ],
+        "27": [
+          4
+        ],
+        "42": [
+          5
+        ],
+        "45": [
+          6
+        ]
+      },
       "levels": {
         "6": 3,
         "13": 3,
@@ -12294,6 +14179,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 24,
       "links": {
         "5": [
           "c3b0ed374d416807"
@@ -12326,6 +14212,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 24,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2jLC4QaqjiApUiHrbfSUY8/9608a468da57d55c2cf88dddb7bd0b8d/expanding-access-to-ai--seo-purple-v001.png?w=1280&h=900&fit=fill"
     },
     "a9acbff7bd542e61": {
@@ -12372,6 +14259,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 8,
       "links": {
         "1": [
           "7ad44f990f0c53ef"
@@ -12392,6 +14280,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 35,
       "figures": [
         [
           12,
@@ -12453,6 +14342,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 25,
       "figures": [
         [
           8,
@@ -12472,6 +14362,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 37,
       "links": {
         "15": [
           "3ff02964da6b7f4f"
@@ -12523,6 +14414,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 31,
       "links": {
         "21": [
           "129511f54188e7df"
@@ -12554,9 +14446,11 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 9,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4VpVcuK24Tb8Ty8U5QM0fc/575642acb7cf69c0420c6c38b4cce003/learning-never-stops-how-ai-makes-learning-continuous-seo.png?w=1280&h=900&fit=fill"
     },
     "34e62ff4c7cf4def": {
+      "authorAt": 156,
       "levels": {
         "8": 3,
         "11": 3,
@@ -12645,6 +14539,7 @@
         "company-announcements"
       ],
       "deck": "by",
+      "authorAt": 19,
       "links": {
         "3": [
           "b9406ae170bd9133"
@@ -12665,6 +14560,7 @@
         "engineering",
         "company-announcements"
       ],
+      "authorAt": 77,
       "levels": {
         "7": 3,
         "8": 3,
@@ -12694,6 +14590,7 @@
       "topics": [
         "safety-alignment"
       ],
+      "authorAt": 36,
       "figures": [
         [
           5,
@@ -12753,6 +14650,7 @@
         "ai-adoption"
       ],
       "deck": "text",
+      "authorAt": 24,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/i8FWARGpSxYbF9iCeAgfQ/5f0480157bd0a08505801483eb7a1e4b/cover-v2.png?w=1280&q=90&fm=webp"
     },
     "abd52c9f1dde403e": {
@@ -12764,6 +14662,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 18,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6r1E6E5mcdQEGztu6B1TI6/7e1ab3332eb5440e41cb64ba59c65d2b/OAI_Kiro_Partnership_16x9_SEO_Official_Full_Lockup_3840x2160.png?w=1280&h=900&fit=fill"
     },
     "68bd2e32c09542cb": {
@@ -12776,6 +14675,7 @@
         "intelligence-age"
       ],
       "deck": "by",
+      "authorAt": 27,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5HdminBqr4TZQsE5iFClGm/23242635382e36b97bd9e38a958fbd80/introducing-ai-futures-card-ocean-blue-1080x1080.png?w=1280&q=90&fm=webp"
     },
     "ad89fb510e3c78c2": {
@@ -12797,6 +14697,12 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 22,
+      "refs": {
+        "2": [
+          1
+        ]
+      },
       "figures": [
         [
           16,
@@ -12824,6 +14730,49 @@
         "healthcare",
         "access"
       ],
+      "notesAt": 61,
+      "notes": {
+        "1": 62,
+        "2": 63,
+        "3": 64,
+        "4": 65,
+        "5": 66,
+        "6": 67,
+        "7": 68,
+        "8": 69,
+        "9": 70,
+        "10": 71
+      },
+      "refs": {
+        "6": [
+          1
+        ],
+        "7": [
+          2
+        ],
+        "10": [
+          3
+        ],
+        "12": [
+          4
+        ],
+        "14": [
+          5
+        ],
+        "16": [
+          6
+        ],
+        "39": [
+          7
+        ],
+        "44": [
+          8
+        ],
+        "45": [
+          9,
+          10
+        ]
+      },
       "levels": {
         "11": 4,
         "27": 4,
@@ -12848,7 +14797,7 @@
       "figures": [
         [
           0,
-          "https://assets.claude.com/f1cac668de7e745f21779defa22b4d112eae5e0c.mp4",
+          "https://assets.claude.com/a11e2c9b7111019f1103786a67d9dafdeb2a344a.jpg?w=1280&q=70&fm=webp&fit=max",
           0
         ],
         [
@@ -12905,6 +14854,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 25,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/IMh9E5WMDoVaUJyBJrsEP/697ba885d5e89b6bd27a55b9c9a783ae/chatgpt-ads-europe-readable-card.png?w=1280&q=90&fm=webp"
     },
     "f0aa91974e0ad6ca": {
@@ -12917,6 +14867,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "3": [
           "e00d55023af7c16f"
@@ -12933,6 +14884,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 18,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5rhd6nhvVokZZ5L6uu2tz9/daaf6fd9186ebe2c1914adaaaac65cf4/a11y-seo-v002.png?w=1280&h=900&fit=fill"
     },
     "9c25f4ae7a186d68": {
@@ -12944,6 +14896,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 33,
       "levels": {
         "11": 3,
         "19": 3,
@@ -12970,6 +14923,7 @@
         "product-releases",
         "safety-alignment"
       ],
+      "authorAt": 37,
       "links": {
         "1": [
           "a907415b440a72c9"
@@ -13042,6 +14996,7 @@
         "security"
       ],
       "deck": "by",
+      "authorAt": 35,
       "links": {
         "6": [
           "e299630b866e2d7e"
@@ -13060,6 +15015,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 24,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7lncHUlLeigB0CzEnnpkvX/79fb3bd6db518d2946417c35a981d973/openai-joins-ports-pike-project-seo-v001.png?w=1280&h=900&fit=fill"
     },
     "3ff02964da6b7f4f": {
@@ -13072,6 +15028,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 27,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3ui6fuXDbnmCfn6AqK9xkn/b8f4d1d81779680070c147b1ae685c9f/new-policy-ideas-for-the-intelligence-age--seo-v001.png?w=1280&h=900&fit=fill"
     },
     "e68246067eeddf6e": {
@@ -13083,6 +15040,19 @@
         "claude-s-character",
         "limits-on-abuse"
       ],
+      "notesAt": 54,
+      "notes": {
+        "1": 55,
+        "2": 56
+      },
+      "refs": {
+        "11": [
+          1
+        ],
+        "15": [
+          2
+        ]
+      },
       "levels": {
         "29": 3,
         "31": 3,
@@ -13176,6 +15146,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 24,
       "links": {
         "2": [
           "e19fbb75eb44457e",
@@ -13195,6 +15166,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 10,
       "figures": [
         [
           3,
@@ -13303,6 +15275,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 32,
       "figures": [
         [
           18,
@@ -13331,6 +15304,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 13,
       "links": {
         "11": [
           "081601c279be28d3"
@@ -13348,6 +15322,17 @@
         "agents",
         "research-programs"
       ],
+      "notesAt": 29,
+      "notes": {
+        "1": 30,
+        "2": 31
+      },
+      "refs": {
+        "15": [
+          1,
+          2
+        ]
+      },
       "levels": {
         "21": 3
       },
@@ -13362,6 +15347,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 2,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2uFbydWeRIYgmgAqjUVskz/f2672582154a6c597e42e7319059adbc/gov_abbott_letter_9x16.png?w=1280&h=900&fit=fill"
     },
     "95f74aeac90a93bb": {
@@ -13399,6 +15385,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 58,
       "links": {
         "32": [
           "db9d0913513df69e"
@@ -13434,6 +15421,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 49,
       "levels": {
         "6": 3,
         "11": 3,
@@ -13469,6 +15457,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 31,
       "figures": [
         [
           2,
@@ -13488,6 +15477,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 30,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1qTt5Tfbx2Uxm4KkaAlsvL/490d5459cd713b33e33dd92622198eae/seo.png?w=1280&h=900&fit=fill"
     },
     "0e82d8998833621a": {
@@ -13522,6 +15512,15 @@
         "healthcare",
         "jailbreaks"
       ],
+      "notesAt": 20,
+      "notes": {
+        "1": 21
+      },
+      "refs": {
+        "0": [
+          1
+        ]
+      },
       "levels": {
         "4": 3,
         "9": 3,
@@ -13550,6 +15549,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 17,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1P18WVIhz3l2xY4d9JB8H0/b8f0c3c0797e99f4e1fa2e73dc1896ad/Frame.png?w=1280&q=90&fm=webp"
     },
     "7347f06e7c916544": {
@@ -13576,6 +15576,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 51,
       "levels": {
         "5": 3,
         "34": 3,
@@ -13604,6 +15605,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 18,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6CQ3mqxKiApPHF2wTXSybs/5e0f83d5d5817dbac9b7e7f440e692ed/openai-and-apa-advance-responsible-ai-for-youth-16_9.png?w=1280&h=900&fit=fill"
     },
     "3763c3e63f841c3b": {
@@ -13616,6 +15618,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 34,
       "links": {
         "14": [
           "068c9bc43551fee5"
@@ -13654,6 +15657,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 26,
       "links": {
         "1": [
           "d925d8c91f460a44"
@@ -13674,6 +15678,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 32,
       "levels": {
         "9": 3,
         "11": 3,
@@ -13705,6 +15710,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 43,
       "figures": [
         [
           12,
@@ -13730,6 +15736,7 @@
         "company-announcements"
       ],
       "deck": "by",
+      "authorAt": 62,
       "levels": {
         "14": 3,
         "20": 3,
@@ -13781,6 +15788,11 @@
         "7686e777aa8296aa",
         "88f5bfc0a828ea1a"
       ],
+      "refs": {
+        "1": [
+          1
+        ]
+      },
       "links": {
         "0": [
           "47da73cdc4f72b4c"
@@ -13797,6 +15809,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 15,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3wXKvwzV9IlUVcm3H8tcPb/3a66b4f38baf6c6f2594eddc0a8d6561/Frame.png?w=1280&h=900&fit=fill"
     },
     "966cd163f8692d8c": {
@@ -13809,6 +15822,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 34,
       "links": {
         "6": [
           "dca7adc62d79fe1c"
@@ -13847,6 +15861,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 30,
       "figures": [
         [
           16,
@@ -13880,6 +15895,19 @@
         "transparency",
         "alignment"
       ],
+      "notesAt": 55,
+      "notes": {
+        "1": 56,
+        "2": 57
+      },
+      "refs": {
+        "8": [
+          1
+        ],
+        "14": [
+          2
+        ]
+      },
       "levels": {
         "21": 3,
         "25": 3,
@@ -13905,6 +15933,7 @@
         "product-releases"
       ],
       "deck": "by",
+      "authorAt": 24,
       "links": {
         "1": [
           "e19fbb75eb44457e",
@@ -13940,6 +15969,7 @@
       "topics": [
         "research"
       ],
+      "authorAt": 36,
       "figures": [
         [
           10,
@@ -13960,6 +15990,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 32,
       "links": {
         "1": [
           "2d7a5d6b20fff3cd"
@@ -14008,6 +16039,7 @@
         "engineering",
         "company-announcements"
       ],
+      "authorAt": 24,
       "levels": {
         "16": 4,
         "18": 4
@@ -14049,6 +16081,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 19,
       "figures": [
         [
           5,
@@ -14082,6 +16115,31 @@
         "safety-evaluations",
         "leadership"
       ],
+      "notesAt": 13,
+      "notes": {
+        "1": 14,
+        "2": 15,
+        "3": 16,
+        "4": 17,
+        "5": 18
+      },
+      "refs": {
+        "3": [
+          1
+        ],
+        "5": [
+          2
+        ],
+        "7": [
+          3
+        ],
+        "8": [
+          4
+        ],
+        "10": [
+          5
+        ]
+      },
       "cover": "https://assets.claude.com/62993bb857986e2808c2a75024f384e7b85312b6.png"
     },
     "db9d0913513df69e": {
@@ -14094,6 +16152,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 42,
       "figures": [
         [
           7,
@@ -14113,6 +16172,10 @@
         "benchmarks",
         "alignment"
       ],
+      "notesAt": 89,
+      "notes": {
+        "1": 90
+      },
       "figures": [
         [
           3,
@@ -14152,6 +16215,15 @@
         "partnerships",
         "agents"
       ],
+      "notesAt": 41,
+      "notes": {
+        "1": 42
+      },
+      "refs": {
+        "7": [
+          1
+        ]
+      },
       "figures": [
         [
           24,
@@ -14181,6 +16253,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 40,
       "levels": {
         "27": 3,
         "30": 3,
@@ -14253,7 +16326,7 @@
       "figures": [
         [
           1,
-          "https://assets.claude.com/8a161dd5a8683a1b300d64dd1173579851301f40.mp4",
+          "https://assets.claude.com/86d58406a0e3649c5558039f8bf92d54dda1de33.png?w=1280&q=70&fm=webp&fit=max",
           0
         ]
       ],
@@ -14268,6 +16341,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 15,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2E055Vw112vq9W8h2im5nw/2e610c07e7da2a38a0a77c37ffa562d0/effingham_county_16x9.png?w=1280&h=900&fit=fill"
     },
     "932591afba7f1cf5": {
@@ -14280,6 +16354,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 34,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/4KPHlygXSOVWJHJlSNVU1N/574f3d3fc5309307943d657bd5000a20/how_news_orgs_use_AI_16x9.png?w=1280&h=900&fit=fill"
     },
     "577ddf6b90e6d70b": {
@@ -14291,6 +16366,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 27,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1aUcaaPHlPQbaN0EzEUrEc/95d5f6d78ab308305bf4781c07ccc4fd/Advancing_the_next_era_of_national_science_1x1.png?w=1280&q=90&fm=webp"
     },
     "839f7a51d7b587ae": {
@@ -14304,6 +16380,7 @@
         "company-announcements"
       ],
       "deck": "text",
+      "authorAt": 27,
       "figures": [
         [
           10,
@@ -14357,6 +16434,7 @@
         "ai-adoption"
       ],
       "deck": "text",
+      "authorAt": 22,
       "links": {
         "10": [
           "2015b07b78a1afec"
@@ -14380,6 +16458,7 @@
       "topics": [
         "security"
       ],
+      "authorAt": 33,
       "links": {
         "0": [
           "34e62ff4c7cf4def"
@@ -14418,6 +16497,10 @@
         "discovery",
         "partnerships"
       ],
+      "notesAt": 26,
+      "notes": {
+        "1": 27
+      },
       "levels": {
         "4": 4,
         "9": 4,
@@ -14440,6 +16523,20 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 33,
+      "notesAt": 34,
+      "notes": {
+        "1": 35,
+        "2": 36
+      },
+      "refs": {
+        "11": [
+          1
+        ],
+        "23": [
+          2
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1Xa7VsDMfKDQaCRhafmq4r/58954b4318f57a81a96ad23470ed2497/SEO_image.png?w=1280&h=900&fit=fill"
     },
     "c5c5248230951857": {
@@ -14451,6 +16548,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 66,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2AALaD60DKuRkqenMyd9By/02ee9fe9a433a13f51bcb8cff7657d91/Frame-1.png?w=1280&h=900&fit=fill"
     },
     "a907415b440a72c9": {
@@ -14463,6 +16561,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 36,
       "figures": [
         [
           13,
@@ -14491,6 +16590,7 @@
       "related": [
         "742d30efdc4090c1"
       ],
+      "authorAt": 27,
       "figures": [
         [
           11,
@@ -14570,6 +16670,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 33,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/C8LVPcOuyeD3G5OalCrVN/16094efa3ff169506c97c14ec2b71f8a/Frame.png?w=1280&h=900&fit=fill"
     },
     "f8df3e0d3cc81402": {
@@ -14582,6 +16683,7 @@
         "safety-alignment"
       ],
       "deck": "text",
+      "authorAt": 46,
       "figures": [
         [
           32,
@@ -14645,6 +16747,15 @@
         "labor-market",
         "economic-growth"
       ],
+      "captions": {
+        "11": 1,
+        "13": 2,
+        "16": 3,
+        "19": 4,
+        "22": 5,
+        "24": 6,
+        "26": 7
+      },
       "levels": {
         "1": 3,
         "32": 3,
@@ -14737,6 +16848,7 @@
         "ai-adoption"
       ],
       "deck": "text",
+      "authorAt": 29,
       "links": {
         "1": [
           "e19fbb75eb44457e"
@@ -14805,6 +16917,52 @@
         "measurement-and-mitigation",
         "privacy"
       ],
+      "notesAt": 65,
+      "notes": {
+        "1": 66,
+        "2": 67,
+        "3": 68,
+        "4": 69,
+        "5": 70,
+        "6": 71,
+        "7": 72
+      },
+      "refs": {
+        "0": [
+          1
+        ],
+        "3": [
+          2
+        ],
+        "6": [
+          3
+        ],
+        "12": [
+          4
+        ],
+        "17": [
+          5,
+          6
+        ],
+        "36": [
+          7
+        ]
+      },
+      "captions": {
+        "4": 1,
+        "24": 2,
+        "27": 3,
+        "38": 4
+      },
+      "accent": {
+        "6": "bold",
+        "50": "bold",
+        "52": "bold",
+        "54": "bold",
+        "56": "bold",
+        "58": "bold",
+        "60": "bold"
+      },
       "levels": {
         "63": 4
       },
@@ -14949,6 +17107,19 @@
         "safety-evaluations",
         "coding"
       ],
+      "accent": {
+        "55": "bold",
+        "156": "bold",
+        "157": "bold",
+        "158": "bold",
+        "198": "bold",
+        "199": "bold",
+        "221": "bold",
+        "223": "bold",
+        "225": "bold",
+        "241": "bold",
+        "242": "bold"
+      },
       "levels": {
         "26": 3,
         "39": 3,
@@ -15133,6 +17304,7 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 10,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7Bf5twKHcGsjM0T5u43cg6/35ba64ea71cbb3590f551f7727c6cf71/Frame-1.png?w=1280&h=900&fit=fill"
     },
     "07aa5a8a45a2217e": {
@@ -15157,6 +17329,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 57,
       "links": {
         "8": [
           "e19fbb75eb44457e"
@@ -15209,6 +17382,34 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 117,
+      "notesAt": 118,
+      "notes": {
+        "1": 119,
+        "2": 120,
+        "3": 121,
+        "4": 122,
+        "5": 123,
+        "6": 124,
+        "7": 125,
+        "8": 126
+      },
+      "refs": {
+        "12": [
+          4,
+          5,
+          6
+        ],
+        "31": [
+          2,
+          3,
+          1
+        ],
+        "55": [
+          7,
+          8
+        ]
+      },
       "levels": {
         "23": 5,
         "24": 5,
@@ -15265,6 +17466,15 @@
         "safeguards",
         "training"
       ],
+      "notesAt": 19,
+      "notes": {
+        "1": 20
+      },
+      "refs": {
+        "7": [
+          1
+        ]
+      },
       "links": {
         "2": [
           "aaef033dfabe2831"
@@ -15323,6 +17533,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 9,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6LpyyLCqWNpiRHwFZpCP7s/30674f74a4b776306398352664a5f3cc/Frame.png?w=1280&q=90&fm=webp"
     },
     "e9167e656930e3f1": {
@@ -15335,6 +17546,20 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 30,
+      "notesAt": 31,
+      "notes": {
+        "1": 32,
+        "2": 33
+      },
+      "refs": {
+        "7": [
+          1
+        ],
+        "8": [
+          2
+        ]
+      },
       "levels": {
         "23": 3
       },
@@ -15356,6 +17581,7 @@
       "topics": [
         "global-affairs"
       ],
+      "authorAt": 16,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5zmUIk02ah3xYC8TQ6RR59/fa597b63e8bff26e7e6011cae4542f7b/Frame-1.png?w=1280&h=900&fit=fill"
     },
     "3fb14968493dc682": {
@@ -15368,6 +17594,7 @@
         "product-releases"
       ],
       "deck": "text",
+      "authorAt": 68,
       "levels": {
         "11": 3,
         "13": 3,
@@ -15551,6 +17778,24 @@
         "measurement-and-mitigation",
         "partnerships"
       ],
+      "accent": {
+        "9": "bold",
+        "10": "bold",
+        "11": "bold",
+        "103": "bold",
+        "104": "bold",
+        "115": "bold",
+        "116": "bold",
+        "125": "bold",
+        "126": "bold",
+        "135": "bold",
+        "136": "bold",
+        "143": "bold",
+        "144": "bold",
+        "145": "bold",
+        "170": "bold",
+        "188": "bold"
+      },
       "levels": {
         "28": 3,
         "41": 3,
@@ -15597,6 +17842,30 @@
         "national-security",
         "partnerships"
       ],
+      "notesAt": 55,
+      "notes": {
+        "1": 56,
+        "2": 57,
+        "3": 58,
+        "4": 59
+      },
+      "refs": {
+        "4": [
+          1
+        ],
+        "9": [
+          2
+        ],
+        "31": [
+          3
+        ],
+        "34": [
+          4
+        ]
+      },
+      "accent": {
+        "3": "bold"
+      },
       "levels": {
         "0": 3,
         "11": 3,
@@ -15656,6 +17925,23 @@
         "cybersecurity",
         "safeguards"
       ],
+      "notesAt": 49,
+      "notes": {
+        "1": 50,
+        "2": 51,
+        "3": 52,
+        "4": 53,
+        "5": 54
+      },
+      "refs": {
+        "41": [
+          1
+        ],
+        "44": [
+          2,
+          3
+        ]
+      },
       "levels": {
         "45": 4
       },
@@ -15693,6 +17979,16 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 24,
+      "notesAt": 25,
+      "notes": {
+        "1": 26
+      },
+      "refs": {
+        "13": [
+          1
+        ]
+      },
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7pYrohTaJusmMwISBrPGF3/8d3e678444d2b6a22ba62085b9a3bb8b/Frame-1.png?w=1280&h=900&fit=fill"
     },
     "0b8dc2473cab870c": {
@@ -15705,6 +18001,7 @@
         "research"
       ],
       "deck": "text",
+      "authorAt": 38,
       "links": {
         "10": [
           "617f45738c65d6ba"
@@ -15737,6 +18034,7 @@
         "engineering"
       ],
       "deck": "text",
+      "authorAt": 91,
       "levels": {
         "60": 4
       },
@@ -15805,6 +18103,7 @@
         "global-affairs"
       ],
       "deck": "text",
+      "authorAt": 15,
       "figures": [
         [
           4,
@@ -15823,6 +18122,7 @@
       "topics": [
         "company-announcements"
       ],
+      "authorAt": 19,
       "figures": [
         [
           0,
@@ -15842,6 +18142,130 @@
         "privacy",
         "agents"
       ],
+      "notesAt": 106,
+      "notes": {
+        "1": 107,
+        "2": 108,
+        "3": 109,
+        "4": 110,
+        "5": 111,
+        "6": 112,
+        "7": 113,
+        "8": 114,
+        "9": 115,
+        "10": 116,
+        "11": 117,
+        "12": 118,
+        "13": 119,
+        "14": 120,
+        "15": 121,
+        "16": 122,
+        "17": 123,
+        "18": 124,
+        "19": 125,
+        "20": 126,
+        "21": 127,
+        "22": 128,
+        "23": 129,
+        "24": 130,
+        "25": 131,
+        "26": 132,
+        "27": 133
+      },
+      "refs": {
+        "5": [
+          1
+        ],
+        "13": [
+          2
+        ],
+        "16": [
+          3
+        ],
+        "18": [
+          4
+        ],
+        "19": [
+          5
+        ],
+        "20": [
+          6
+        ],
+        "22": [
+          7
+        ],
+        "31": [
+          8
+        ],
+        "32": [
+          9
+        ],
+        "44": [
+          10
+        ],
+        "51": [
+          11,
+          12
+        ],
+        "57": [
+          13
+        ],
+        "61": [
+          14
+        ],
+        "66": [
+          15
+        ],
+        "72": [
+          17
+        ],
+        "73": [
+          18
+        ],
+        "75": [
+          19
+        ],
+        "76": [
+          20
+        ],
+        "79": [
+          21
+        ],
+        "80": [
+          22
+        ],
+        "82": [
+          23,
+          24,
+          25
+        ],
+        "85": [
+          26
+        ],
+        "93": [
+          27
+        ]
+      },
+      "captions": {
+        "17": 1,
+        "24": 1,
+        "26": 1,
+        "29": 1,
+        "33": 2,
+        "40": 2,
+        "45": 2,
+        "53": 2,
+        "59": 2,
+        "67": 3,
+        "71": 3,
+        "74": 3,
+        "78": 3,
+        "83": 3,
+        "86": 3,
+        "91": 3,
+        "94": 3,
+        "97": 3
+      },
       "levels": {
         "15": 3,
         "21": 3,
@@ -15964,17 +18388,8 @@
       "topics": [
         "product-releases"
       ],
+      "authorAt": 37,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/48XpR5dxhE6jJQ03HTUnWZ/ac68fbfb7761fa72ac7442c6744dba56/_.png?w=1280&h=900&fit=fill"
     }
-  },
-  "short": {
-    "1e64b36b869d8d72": "OpenAI 与 Salesforce 扩大合作",
-    "485b3725f878d0a2": "面向金融服务业的 ChatGPT",
-    "7bcfd617ed679f32": "推出 GPT-6.2 Cyber",
-    "9aaa3714ce73d712": "在 ChatGPT 中预防与暴力有关的伤害",
-    "deec56a13e2b9b57": "使用 GPT Live 进行连续语音交互",
-    "a0a44ed09dc9a108": "与 Hacktron 合作加强 OpenAI 的安全防护",
-    "87588e29dd0215bb": "2026 年全球选后报告",
-    "6400feb681472530": "前线部署工程在 OpenAI 意味着什么"
   }
 }
