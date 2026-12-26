@@ -30,7 +30,10 @@ def check(write=False):
             assert line.strip() and line!='=' and not (kind!='code' and original==line and len(original.split())>12),(id,n)
         stats['translated_paragraphs']+=len(v['blocks'])
         stats['translated_words']+=sum(len(t.split()) for k,t in doc['blocks'][:len(v['blocks'])] if k!='code')
+        skipped=sum('未译' in s for s in v['blocks'])
+        if skipped:stats['omitted_blocks']+=skipped
         if v['count']==len(v['blocks']):
+            if skipped:stats['abridged']+=1
             stats['complete']+=1;stats[entry['site']+'_complete']+=1
             if write:
                 # Save only locally authored Chinese text, never raw pages, code or original English transcripts.

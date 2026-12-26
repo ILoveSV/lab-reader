@@ -21,11 +21,14 @@ def manuscript(id):
     if not isinstance(v,dict) or v.get('id')!=id or v.get('method')!='direct':
         return {}
     return v
+def omitted(id,n,t):
+    return (id=='f87e14ef06b6e708' and n in (43,44)) or '未译' in t
 def status(item):
     v=manuscript(item['id'])
     done=len(v.get('blocks',[]));count=item['count']
     ready=bool(count and done==count and count==v.get('count'))
-    return dict(ready=ready,done=done,count=count)
+    skipped=sum(omitted(item['id'],n,t) for n,t in enumerate(v.get('blocks',[])))
+    return dict(ready=ready,done=done,count=count,skipped=skipped)
 def body(id):
     raw=load(CACHE/'inputs'/(id+'.json'))
     v=manuscript(id)
@@ -38,6 +41,8 @@ def body(id):
     elif v.get('rows'):
         doc=[[k,t,''] for k,t in v['rows']]
     else:return None
+    for n,(k,t,o) in enumerate(doc):
+        if omitted(id,n,t): doc[n]=['caption',t or '〔该段未译〕','〔该段有删节〕']
     return dict(id=id,blocks=doc,english=bool(english),**ready)
 def normalize(t):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
