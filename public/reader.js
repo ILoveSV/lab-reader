@@ -175,10 +175,68 @@ function references(value,n,data){
  }
  return text
 }
+function chartFigure(n,ownTitle=false){
+ const chart=doc.charts?.[n];if(!chart)return '';
+ const label=key=>{
+  const [zh,en]=doc.chartLabels?.[key]||[];
+  return esc((mode==='en'&&en?en:zh||'').replaceAll('\\n',' '));
+ };
+ const sets=[...new Set(chart.rows.map(row=>row[1]))],groups=[...new Set(chart.rows.map(row=>row[0]))];
+ const grouped=sets.length>1;
+ const max=Math.max(10,Math.ceil(Math.max(...chart.rows.map(row=>row[2]))/10)*10);
+ const legend=grouped?`<div class="chartKey">${sets.map((key,i)=>`<span><i class="series${i}"></i>${label(key)}</span>`).join('')}</div>`:'';
+ const bars=groups.map(key=>{
+  const rows=chart.rows.filter(row=>row[0]===key);
+  return `<div class="barSet"><div>${label(key)}</div><div>${rows.map(([,type,value,count])=>{
+   const desc=(type?label(type)+' · ':'')+value+'%'+(count!=null?' ('+count+')':'');
+   return `<div class="barTrack" title="${desc}" aria-label="${desc}"><div class="barLine"><i class="series${sets.indexOf(type)}" style="width:${100*value/max}%"></i></div><b>${value}%</b></div>`
+  }).join('')}</div></div>`
+ }).join('');
+ const unit=grouped?chart.xAxisLabel:chart.yAxisLabel;
+ const groupTitle=grouped?chart.yAxisLabel:chart.xAxisLabel;
+ return `<figure class="sourcePlot" aria-label="${label(chart.title)}">${ownTitle?'<figcaption>'+label(chart.title)+'</figcaption>':''}${legend}<div class="chartScale"><span>${label(groupTitle)}</span><span>${label(unit)} · 0–${max}%</span></div>${bars}</figure>`
+}
+function extraText(item){
+ if(!item)return '';
+ const [,zh,en]=item;
+ return esc(mode==='en'&&en?en:zh)+(mode==='both'&&en&&en!==zh?' <span lang="en" class="parallel">'+esc(en)+'</span>':'')
+}
+function articleInserts(r){
+ const out={};
+ if(r.slug==='introducing-swe-bench-verified'){
+  const criteria=[],labels=[];
+  for(const item of doc.extras){
+   if(item[0]==='criteriaHead')criteria.push([extraText(item)]);
+   if(item[0]==='criteriaLine'&&criteria.length)criteria[criteria.length-1].push(extraText(item));
+   if(item[0]==='exampleLabel')labels.push(extraText(item))
+  }
+  out[39]=criteria.map(([title,...lines])=>`<details class="rubric"><summary>${title}${icon('arrow',17)}</summary>${lines.map(t=>'<p>'+t+'</p>').join('')}</details>`).join('');
+  out[44]=[0,1,2].map(n=>chartFigure(n,true)).join('');
+  [46,48,50].forEach((n,i)=>{if(labels[i])out[n]='<p class="sampleLabel">'+labels[i]+'</p>'});
+  [55,59,63].forEach((pos,i)=>{out[pos]=chartFigure(i+3)})
+ }
+ if(r.slug==='new-tools-for-building-agents'){
+  out[23]=chartFigure(0);
+  const caption=doc.extras.find(item=>item[0]==='evalCaption');
+  if(caption)out[45]=`<a href="https://cdn.openai.com/cua/CUA_eval_extra_information.pdf" target="_blank" rel="noreferrer noopener" class="pdfLink sourceInfo">${extraText(caption)} ${icon('out',14)}</a>`
+ }
+ return out
+}
+function agentResultsRow(val,n,original){
+ const cells=t=>t.split(/[|｜]/).map(c=>c.trim());
+ const en=cells(original);
+ return cells(val).map((t,i)=>{
+  const tag=n<=41||i===0&&n!==44?'th':'td';
+  const span=n===40&&i===2?' colspan="2"':n===43&&i===0?' rowspan="2"':'';
+  const twin=mode==='both'&&en[i]&&en[i]!==t?`<p class="parallel" lang="en">${esc(en[i])}</p>`:'';
+  return `<${tag}${span}>${esc(t)}${twin}</${tag}>`
+ }).join('')
+}
+
 function renderText(r){
  const data=info(r),en=mode==='en',shown=en?doc.blocks:doc.blocks.slice(0,doc.done);
  const toc=[],content=[],figs={};
- const full=isSpecial(r);
+ const full=isSpecial(r),inserts=articleInserts(r);
  const intro=addenda(['intro']);
  const deck=addenda(['subhead']);
  const credit=addenda(['credit','title']);
@@ -202,7 +260,9 @@ function renderText(r){
   if(i<collapsedTo)continue;
   const val=en?original:ch;if(!val)continue;
   if(table&&(kind!=='tr'||figs[i])){content.push('</tbody></table></div>');table=false}
+  if(inserts[i])content.push(inserts[i]);
   content.push(figures(i));
+  if(data.imageNotes?.[i]&&!en)content.push(`<div class="imageNote"><b>本站图注</b> ${esc(data.imageNotes[i])}</div>`);
   if(/^【未译[^】]*】$/.test(ch)&&!nested[i]&&!foot[i]){
     let stop=i+1;
     while(stop<shown.length&&shown[stop][1]===ch&&!nested[stop]&&!foot[stop])stop++;
@@ -239,12 +299,15 @@ function renderText(r){
     const width=({'3d99cf87d464b7af':6,'db9d0913513df69e':9})[r.id]||0;
     const header=!table||!!(width&&shown[i-1]?.[1]?.startsWith('|'));
     if(!table)content.push('<div class="scrollTable"><table'+(width?' class="matrix"':'')+'><tbody>');
+    if(r.slug==='new-tools-for-building-agents'){
+      content.push(`<tr id="${id}" class="piece">${agentResultsRow(val,i,original)}</tr>`);table=true;continue
+    }
     content.push(`<tr id="${id}" class="piece">${tablestr(val,header,width)}</tr>`);
     if(twin)content.push('<tr class="parallel" lang="en">'+tablestr(original,header,width)+'</tr>');
     table=true;continue
   }
   const level=data.levels?.[i]||2;
-  const tag={h:'h'+level,li:'p',code:'pre',quote:'blockquote',caption:'small'}[kind]||'p';
+  const tag=r.slug==='introducing-swe-bench-verified'&&i===47?'pre':{h:'h'+level,li:'p',code:'pre',quote:'blockquote',caption:'small'}[kind]||'p';
   if(kind==='h'&&val.length<150)toc.push(`<a data-jump="${i}" href="#${id}" class="level${level}">${esc(val)}</a>`);
   const metric=kind==='p'&&original.length<32&&/^[+−~<>≈$]?\d[\d,.–~+xKMB%×\s$]*$/i.test(original);
   if(nested[i]){
@@ -265,13 +328,14 @@ function renderText(r){
   const back=origin?` <a href="#para${origin}" data-jump="${origin}" aria-label="返回脚注出处">↩</a>`:'';
   const cap=data.captions?.[i];
   const prefix=cap&&!/^(?:图|Figure)/.test(val)?`<b>${en?'Figure ':'图 '}${cap}　</b>`:'';
-  const paper=data.papers?.[i-109];
+  const paper=data.papers?.[i-109]||(r.slug==='introducing-swe-bench-verified'&&i===37?'https://cdn.openai.com/introducing-swe-bench-verified/swe-b-annotation-instructions.pdf':'');
   const download=paper?` <a class="pdfLink" href="${esc(paper)}" rel="noopener noreferrer" target="_blank">PDF ${icon('out',14)}</a>`:'';
+  const articleLink=r.slug==='AI-assistance-coding-skills'&&i===40?` <a class="pdfLink" href="https://arxiv.org/abs/2601.20245" target="_blank" rel="noreferrer noopener">arXiv ${icon('out',14)}</a>`:'';
   const links=(data.links?.[i]||[]).map(key=>idx.get(key)).filter(Boolean).map(x=>`<a class="inlineLink" href="${urlOf(x)}" title="${esc(x.title)}" aria-label="${esc(x.title)}">${icon('share',15)}</a>`).join('');
   const label=noteNum&&!/^0?\d+/.test(val)?'<span class="noteNo">'+noteNum+'</span>':'';
   const author=i===data.authorAt&&doc.author?'<p class="authorname">'+esc(doc.author)+'</p>':'';
   const formatted=full==='deal'?references(val,i,data).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/^\*([^*]+)\*$/,'<em>$1</em>'):references(val,i,data);
-  content.push(`<div class="piece ${noteNum?'footnote':metric?'metric':kind} ${data.accent?.[i]||''} ${i===data.authorAt?'authorsection':''}" id="${id}"><${tag}>${label}${prefix}${formatted}${links}${download}${back}</${tag}>${twin}${author}</div>`)
+  content.push(`<div class="piece ${noteNum?'footnote':metric?'metric':kind} ${data.accent?.[i]||''} ${i===data.authorAt?'authorsection':''}" id="${id}"><${tag}>${label}${prefix}${formatted}${links}${download}${articleLink}${back}</${tag}>${twin}${author}</div>`)
  }
  if(table)content.push('</tbody></table></div>');
  content.push(figures(shown.length));
@@ -319,8 +383,9 @@ async function article(r,version){
  }
  if(version!==seq)return;
  document.title=r.title+' · '+labels[r.site]+' 私人中文阅读';
- const next=[...new Set([...(info(r).related||[]),...library.filter(x=>x.ready&&x.site===r.site&&x.group===r.group).map(x=>x.id)])].map(id=>idx.get(id)).filter(x=>x&&x.id!==r.id&&!x.listing).slice(0,3);
+ const next=[...new Set([r.companion,...(info(r).related||[]),...library.filter(x=>x.ready&&x.site===r.site&&x.group===r.group).map(x=>x.id)])].map(id=>idx.get(id)).filter(x=>x&&x.id!==r.id&&!x.listing).slice(0,3);
  mode='zh';
+ const companion=idx.get(r.companion);
  const resume=places[r.id]>0&&places[r.id]<r.done?`<button class="resume" data-jump="${places[r.id]}">接着上次读到的地方 ↓</button>`:'';
  $('#main').innerHTML=`<div class="wrap reader ${r.slug==='making-of-claude-code'?'oral':''}">${articleHeader(r)}
  <article class="paper">
@@ -330,6 +395,7 @@ async function article(r,version){
  ${r.skipped?'<p class="notice">本篇有 '+r.skipped+' 段涉及删节，文中已逐处标记。</p>':''}
  <div id="introText"></div><div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div>
  ${r.dateSource?`<p class="dateNote"><a href="${esc(r.dateSource)}" target="_blank" rel="noopener noreferrer">Anthropic 新闻页</a>标注日期为 ${stamp(r.date)}。${r.slug==='making-of-claude-code'?'文末注明访谈录制于 2026 年 2 月至 5 月。':'篇首先展示一则 4 月 24 日的商品帖。'}</p>`:''}
+ ${companion?`<aside class="paired"><small>对照阅读 · ${stamp(companion.date)}</small><a href="${urlOf(companion)}">${esc(companion.title)} ${icon('next',17)}</a></aside>`:''}
  ${r.classic?'<a class="backPast" href="#classics?topic='+pastTopics.find(t=>t[1]===r.classic)[0]+'">'+icon('back',17)+' 往期精选 · '+esc(r.classic)+'</a>':''}</article>
  ${next.length?'<section class="related"><h2>继续阅读</h2><div class="tiles">'+next.map(tile).join('')+'</div></section>':''}</div>`;
  if(doc)renderText(r);
@@ -340,28 +406,32 @@ const pastRows=()=>library.filter(r=>r.classic).sort((a,b)=>a.rank-b.rank);
 const pastTopics=[
  ['agents','多智能体','从研究搜索和编译器开发，看智能体如何分工，再看它们替人谈判时会发生什么。'],
  ['rsi','递归自我改进','读这几篇时，留意每次被改进的对象。工作流程、研发速度和下一代模型是三个不同的问题。'],
- ['dev','日常开发','从一次 Codex 请求到持续几天的项目，再读工程师和早期用户的亲身经历。']
+ ['dev','日常开发','从一次 Codex 请求到持续几天的项目，再读工程师和早期用户的亲身经历。'],
+ ['eval','评测方法','对读 OpenAI 在 2024 年推出和 2026 年停用同一套基准的两篇文章，再看 Anthropic 怎样评估智能体。']
 ];
 function classics(){
  const rows=pastRows(),ready=rows.filter(r=>r.ready),chosen=getParam('topic');
  const group=pastTopics.find(([key])=>chosen===key);
- const index=group?rows.filter(r=>r.classic===group[1]):rows;
- const tab=(key,t,count)=>`<a href="#classics${key?'?topic='+key:''}" aria-current="${key===(group?.[0]||'')?'page':'false'}">${t}<small>${count}</small></a>`;
+ const latest=rows.filter(r=>r.collection===2),fresh=chosen==='new';
+ const index=fresh?latest:group?rows.filter(r=>r.classic===group[1]):rows;
+ const headings=fresh?[pastTopics[3],pastTopics[2],pastTopics[0],pastTopics[1]]:pastTopics;
+ const leads={eval:'一套用来检测编程能力的测试，为什么两年后就不够用了？',dev:'同样让 AI 参与开发，交付速度和个人学会了多少，需要分开看。',agents:'从任务交接到执行环境，两家公司各自把哪些工作交给平台？',rsi:'这里改进的是智能体用的工具和研究者的实验方法。两篇文章均未证明模型可以自主迭代。'};
+ const tab=(key,t,count)=>`<a href="#classics${key?'?topic='+key:''}" aria-current="${key===(fresh?'new':group?.[0]||'')?'page':'false'}">${t}<small>${count}</small></a>`;
  const row=r=>`<article class="cStory">
  <a class="cPoster" href="${urlOf(r)}" aria-label="${esc(r.title)}">${cover(r,'wide',r.rank<3)}</a>
- <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${saveBtn(r)}</div>
+ <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${!fresh&&r.collection===2?'<span class="justAdded">新增</span>':''}${saveBtn(r)}</div>
  <h3><a href="${urlOf(r)}">${esc(r.title)}</a></h3><p>${esc(r.reason)}</p>
  ${r.heading?`<a class="cJump" href="${urlOf(r)}?p=${r.jump}">${icon('book',16)}<span>直达「${esc(r.heading)}」</span>${icon('next',16)}</a>`:''}</div></article>`;
  document.title='往期精选 · 私人中文阅读';
  $('#main').innerHTML=`<div class="wrap classics">
  <div class="cHead"><div><div class="cTime">2022 年 8 月 — 2026 年 6 月</div><h1>往期精选</h1></div><p>Anthropic 与 OpenAI 的 ${rows.length} 篇往期文章，${ready.length===rows.length?'均已译成中文':'已译完 '+ready.length+' 篇'}。<br>点标题从头读，点「直达」跳到选定的小节。</p></div>
- <nav aria-label="按主题查看往期文章">${tab('','全部',rows.length)}${pastTopics.map(([k,t])=>tab(k,t,rows.filter(r=>r.classic===t).length)).join('')}</nav>
- ${pastTopics.filter(([k])=>!group||k===group[0]).map(([key,t,lead])=>`<section class="cPart"><div><h2>${t}</h2><p>${lead}</p></div><div class="cRows">${index.filter(r=>r.classic===t).map(row).join('')}</div></section>`).join('')}
+ <nav aria-label="按主题查看往期文章">${tab('','全部',rows.length)}${latest.length?tab('new','本次新增',latest.length):''}${pastTopics.map(([k,t])=>tab(k,t,rows.filter(r=>r.classic===t).length)).join('')}</nav>
+ ${headings.filter(([k,t])=>index.some(r=>r.classic===t)).map(([key,t,lead])=>`<section class="cPart"><div><h2>${t}</h2><p>${fresh?leads[key]:lead}</p></div><div class="cRows">${index.filter(r=>r.classic===t).map(row).join('')}</div></section>`).join('')}
  </div>`;
 }
 function pastLink(){
- const rows=pastRows(),done=rows.filter(r=>r.ready).length;
- return rows.length?`<a class="gPast" href="#classics"><span><strong>往期精选</strong><small>${done===rows.length?'全部已译':'已译 '+done+' 篇'} · 共 ${rows.length} 篇</small></span><span>按主题阅读 ${icon('next',16)}</span></a>`:''
+ const rows=pastRows(),latest=rows.filter(r=>r.collection===2).length,done=rows.filter(r=>r.ready).length;
+ return rows.length?`<a class="gPast" href="#classics"><span><strong>往期精选</strong><small>${done===rows.length?'全部已译':'已译 '+done+' 篇'} · 共 ${rows.length} 篇</small></span><span>按主题阅读 ${icon('next',16)}</span></a>${latest?`<a class="gRecent" href="#classics?topic=new">只看本次新增的 ${latest} 篇 ${icon('next',15)}</a>`:''}`:''
 }
 
 function about(){

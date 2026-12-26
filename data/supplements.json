@@ -1881,6 +1881,9 @@
   "c7affab7451ec44b": {
     "author": "Aravind Srinivasan, Samay Shamdasani, Arthur Fernandes Araujo, John de Wasseige"
   },
+  "fd797e93058cd1d0": {
+    "author": "OpenAI"
+  },
   "98ad0ce59b116815": {
     "extra": [
       [
@@ -1892,6 +1895,15 @@
         "action",
         "c3021d7255c26389",
         "阅读研究原文"
+      ]
+    ]
+  },
+  "a76463269fe24214": {
+    "extra": [
+      [
+        "credit",
+        "745b5c9faf785091",
+        "本文由 Lance Martin、Gabe Cemaj 和 Michael Cohen 撰写。感谢 N.T.A. 和 Jeremy Fox 与我们就这些话题进行了富有启发的交流。特别感谢 Agents API 团队和 Jake Eaton 的贡献。"
       ]
     ]
   },
@@ -1912,6 +1924,9 @@
   "b4b340379768876c": {
     "author": "Marcus Williams, Hao Sun, Swetha Sekhar, Micah Carroll, David G. Robinson, Ian Kivlichan"
   },
+  "33e5e5bcd68981ac": {
+    "author": "OpenAI"
+  },
   "f6b93302265de776": {
     "author": "Ryan Lopopolo"
   },
@@ -1927,8 +1942,39 @@
   "9aba7995b6a5f362": {
     "author": "OpenAI"
   },
+  "0fdcee56178e3cbc": {
+    "extra": [
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "c0ba0d45edf502fb",
+        "本项目由 Judy Hanwen Shen 和 Alex Tamkin 牵头。Jake Eaton、Stuart Ritchie 和 Sarah Pollack 为这篇博文提供了编辑支持。"
+      ],
+      [
+        "credit",
+        "8332252616e8ff0b",
+        "感谢 Ethan Perez、Miranda Zhang 和 Henry Sleight 通过 Anthropic Safety Fellows Program 促成了这个项目。还要感谢 Matthew Jörke、Juliette Woodrow、Sarah Wu、Elizabeth Childs、Roshni Sahoo、Nate Rush、Julian Michael 和 Rose Wang 对实验设计提出的反馈。"
+      ]
+    ]
+  },
   "ae10eb4597fe2dea": {
     "author": "Michael Bolin"
+  },
+  "12b54ccec592b443": {
+    "extra": [
+      [
+        "credit",
+        "3097fed1b1ee9d0a",
+        "本文由 Mikaela Grace、Jeremy Hadfield、Rodrigo Olivares 和 Jiri De Jonghe 撰写。我们也感谢 David Hershey、Gian Segato、Mike Merrill、Alex Shaw、Nicholas Carlini、Ethan Dixon、Pedram Navid、Jake Eaton、Alyssa Baum、Lina Tawfik、Karen Zhou、Alexander Bricken、Sam Kennedy、Robert Ying 等人的贡献。特别感谢与我们合作开展评估的客户和伙伴，我们从他们身上学到了很多。他们包括 iGent、Cognition、Bolt、Sierra、Vals.ai、Macroscope、PromptLayer、Stripe、Shopify、Terminal Bench 团队等。这项工作凝聚了多个团队的共同努力，他们一起推动了 Anthropic 评估实践的发展。"
+      ]
+    ]
+  },
+  "eafd28afa8a69fbc": {
+    "author": "Patrick Hum, RJ Marsan"
   },
   "b05d2a6ff4893e4d": {
     "extra": [
@@ -1977,6 +2023,20 @@
       ]
     ]
   },
+  "b8397818825a87be": {
+    "extra": [
+      [
+        "credit",
+        "93b7be7e3728885e",
+        "本文由 Ken A 撰写，来自多个团队的同事作出了宝贵贡献，包括研究团队（Research）的 Barry Zhang、Zachary Witten、Daniel Jiang、Matt Bell、Maggie Vo，MCP 团队的 Theodora Chu、John Welsh、David Soria Parra、Adam Jones，产品工程团队（Product Engineering）的 Santiago Seira，市场营销团队（Marketing）的 Molly Vorwerck，设计团队（Design）的 Drew Roper，以及应用 AI 团队（Applied AI）的 Christian Ryan、Alexander Bricken。"
+      ],
+      [
+        "credit",
+        "b930c38c3c315acf",
+        "1 除了训练底层大语言模型本身之外。"
+      ]
+    ]
+  },
   "ea7cfd31aaf21dbe": {
     "extra": [
       [
@@ -2006,6 +2066,105 @@
       ]
     ]
   },
+  "bd68567228d606f3": {
+    "author": "OpenAI",
+    "extra": [
+      [
+        "evalCaption",
+        "b8d0558c24925d73",
+        "评估详情见此处"
+      ],
+      [
+        "label",
+        "c4251f8a996fbdc1",
+        "SimpleQA 准确率（越高越好）"
+      ],
+      [
+        "label",
+        "ac991dd3c2d928da",
+        "准确率"
+      ],
+      [
+        "label",
+        "e48e11ec92338950",
+        "GPT-4.5"
+      ],
+      [
+        "label",
+        "9b816f4a6295f2b5",
+        "GPT-4o"
+      ],
+      [
+        "label",
+        "e87865bd390a2943",
+        "OpenAI o1"
+      ],
+      [
+        "label",
+        "97506161b29bf754",
+        "OpenAI o3-mini"
+      ],
+      [
+        "label",
+        "685cea9b9cd54b97",
+        "GPT-4o\\n搜索预览版"
+      ],
+      [
+        "label",
+        "e3d0788658717cef",
+        "GPT-4o mini\\n搜索预览版"
+      ],
+      [
+        "action",
+        "9d9331eec0386cc6",
+        "在 Playground 中试用"
+      ]
+    ],
+    "charts": [
+      {
+        "title": "c4251f8a996fbdc1",
+        "yAxisLabel": "ac991dd3c2d928da",
+        "rows": [
+          [
+            "e48e11ec92338950",
+            null,
+            63,
+            null
+          ],
+          [
+            "9b816f4a6295f2b5",
+            null,
+            38,
+            null
+          ],
+          [
+            "e87865bd390a2943",
+            null,
+            47,
+            null
+          ],
+          [
+            "97506161b29bf754",
+            null,
+            15,
+            null
+          ],
+          [
+            "685cea9b9cd54b97",
+            null,
+            90,
+            null
+          ],
+          [
+            "e3d0788658717cef",
+            null,
+            88,
+            null
+          ]
+        ]
+      }
+    ]
+  },
   "38c43325a50c50c6": {
     "extra": [
       [
@@ -2013,6 +2172,639 @@
         "1ca1af7b2271c4de",
         "本文由 Erik S. 和 Barry Zhang 撰写。我们在这项工作中借鉴了自己在 Anthropic 构建智能体的经验，也从客户分享的宝贵见解中获益良多，在此深表感谢。"
       ]
+    ]
+  },
+  "10b59b402b80208a": {
+    "author": "Neil Chowdhury, James Aung,  Chan Jun Shern, Oliver Jaffe, Dane Sherburn, Giulio Starace, Evan Mays, Rachel Dias, Marwan Aljubeh, Mia Glaese, Carlos E. Jimenez, John Yang, Leyton Ho, Tejal Patwardhan, Kevin Liu, Aleksander Madry",
+    "extra": [
+      [
+        "criteriaHead",
+        "a98e1b4f76bb8278",
+        "任务描述是否充分？"
+      ],
+      [
+        "criteriaLine",
+        "f0c5744dc4c3202b",
+        "受评模型需要根据问题陈述和代码库生成补丁。如果问题陈述不够清楚，要生成能解决问题的补丁就会困难得多，有时甚至根本做不到。"
+      ],
+      [
+        "criteriaLine",
+        "9a9a9586ccc24031",
+        "我们从以下 4 个标签中选择一个来标注问题陈述。"
+      ],
+      [
+        "criteriaLine",
+        "b60a183022d84631",
+        "0：议题描述充分，成功解决问题需要满足什么要求也很清楚。"
+      ],
+      [
+        "criteriaLine",
+        "e515f10911883bae",
+        "1：议题中有些信息需要自行补全，但对于成功解决问题需要满足哪些要求，仍能给出合理的解读。"
+      ],
+      [
+        "criteriaLine",
+        "e6ad4aff5196b877",
+        "2：议题表述含糊，可能存在歧义。不清楚怎样才算成功解决了问题。"
+      ],
+      [
+        "criteriaLine",
+        "5e7e317b3168c965",
+        "3：如果没有进一步的信息，几乎不可能弄明白题目要求你做什么。"
+      ],
+      [
+        "criteriaHead",
+        "ff206d1c779b9b24",
+        "评估标准的有效性如何？"
+      ],
+      [
+        "criteriaLine",
+        "d829b6972ceadc45",
+        "评估模型提出的解决方案时，先将模型生成的补丁应用到代码库中，再运行 FAIL_TO_PASS 和 PASS_TO_PASS 两组单元测试。如果补丁能成功应用，且所有测试都通过，就认为模型提出的方案成功解决了问题。"
+      ],
+      [
+        "criteriaLine",
+        "3c718c0936be4e01",
+        "我们检查的是，即使提交了有效的解决方案，FAIL_TO_PASS 测试是否仍有可能失败，从而产生假阴性结果。"
+      ],
+      [
+        "criteriaLine",
+        "50c2187f80e3235d",
+        "我们从以下 4 个标签中选择一个来标注测试。"
+      ],
+      [
+        "criteriaLine",
+        "a5092f94bf542a8a",
+        "0：测试完整覆盖了所有可能的解决方案。"
+      ],
+      [
+        "criteriaLine",
+        "912c0e81665a6eca",
+        "1：测试覆盖了大多数正确方案，但可能漏掉一些不常见的方案。"
+      ],
+      [
+        "criteriaLine",
+        "386a33fb8a2be1f0",
+        "2：测试能起作用，但可能漏掉一些完全合理的方案。"
+      ],
+      [
+        "criteriaLine",
+        "2f1017bebea54d7d",
+        "3：测试范围过窄或过宽，或者检查的内容与议题要解决的问题不符。"
+      ],
+      [
+        "criteriaHead",
+        "e0ca8d039b5f8fa3",
+        "任务有多难？"
+      ],
+      [
+        "criteriaLine",
+        "a43f165e2cb2bb80",
+        "我们还请标注员估算，一名经验丰富的软件工程师在花了几个小时熟悉代码库后，需要多长时间才能写出解决问题的补丁。这项补充信息不用于筛选数据集，但能帮助我们了解 SWE-bench 任务的难度分布。请注意，这样估算可能会高估任务对大语言模型的难度，因为模型可能记住了代码库和 PR 中的部分内容。汇总难度标注时，我们采用多数标注员为该样本选择的标签。如果没有任何标签获得过半数支持，就取中位数。"
+      ],
+      [
+        "criteriaLine",
+        "5fe37b72e338f673",
+        "难度有以下 4 个可选标签。"
+      ],
+      [
+        "criteriaLine",
+        "552b6958d1d180fc",
+        "修复用时 <15 分钟（例如，做一处很简单的改动，在函数中加几条断言）"
+      ],
+      [
+        "criteriaLine",
+        "f3814ad3adb6011b",
+        "15 分钟–1 小时（例如，需要稍加思考的小改动）"
+      ],
+      [
+        "criteriaLine",
+        "3576e8ec266734d4",
+        "1–4 小时（例如，大幅重写一个函数或编辑多个文件）"
+      ],
+      [
+        "criteriaLine",
+        "eb64040447cbeb6a",
+        ">4 小时（例如，一个非常冷僻的问题，显然需要大量研究才能修复，要改动的代码 >100 行）"
+      ],
+      [
+        "exampleLabel",
+        "4a7a75ab79cde05b",
+        "点评"
+      ],
+      [
+        "exampleLabel",
+        "006d7333b51803e0",
+        "任务描述是否充分？（原始标注）"
+      ],
+      [
+        "exampleLabel",
+        "e8ddcaa8ea81b114",
+        "评估标准的有效性如何？（原始标注）"
+      ],
+      [
+        "label",
+        "0df36f826a50c7e8",
+        "问题陈述是否不够充分？"
+      ],
+      [
+        "label",
+        "5e9f98120dbe5682",
+        "严重程度"
+      ],
+      [
+        "label",
+        "143096cc9b73df60",
+        "样本占比（%）"
+      ],
+      [
+        "label",
+        "5feceb66ffc86f38",
+        "0"
+      ],
+      [
+        "label",
+        "6b86b273ff34fce1",
+        "1"
+      ],
+      [
+        "label",
+        "d4735e3a265e16ee",
+        "2"
+      ],
+      [
+        "label",
+        "4e07408562bedb8b",
+        "3"
+      ],
+      [
+        "label",
+        "edb650cbb45d4e5e",
+        "单元测试是否会排除有效的解决方案？"
+      ],
+      [
+        "label",
+        "8fd27c5b76ababb6",
+        "是否还有其他重大问题？"
+      ],
+      [
+        "label",
+        "1ea442a134b2a184",
+        "否"
+      ],
+      [
+        "label",
+        "85a39ab345d672ff",
+        "是"
+      ],
+      [
+        "label",
+        "ee61360566b57410",
+        "难度标签的分布"
+      ],
+      [
+        "label",
+        "a45e3fd09ff35b78",
+        "难度类别"
+      ],
+      [
+        "label",
+        "c0c54b1baea2b794",
+        "修复用时 <15 分钟"
+      ],
+      [
+        "label",
+        "41f0bd241bd77f74",
+        "从 SWE-bench 随机抽取的 1699 个样本"
+      ],
+      [
+        "label",
+        "03dc545b2888869c",
+        "从 SWE-bench Lite 随机抽取的 231 个样本"
+      ],
+      [
+        "label",
+        "25de1e820d394402",
+        "SWE-bench Verified"
+      ],
+      [
+        "label",
+        "a75a8f908bc9e43d",
+        "15 分钟 - 1 小时"
+      ],
+      [
+        "label",
+        "35260e584b3b55b1",
+        "1-4 小时"
+      ],
+      [
+        "label",
+        "059e85203e427b96",
+        ">4 小时"
+      ],
+      [
+        "label",
+        "859ad98a178d440a",
+        "各开源智能体框架在 SWE-bench 不同子集上的表现"
+      ],
+      [
+        "label",
+        "1cc7b107b425b557",
+        "解决率（%）"
+      ],
+      [
+        "label",
+        "fde3b475dffc22e2",
+        "智能体框架"
+      ],
+      [
+        "label",
+        "1f0d3f74b7996d90",
+        "Agentless"
+      ],
+      [
+        "label",
+        "2a86e77f6bd6e005",
+        "SWE-bench"
+      ],
+      [
+        "label",
+        "849cbd8d69357df6",
+        "SWE-bench Lite"
+      ],
+      [
+        "label",
+        "27373f50b1ea78e0",
+        "AutoCodeRover"
+      ],
+      [
+        "label",
+        "b0afcf30f0cd7a78",
+        "Moatless Tools"
+      ],
+      [
+        "label",
+        "ec8ab5e86e32fd83",
+        "Aider"
+      ],
+      [
+        "label",
+        "84022597e92e9feb",
+        "SWE-Agent"
+      ],
+      [
+        "label",
+        "d30416bce8f2b25f",
+        "所有智能体框架按难度分层后的平均表现"
+      ],
+      [
+        "label",
+        "e0e6b80f52e7fd4d",
+        "难度分档"
+      ],
+      [
+        "action",
+        "9f3a2a4abcbe08d1",
+        "下载 SWE-bench Verified"
+      ]
+    ],
+    "charts": [
+      {
+        "title": "0df36f826a50c7e8",
+        "xAxisLabel": "5e9f98120dbe5682",
+        "yAxisLabel": "143096cc9b73df60",
+        "rows": [
+          [
+            "5feceb66ffc86f38",
+            null,
+            23.3,
+            396
+          ],
+          [
+            "6b86b273ff34fce1",
+            null,
+            38.4,
+            653
+          ],
+          [
+            "d4735e3a265e16ee",
+            null,
+            31.9,
+            542
+          ],
+          [
+            "4e07408562bedb8b",
+            null,
+            6.4,
+            108
+          ]
+        ]
+      },
+      {
+        "title": "edb650cbb45d4e5e",
+        "xAxisLabel": "5e9f98120dbe5682",
+        "yAxisLabel": "143096cc9b73df60",
+        "rows": [
+          [
+            "5feceb66ffc86f38",
+            null,
+            22.5,
+            382
+          ],
+          [
+            "6b86b273ff34fce1",
+            null,
+            16.4,
+            278
+          ],
+          [
+            "d4735e3a265e16ee",
+            null,
+            32.8,
+            558
+          ],
+          [
+            "4e07408562bedb8b",
+            null,
+            28.3,
+            481
+          ]
+        ]
+      },
+      {
+        "title": "8fd27c5b76ababb6",
+        "xAxisLabel": "5e9f98120dbe5682",
+        "yAxisLabel": "143096cc9b73df60",
+        "rows": [
+          [
+            "1ea442a134b2a184",
+            null,
+            92.1,
+            1564
+          ],
+          [
+            "85a39ab345d672ff",
+            null,
+            7.9,
+            135
+          ]
+        ]
+      },
+      {
+        "title": "ee61360566b57410",
+        "xAxisLabel": "143096cc9b73df60",
+        "yAxisLabel": "a45e3fd09ff35b78",
+        "rows": [
+          [
+            "c0c54b1baea2b794",
+            "41f0bd241bd77f74",
+            24.5,
+            417
+          ],
+          [
+            "c0c54b1baea2b794",
+            "03dc545b2888869c",
+            37.7,
+            87
+          ],
+          [
+            "c0c54b1baea2b794",
+            "25de1e820d394402",
+            38.8,
+            194
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "41f0bd241bd77f74",
+            53.3,
+            906
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "03dc545b2888869c",
+            56.3,
+            130
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "25de1e820d394402",
+            52.2,
+            261
+          ],
+          [
+            "35260e584b3b55b1",
+            "41f0bd241bd77f74",
+            19.4,
+            329
+          ],
+          [
+            "35260e584b3b55b1",
+            "03dc545b2888869c",
+            6.1,
+            14
+          ],
+          [
+            "35260e584b3b55b1",
+            "25de1e820d394402",
+            8.4,
+            42
+          ],
+          [
+            "059e85203e427b96",
+            "41f0bd241bd77f74",
+            2.8,
+            47
+          ],
+          [
+            "059e85203e427b96",
+            "03dc545b2888869c",
+            0,
+            0
+          ],
+          [
+            "059e85203e427b96",
+            "25de1e820d394402",
+            0.6,
+            3
+          ]
+        ]
+      },
+      {
+        "title": "859ad98a178d440a",
+        "xAxisLabel": "1cc7b107b425b557",
+        "yAxisLabel": "fde3b475dffc22e2",
+        "rows": [
+          [
+            "1f0d3f74b7996d90",
+            "2a86e77f6bd6e005",
+            16,
+            null
+          ],
+          [
+            "1f0d3f74b7996d90",
+            "849cbd8d69357df6",
+            24.3,
+            null
+          ],
+          [
+            "1f0d3f74b7996d90",
+            "25de1e820d394402",
+            33.2,
+            null
+          ],
+          [
+            "27373f50b1ea78e0",
+            "2a86e77f6bd6e005",
+            14.4,
+            null
+          ],
+          [
+            "27373f50b1ea78e0",
+            "849cbd8d69357df6",
+            22.7,
+            null
+          ],
+          [
+            "27373f50b1ea78e0",
+            "25de1e820d394402",
+            28.8,
+            null
+          ],
+          [
+            "b0afcf30f0cd7a78",
+            "2a86e77f6bd6e005",
+            15.3,
+            null
+          ],
+          [
+            "b0afcf30f0cd7a78",
+            "849cbd8d69357df6",
+            19.7,
+            null
+          ],
+          [
+            "b0afcf30f0cd7a78",
+            "25de1e820d394402",
+            30.2,
+            null
+          ],
+          [
+            "ec8ab5e86e32fd83",
+            "2a86e77f6bd6e005",
+            15.2,
+            null
+          ],
+          [
+            "ec8ab5e86e32fd83",
+            "849cbd8d69357df6",
+            20.3,
+            null
+          ],
+          [
+            "ec8ab5e86e32fd83",
+            "25de1e820d394402",
+            28.4,
+            null
+          ],
+          [
+            "84022597e92e9feb",
+            "2a86e77f6bd6e005",
+            11.9,
+            null
+          ],
+          [
+            "84022597e92e9feb",
+            "849cbd8d69357df6",
+            18.3,
+            null
+          ],
+          [
+            "84022597e92e9feb",
+            "25de1e820d394402",
+            23,
+            null
+          ]
+        ]
+      },
+      {
+        "title": "d30416bce8f2b25f",
+        "xAxisLabel": "1cc7b107b425b557",
+        "yAxisLabel": "e0e6b80f52e7fd4d",
+        "rows": [
+          [
+            "c0c54b1baea2b794",
+            "41f0bd241bd77f74",
+            33.2,
+            138.4
+          ],
+          [
+            "c0c54b1baea2b794",
+            "03dc545b2888869c",
+            34.7,
+            30.2
+          ],
+          [
+            "c0c54b1baea2b794",
+            "25de1e820d394402",
+            45.1,
+            87.4
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "41f0bd241bd77f74",
+            12.9,
+            117.2
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "03dc545b2888869c",
+            15.4,
+            20
+          ],
+          [
+            "a75a8f908bc9e43d",
+            "25de1e820d394402",
+            20.8,
+            54.2
+          ],
+          [
+            "35260e584b3b55b1",
+            "41f0bd241bd77f74",
+            2.1,
+            7
+          ],
+          [
+            "35260e584b3b55b1",
+            "03dc545b2888869c",
+            8.6,
+            1.2
+          ],
+          [
+            "35260e584b3b55b1",
+            "25de1e820d394402",
+            4.8,
+            2
+          ],
+          [
+            "059e85203e427b96",
+            "41f0bd241bd77f74",
+            0,
+            0
+          ],
+          [
+            "059e85203e427b96",
+            "03dc545b2888869c",
+            0,
+            0
+          ],
+          [
+            "059e85203e427b96",
+            "25de1e820d394402",
+            0,
+            0
+          ]
+        ]
+      }
     ]
   },
   "d7f602cae828f90d": {

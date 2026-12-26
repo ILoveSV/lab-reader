@@ -182,6 +182,9 @@ def build():
                     targets=[v for v in dests if v and v!=id and v in out]
                     if targets:links[n]=targets[:3]
                     pos=n+1;break
+        if r['slug']=='writing-tools-for-agents':
+            captions_zh=read(WORK/'plus-images.zh.json',local.get('articles',{}).get(id,{}).get('imageNotes',{}))
+            if captions_zh:info['imageNotes']=captions_zh
         if r['slug']=='project-deal':
             notes={n+1:i for n,i in enumerate(i for i,(kind,t) in enumerate(lines) if kind=='li')}
             figs=[x for x in figs if x[0]>0]

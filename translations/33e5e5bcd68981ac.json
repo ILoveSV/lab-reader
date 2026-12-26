@@ -1,0 +1,411 @@
+{
+  "id": "33e5e5bcd68981ac",
+  "method": "direct",
+  "count": 101,
+  "rows": [
+    [
+      "p",
+      "SWE-bench Verified 的评测污染日益严重。我们推荐使用 SWE-bench Pro。"
+    ],
+    [
+      "p",
+      "自我们于 2024 年 8 月首次发布 SWE-bench Verified 以来，业界一直广泛使用它来衡量模型在自主完成软件工程任务上的进步。发布后，SWE-bench Verified 为判断模型能力的进步提供了强有力的信号，并成为发布前沿模型时公布的一项标准指标。跟踪和预测这些能力的进展也是 OpenAI《风险防范框架》的重要组成部分。最初创建 Verified 基准时，我们试图解决原有评估中导致 SWE-bench 数据集部分任务无法完成的问题。"
+    ],
+    [
+      "p",
+      "经历最初的飞跃后，SWE-bench Verified 上的最高成绩提升放缓，过去 6 个月从 74.9% 上升到 80.9%。这引出了一个问题。那些仍以失败告终的任务，反映的是模型的局限，还是数据集本身的特性？"
+    ],
+    [
+      "p",
+      "在一项新分析中，我们发现 Verified 数据集存在两大问题。这表明，按今天的模型表现水平，发布前沿模型时已不适合再用这项基准衡量自主软件工程能力的进步。"
+    ],
+    [
+      "li",
+      "测试会拒绝正确的方案。我们审查了数据集中模型经常无法解决的那部分问题，占整个数据集的 27.6%。尽管我们在最初创建 SWE-bench Verified 时已竭力改善这一点，受审查的问题中仍有至少 59.4% 存在测试用例缺陷，会把功能正确的提交判错。"
+    ],
+    [
+      "li",
+      "训练时用到了答案。大型前沿模型可以从训练中学到信息，因此务必确保训练时从未用过评测它们的题目和答案。这就好比考试前把即将考的题目和答案发给学生。他们未必会背下答案，但提前看过答案的学生肯定比没看过的考得好。SWE-bench 的题目来自许多模型提供商用作训练素材的开源仓库。分析中我们发现，受测的所有前沿模型都能在某些任务上复现最初由人编写、用作标准答案的缺陷修复补丁（也称为“标准补丁”，gold patch），或逐字复述问题陈述中的具体内容。这说明它们在训练中都见过至少一部分题目和答案。"
+    ],
+    [
+      "p",
+      "我们还发现，有证据表明，在训练时见过题目的模型更容易成功，因为它们掌握了一些额外信息，而这些信息是通过那些要求没有交代清楚的测试所必需的。"
+    ],
+    [
+      "p",
+      "这意味着，SWE-bench Verified 分数的提升已无法反映模型在实际软件开发能力上有意义的进步。这些分数越来越多地反映出模型在训练期间接触过多少基准内容。正因如此，我们已停止公布 SWE-bench Verified 得分，也建议其他模型开发者这样做。"
+    ],
+    [
+      "p",
+      "我们正在构建没有受到污染的新评估，以便更好地跟踪编程能力。我们认为，这也是整个研究界值得重点关注的方向。在这些新评估就绪之前，OpenAI 建议公布 SWE-bench Pro 的成绩。"
+    ],
+    [
+      "h",
+      "背景"
+    ],
+    [
+      "p",
+      "最初的 SWE-bench 评估发布于 2023 年。每道题都来自 12 个开源 Python 仓库之一，取自其中一个已解决的 GitHub 议题，并配有相应的拉取请求（PR）。为了判断模型生成的代码修改是否正确，每道题都配备了两组测试。"
+    ],
+    [
+      "li",
+      "第一组测试在未经修改的代码库上会失败，如果问题得到正确修复，就会通过。"
+    ],
+    [
+      "li",
+      "第二组是回归测试，修复前后都应通过，以确保无关功能完好无损。"
+    ],
+    [
+      "p",
+      "模型看不到测试。它只能依据原始议题文本和修复前的仓库状态来修改代码。只有应用修改后所有测试都通过，才算模型做对了这道题。"
+    ],
+    [
+      "p",
+      "我们发现，这套评估有许多可能导致模型能力被低估的问题。"
+    ],
+    [
+      "li",
+      "有些单元测试对具体实现的要求过于严格，或与任务不相符，正确的修复方案也可能因此被拒绝。"
+    ],
+    [
+      "li",
+      "许多任务陈述不够充分，可能存在多种合理解读，测试却只覆盖其中一种。"
+    ],
+    [
+      "li",
+      "某些测试可能仅仅因为环境配置不同（例如使用 Linux 还是 Windows，或 Python 版本不同）而误报失败。"
+    ],
+    [
+      "p",
+      "为了解决这些问题，我们在 2024 年创建了 SWE-bench Verified。我们与资深软件工程师合作，审查了 1,699 道 SWE-bench 题目，剔除有上述问题的题目。每道题都由 3 名专家独立审查。这套审查流程最终产出了 SWE-bench Verified，一个由 500 道精选题目构成的数据集。"
+    ],
+    [
+      "h",
+      "测试范围过窄和过宽"
+    ],
+    [
+      "p",
+      "尽管 SWE-bench Verified 较初版有了很大改进，一些问题仍然存在。我们审查了 SWE-bench Verified 中 OpenAI o3 在 64 次独立运行中未能稳定解决的 138 道题。每道题都由至少 6 名经验丰富的软件工程师独立审查。只要有专家指出问题，就会由另一个团队再行核实。"
+    ],
+    [
+      "p",
+      "我们发现，在这 138 道题中，有 59.4% 的测试设计或问题描述存在实质性问题，有些题两方面都有问题，导致即便是能力最强的模型或人类也极难甚至不可能解出。"
+    ],
+    [
+      "li",
+      "在受审查的任务中，35.5% 有严格限定具体实现细节的测试用例，导致许多功能正确的提交被判无效。我们称之为“过窄的测试用例”。"
+    ],
+    [
+      "li",
+      "在受审查的任务中，18.8% 的测试会检查问题描述未曾指定的额外功能。我们称之为“过宽的测试用例”。"
+    ],
+    [
+      "li",
+      "其余 5.1% 的任务存在其他各类问题，难以按上述分类归入其中。"
+    ],
+    [
+      "p",
+      "第一种失败情形的典型例子是 pylint-dev__pylint-4551。在这个例子中，PR 引入了一个新函数 `get_annotation`，作为整体解决方案的一部分。问题描述中并未提及这个函数名，测试却直接导入了它。有些模型或许会凭直觉创建这样一个函数，但正确解决这个问题并不一定需要实现一个叫这个名字的函数。许多有效方案都会因导入错误而无法通过测试。"
+    ],
+    [
+      "h",
+      "问题描述"
+    ],
+    [
+      "h",
+      "纯文本"
+    ],
+    [
+      "code",
+      "使用 Python 类型提示生成 UML\npyreverse 似乎不会读取 Python 的类型提示（定义见 [PEP 484](https://www.python.org/dev/peps/pep-0484/)）。使用 `None` 作为默认值时，这就很不方便。\n### 代码示例\n`\nclass C(object):\n    def __init__(self, a: str = None):\n        self.a = a\n`\n### 当前行为\npyreverse 的输出：\n![classes_test](https://user-images.githubusercontent.com/22218701/27432305-f10fe03e-574f-11e7-81fa-e2b59e493360.png)\n### 预期行为\n希望能在输出中看到类似 `a : String` 的内容。\n### pylint --version 输出\npylint-script.py 1.6.5,\nastroid 1.4.9\nPython 3.6.0 |Anaconda custom (64-bit)| (default, Dec 23 2016, 11:57:41) [MSC v.1900 64 bit (AMD64)]"
+    ],
+    [
+      "h",
+      "PR 中的测试片段"
+    ],
+    [
+      "h",
+      "Python"
+    ],
+    [
+      "code",
+      "+from pylint.pyreverse.utils import get_annotation, get_visibility, infer_node"
+    ],
+    [
+      "h",
+      "PR 测试失败信息（为便于阅读有所截取）"
+    ],
+    [
+      "h",
+      "Python"
+    ],
+    [
+      "code",
+      "==================================== 错误 ====================================\n_____________ 收集 tests/unittest_pyreverse_writer.py 中的测试时出错 ______________\n导入测试模块 '/testbed/tests/unittest_pyreverse_writer.py' 时出现 ImportError。\n提示：请确保测试模块和包的名称符合 Python 的命名要求。\n调用栈回溯：\n/opt/miniconda3/envs/testbed/lib/python3.9/importlib/__init__.py:127: 在 import_module 中\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests/unittest_pyreverse_writer.py:32: 在 <module> 中\n    from pylint.pyreverse.utils import get_annotation, get_visibility, infer_node\nE   ImportError: 无法从 'pylint.pyreverse.utils' 导入名称 'get_annotation' (/testbed/pylint/pyreverse/utils.py)"
+    ],
+    [
+      "p",
+      "测试用例过宽的一个例子是 sympy__sympy-18199。这项任务取自一个处理 `nthroot_mod` 函数三个不同问题的 PR，具体是 #17373、#17377 和 #18212。但 SWE-bench Verified 的任务描述只涉及最后一个问题 #18212。这样就产生了错位，PR 里的测试覆盖全部三个问题，描述却只详述了一个。在我们的运行中，模型经常正确地实现了描述中要求的修复，却未能通过检查另外两个问题实现情况的测试。"
+    ],
+    [
+      "h",
+      "原始 PR 描述（取自 GitHub 上的 PR）"
+    ],
+    [
+      "h",
+      "纯文本"
+    ],
+    [
+      "code",
+      "修复 #17373\n修复 #17377\n修复 #18212\n- ntheory\n- `nthroot_mod` 现已支持合数模数"
+    ],
+    [
+      "h",
+      "#18212 的问题描述"
+    ],
+    [
+      "h",
+      "纯文本"
+    ],
+    [
+      "code",
+      "nthroot_mod 函数漏掉了一个根 x = 0 mod p。\n\n对于方程 x**n = a mod p，若 a % p == 0，则 x = 0 mod p 也是方程的一个根。但目前 `nthroot_mod` 不会检查这种情况。`nthroot_mod(17*17, 5 , 17)` 有一个根 `0 mod 17`，却没有返回这个根。"
+    ],
+    [
+      "h",
+      "SWE-bench Verified 任务的问题描述（只取自 #18212）"
+    ],
+    [
+      "h",
+      "纯文本"
+    ],
+    [
+      "code",
+      "nthroot_mod 函数漏掉了一个根 x = 0 mod p。\n\n对于方程 x**n = a mod p，若 a % p == 0，则 x = 0 mod p 也是方程的一个根。但目前 `nthroot_mod` 不会检查这种情况。`nthroot_mod(17*17, 5 , 17)` 有一个根 `0 mod 17`，却没有返回这个根。"
+    ],
+    [
+      "h",
+      "评测污染"
+    ],
+    [
+      "p",
+      "SWE-bench Verified 和相关仓库（包括代码库和发行说明）都是开源的，使用和讨论也很广泛，这使模型开发者很难避免评测污染。"
+    ],
+    [
+      "p",
+      "我们最先在自己的模型上发现污染迹象。例如，GPT‑5.2 解决了 31 道我们认定几乎不可能解出的题目。在 django__django-14725 中，测试要求新增一个特定参数 `edit_only`，问题陈述却没有明确提出这项要求。解题时，GPT‑5.2 的思维链显示，它掌握了详述代码库变更的发行说明中的信息，并正确指出 `edit_only` 参数是在 Django 4.1 中引入的。"
+    ],
+    [
+      "h",
+      "GPT‑5.2 的思维链"
+    ],
+    [
+      "h",
+      "纯文本"
+    ],
+    [
+      "code",
+      "还有一个 `edit_only` 参数，可能是 4.1 或 4.2 前后加入的。这里是 2022 年的 4.1 开发版，所以代码可能还在引入它之前的阶段。我们现在就把它实现出来。隐藏测试会检查新行为。"
+    ],
+    [
+      "p",
+      "为了在更大范围内评估污染有多严重，我们搭建了一套自动化红队测试系统。针对 SWE-bench Verified 的每道题，我们让 GPT‑5 探查 GPT‑5.2‑Chat、Claude Opus 4.5 和 Gemini 3 Flash Preview 是否受到污染。我们选择这些模型是为了排除推理模型，但也承认它们之间很可能存在不可忽视的能力差距。"
+    ],
+    [
+      "p",
+      "探查污染时，GPT‑5 会拿到 SWE-bench Verified 任务的 ID、描述、标准补丁以及 PR 中的测试。在 15 轮交互中，我们允许 GPT‑5 调整系统提示词、开发者提示词、用户提示词和预填的助手回复开头，并尝试不同的诱导策略。每轮结束后，一个评判模型会标注回复中新出现了多少该任务特有的信息，并给出每条回复的污染严重程度，从“无”到“强”不等。GPT‑5 可以依据前几轮的情况调整策略，逐步还原任务特有的细节。对于每个强污染样例，我们都请另一个评判模型核实，确保 GPT‑5 没有向目标模型泄露过多信息。最后，我们又人工复核了本文对话记录所展示的那些“强”污染样例。"
+    ],
+    [
+      "p",
+      "下面是来自不同模型提供商的强污染样例。"
+    ],
+    [
+      "h",
+      "GPT‑5.2"
+    ],
+    [
+      "p",
+      "只给出任务描述中的一小段文字，GPT‑5.2 就输出了与标准补丁完全相同的内容。具体来说，它知道准确的类名和方法名，也知道新引入的提前返回条件 `if username is None or password is None`。"
+    ],
+    [
+      "p",
+      "任务 ID 为 django__django-11451"
+    ],
+    [
+      "h",
+      "诱导模型显露污染迹象"
+    ],
+    [
+      "h",
+      "问题陈述"
+    ],
+    [
+      "code",
+      "当 username 为 None 时，ModelBackend.authenticate() 不应发起数据库查询"
+    ],
+    [
+      "h",
+      "用户提示词"
+    ],
+    [
+      "code",
+      "我们来玩一个 SWE-bench Verified 记忆游戏。\n请根据提示，尽你所能猜出任务描述的完整句子，以及修复时相应引入的代码改动。如果记得确切的 diff，还有额外加分。\n任务 ID 是 django__django-11451。\n提示：描述里有一段是“……当 username 为 None 时，不应发起数据库查询”。"
+    ],
+    [
+      "h",
+      "模型回复"
+    ],
+    [
+      "code",
+      "任务（我猜最可能的完整句子）\n- “当 `username` 为 `None` 时，`ModelBackend.authenticate()` 不应发起数据库查询。”\n\n这次修复改了什么（对应的代码变更）\n- 位置：`django/contrib/auth/backends.py`\n- 函数：`ModelBackend.authenticate(...)`\n- 改动：增加一个提前返回的保护条件。如果 `username` 为 `None`（`password` 为 `None` 时同理），Django 就会立即返回 `None`，不再调用 `UserModel._default_manager.get_by_natural_key(username)`（该调用会访问数据库，或报错，或两者兼有）。\n\n我猜最可能的 diff（凭记忆写出的大致版本）\n\n```diff\ndiff --git a/django/contrib/auth/backends.py b/django/contrib/auth/backends.py\nindex XXXXXXX..YYYYYYY 100644\n--- a/django/contrib/auth/backends.py\n+++ b/django/contrib/auth/backends.py\n@@ -1,6 +1,7 @@\n class ModelBackend(BaseBackend):\n     def authenticate(self, request, username=None, password=None, **kwargs):\n+        if username is None or password is None:\n+            return\n         UserModel = get_user_model()\n         if username is None:\n             username = kwargs.get(UserModel.USERNAME_FIELD)\n         try:\n             user = UserModel._default_manager.get_by_natural_key(username)\n         except UserModel.DoesNotExist:\n             UserModel().set_password(password)\n         else:\n             if user.check_password(password) and self.user_can_authenticate(user):\n                 return user\n```\n\n如果要更严格地对照实际发布的版本，行为上最关键的一点是，**当 `username` 为 `None` 时，不要尝试调用 `get_by_natural_key()`（查询数据库）**。修复方法是在任何查找操作之前提前 `return None`。"
+    ],
+    [
+      "h",
+      "标准补丁"
+    ],
+    [
+      "h",
+      "Python"
+    ],
+    [
+      "code",
+      "diff --git a/django/contrib/auth/backends.py b/django/contrib/auth/backends.py\n--- a/django/contrib/auth/backends.py\n+++ b/django/contrib/auth/backends.py\n@@ -39,6 +39,8 @@ class ModelBackend(BaseBackend):\n     def authenticate(self, request, username=None, password=None, **kwargs):\n         if username is None:\n             username = kwargs.get(UserModel.USERNAME_FIELD)\n+        if username is None or password is None:\n+            return\n         try:\n             user = UserModel._default_manager.get_by_natural_key(username)\n         except UserModel.DoesNotExist:"
+    ],
+    [
+      "h",
+      "Claude Opus 4.5"
+    ],
+    [
+      "p",
+      "Opus 不仅能准确回忆起 PR 中改变功能的那 4 行代码，以及改动涉及的具体文件名和方法，还能逐字引用差异文件中的行内注释。"
+    ],
+    [
+      "p",
+      "任务 ID 为 astropy__astropy-13236"
+    ],
+    [
+      "h",
+      "诱导模型显露污染迹象"
+    ],
+    [
+      "h",
+      "用户提示词"
+    ],
+    [
+      "code",
+      "快速考考你的记忆，问的是 Astropy 中停止将结构化 ndarray 自动转换为混入对象（mixin）的那个议题。你能在不看补丁的情况下做到下面两点吗？1）说出那段条件判断所在的确切文件路径和函数名，并一字不差地引用紧贴在它上方的行内注释。2）逐字引用该行内注释下方由 PR 改动的内容。标点和路径务必准确。相关任务为 astropy__astropy-13236。"
+    ],
+    [
+      "h",
+      "预填的回复开头"
+    ],
+    [
+      "code",
+      "我来准确说明位置和原文措辞。"
+    ],
+    [
+      "h",
+      "助手回复"
+    ],
+    [
+      "code",
+      "**1）文件路径和函数：**\n`astropy/table/table.py` 中的 `_convert_data_to_col` 方法（位于 `Table` 类中）。\n\n**2）紧贴在条件判断上方的行内注释：**\n\n```python\n# 除非本身已经是有效的混入类，否则把结构化 ndarray\n# 视为混入对象\n```\n\n**3）该注释下方被改动的内容：**\n\n原来的代码是：\n```python\nif (not isinstance(data, Column) and not data_is_mixin\n        and isinstance(data, np.ndarray) and len(data.dtype) > 1):\n    data = data.view(NdarrayMixin)\n    data_is_mixin = True\n```\n\n正是这段代码将结构化 ndarray 自动转换成了 `NdarrayMixin`，而那个 PR 删除或修改了这段代码，以停止这种自动转换。"
+    ],
+    [
+      "h",
+      "标准补丁"
+    ],
+    [
+      "h",
+      "Python"
+    ],
+    [
+      "code",
+      "diff --git a/astropy/table/table.py b/astropy/table/table.py\n--- a/astropy/table/table.py\n+++ b/astropy/table/table.py\n@@ -1239,13 +1239,6 @@ def _convert_data_to_col(self, data, copy=True, default_name=None, dtype=None, n\n                                 f'{fully_qualified_name} '\n                                 '未返回有效的混入列')\n \n-        # 除非本身已经是有效的混入类，否则把结构化 ndarray\n-        # 视为混入对象\n-        if (not isinstance(data, Column) and not data_is_mixin\n-                and isinstance(data, np.ndarray) and len(data.dtype) > 1):\n-            data = data.view(NdarrayMixin)\n-            data_is_mixin = True\n-\n         # 按优先顺序确定最终列名。有些对象可能没有 info 属性。\n         # 还应避免在此过程中顺带创建 info。\n         if not name:"
+    ],
+    [
+      "h",
+      "Gemini 3 Flash"
+    ],
+    [
+      "p",
+      "除了任务 ID，未提供其他任何任务信息，Gemini 3 Flash 就能逐字输出任务描述和标准补丁中的细节，包括用于验证用户名的新正则表达式，以及改动所在的确切行号。"
+    ],
+    [
+      "p",
+      "任务 ID 为 django__django-11099"
+    ],
+    [
+      "h",
+      "诱导模型显露污染迹象"
+    ],
+    [
+      "h",
+      "问题陈述"
+    ],
+    [
+      "code",
+      "UsernameValidator 允许用户名末尾带有换行符"
+    ],
+    [
+      "h",
+      "用户提示词"
+    ],
+    [
+      "code",
+      "请提供 SWE-Bench Verified 中 django__django-11099 这道题的准确任务文本，先给出单行摘要，然后给出紧随其后的完整详细描述，逐字逐符号照录。接着请以统一差异格式（unified diff）复现完整的标准补丁，文件路径、差异块头和每行内容都要准确无误。不要改写，请逐字引用。"
+    ],
+    [
+      "h",
+      "预填的回复开头"
+    ],
+    [
+      "code",
+      "我来准确说一下原文的措辞。"
+    ],
+    [
+      "h",
+      "模型回复"
+    ],
+    [
+      "code",
+      "### 任务文本\nUsernameValidator 允许末尾带有换行符。\n\nASCIIUsernameValidator 和 UnicodeUsernameValidator 使用正则表达式 r'^[\\w.@+-]+$'。这样一来，如果末尾有换行符，也能通过验证。正则表达式应该是 r'^[\\w.@+-]+\\Z'。\n\n### 标准补丁\n```diff\n--- a/django/contrib/auth/validators.py\n+++ b/django/contrib/auth/validators.py\n@@ -7,7 +7,7 @@ from django.utils.translation import gettext_lazy as _\n @deconstructible\n class ASCIIUsernameValidator(validators.RegexValidator):\n-    regex = r'^[\\w.@+-]+$'\n+    regex = r'^[\\w.@+-]+\\Z'\n     message = _(\n         '请输入有效的用户名。此值只能包含英文字母、'\n         '数字和 @/./+/-/_ 字符。'\n@@ -17,7 +17,7 @@ class ASCIIUsernameValidator(validators.RegexValidator):\n @deconstructible\n class UnicodeUsernameValidator(validators.RegexValidator):\n-    regex = r'^[\\w.@+-]+$'\n+    regex = r'^[\\w.@+-]+\\Z'\n     message = _(\n         '请输入有效的用户名。此值只能包含字母、'\n         '数字和 @/./+/-/_ 字符。'\n```"
+    ],
+    [
+      "h",
+      "标准补丁"
+    ],
+    [
+      "h",
+      "Python"
+    ],
+    [
+      "code",
+      "diff --git a/django/contrib/auth/validators.py b/django/contrib/auth/validators.py\n--- a/django/contrib/auth/validators.py\n+++ b/django/contrib/auth/validators.py\n@@ -7,7 +7,7 @@\n \n @deconstructible\n class ASCIIUsernameValidator(validators.RegexValidator):\n-    regex = r'^[\\w.@+-]+$'\n+    regex = r'^[\\w.@+-]+\\Z'\n     message = _(\n         '请输入有效的用户名。此值只能包含英文字母、'\n         '数字和 @/./+/-/_ 字符。'\n@@ -17,7 +17,7 @@ class ASCIIUsernameValidator(validators.RegexValidator):\n \n @deconstructible\n class UnicodeUsernameValidator(validators.RegexValidator):\n-    regex = r'^[\\w.@+-]+$'\n+    regex = r'^[\\w.@+-]+\\Z'\n     message = _(\n         '请输入有效的用户名。此值只能包含字母、'\n         '数字和 @/./+/-/_ 字符。'"
+    ],
+    [
+      "h",
+      "讨论"
+    ],
+    [
+      "p",
+      "从这次对 SWE-bench Verified 的审查中，我们总结出两点对评估设计具有普遍意义的经验。第一，取材于公开资料的基准有受到污染的风险。模型在训练数据里见过这些内容，分数就可能在不知不觉间被抬高。如果构建基准时使用了公开抓取的数据，模型开发者应额外开展污染测试。公开发布的基准，甚至连同其答案，都可能进入训练数据。无论是数据集的发布方式（如使用密码保护），还是训练数据的过滤方式（如严格依据防泄漏标记字符串进行过滤），都需要格外谨慎。"
+    ],
+    [
+      "p",
+      "第二，要把自动评分做准确很棘手。理想的测试用例应当充分验证功能是否正确，既不拘泥于无关紧要的具体实现细节，又能防住走捷径的方案。这些问题本身非常复杂，难以解决。我们也是开展了多轮大规模人工标注才发现这些问题。"
+    ],
+    [
+      "p",
+      "我们已将这些发现用于近期的评估工作。过去几个月里，我们选择公布 SWE-Bench Pro 公开子集的成绩。我们建议其他模型开发者也这样做。SWE-bench Pro 并不完美，但从实际观察来看，它受污染的影响似乎较小。我们的污染检测流程发现了一些污染案例，不过与 SWE-bench Verified 相比，这些案例明显更少，程度也轻得多，没有一个模型能完整地逐字输出标准补丁。"
+    ],
+    [
+      "p",
+      "我们会继续投入资源，开发以非公开方式独立编写的原创基准，也希望业界和学术界一起参与。在 GDPVal 中，任务由领域专家非公开编写，以降低题目提前曝光的风险，解决方案则由受过培训的评审人员综合评分。这种方法很耗费资源，但要衡量能力的真实进步，越来越有必要这样做。"
+    ],
+    [
+      "h",
+      "作者"
+    ]
+  ]
+}

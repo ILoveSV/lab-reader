@@ -59,7 +59,8 @@ def body(id):
     if english:
         for (n,_,t),(m,_,o) in zip(side_zh.get(id,[]),side_text.get(id,[])):
             if n==m and '未译' not in t:prefaces[n]=o
-    return dict(id=id,blocks=doc,prefaces=prefaces,english=bool(english),author=more.get('author',''),extras=extras,**ready)
+    chartLabels={key:[t,extra_english.get(key,'') if english else ''] for kind,key,t in more.get('extra',[]) if kind=='label'}
+    return dict(id=id,blocks=doc,chartLabels=chartLabels,charts=more.get('charts',[]),prefaces=prefaces,english=bool(english),author=more.get('author',''),extras=extras,**ready)
 def normalize(t):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
 def signature(id):
@@ -70,7 +71,8 @@ def searchable(id,times):
     d=body(id)
     if not d:return ''
     preface=' '.join(t for n,k,t in published.get(id,{}).get('prefaces',[]))
-    return normalize(d.get('author','')+' '+preface)+'\n'+'\n'.join(normalize(s) for k,t,o in d['blocks']+d['extras'] for s in (t,o) if s)
+    notes=' '.join(published.get(id,{}).get('imageNotes',{}).values())
+    return normalize(d.get('author','')+' '+preface+' '+notes)+'\n'+'\n'.join(normalize(s) for k,t,o in d['blocks']+d['extras'] for s in (t,o) if s)
 def find(q):
     q=normalize(q)[:100]
     if not q:return []

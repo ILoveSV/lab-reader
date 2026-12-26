@@ -104,9 +104,12 @@ def test(browser):
         click('#guideOpen')
         click('.gPast')
         p.wait_for_selector('.classics')
-        assert p.locator('.cStory').count()==18
-        assert p.locator('.cStory .translation.done').count()==18
-        for topic,count in [('agents',4),('rsi',5),('dev',9)]:
+        assert p.locator('.cStory').count()==27
+        assert p.locator('.cStory .translation.done').count()==27
+        click('.classics nav a[href$="topic=new"]')
+        p.wait_for_selector('.classics nav [aria-current=page][href$="topic=new"]')
+        assert p.locator('.cStory').count()==9
+        for topic,count in [('agents',6),('rsi',7),('dev',11),('eval',3)]:
             click('.classics nav a[href$="topic='+topic+'"]')
             p.wait_for_selector('.classics nav [aria-current=page][href$="topic='+topic+'"]')
             assert p.locator('.cJump').count()==count
@@ -121,6 +124,28 @@ def test(browser):
                 width_check(target)
                 p.go_back(wait_until='commit')
                 p.wait_for_selector('.classics .cStory')
+        goto('#read/10b59b402b80208a?p=38','.rubric')
+        assert p.locator('.rubric').count()==3
+        click('.rubric summary')
+        p.locator('.rubric[open] p').first.wait_for()
+        assert p.locator('.sourcePlot').count()==6
+        assert p.locator('.barTrack').count()==49
+        assert p.locator('.barSet').count()==23
+        assert p.locator('.chartKey').count()==3
+        assert p.locator('.sourcePlot').nth(1).locator('.barSet').first.inner_text().startswith('0')
+        assert p.locator('.sourcePlot').nth(4).locator('.barSet').count()==5
+        assert '23.3%' in p.locator('.barTrack').first.inner_text()
+        assert '问题陈述' in p.locator('.sourcePlot figcaption').first.inner_text()
+        click('.paired a')
+        p.wait_for_url('**/*#read/33e5e5bcd68981ac',wait_until='commit')
+        p.locator('#para95').wait_for()
+        click('.paired a')
+        p.wait_for_selector('.rubric')
+        goto('#read/bd68567228d606f3?p=40','[rowspan="2"]')
+        assert p.locator('#para40 [colspan="2"]').count()==1
+        assert p.locator('.barTrack').count()==6
+        goto('#read/b8397818825a87be?p=83','.imageNote')
+        assert p.locator('.imageNote').count()==5
         goto('#read/678054878ca13d53?p=38','.blockGrid')
         assert p.locator('.blockGrid tr').count()==5
         assert p.locator('.blockGrid th').count()==3
@@ -181,6 +206,11 @@ def test(browser):
         p.keyboard.press('Shift+/')
         p.wait_for_selector('#readingGuide[open]')
         click('#guideClose')
+    goto('#read/10b59b402b80208a?p=38','.rubric')
+    for w in [1025,1080,1181,1220,1280,1440]:
+        p.set_viewport_size({'width':w,'height':900})
+        rect=p.locator('#chapters summary').bounding_box()
+        assert rect['x']>=20 and rect['x']+rect['width']<p.locator('#copy').bounding_box()['x'],(w,rect)
     # The OS preference is used only until a reader makes their own choice.
     p.emulate_media(color_scheme='dark')
     p.wait_for_selector('html[data-theme=dark]')
@@ -215,7 +245,7 @@ def test(browser):
         assert p.locator('html').get_attribute('data-theme')=='light'
     assert not errors,errors
     assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
-    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 18 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 27 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
     p.close()
 if __name__=='__main__':
     with sync_playwright() as pw:

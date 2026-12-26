@@ -1,6 +1,22 @@
 """Recover article credits and intros that sit outside each main text column."""
 from media import *
 def compact(t):return re.sub(r'\W','',t.casefold())
+def chart_sources(s):
+    # Data only. Never evaluate any scripts from a source page.
+    stream=[]
+    for t in s.select('script'):
+        if not t.text.startswith('self.__next_f.push([1,'):continue
+        try:stream.append(json.loads(t.text.split('push(',1)[1][:-1])[1])
+        except (ValueError,IndexError):continue
+    payload=''.join(stream)
+    for mat in re.finditer(r'"data":(?=\{)',payload):
+        try: chart=json.JSONDecoder().raw_decode(payload[mat.end():])[0]
+        except ValueError:continue
+        if chart.get('chartData') and chart.get('unit')=='%':yield chart
+
+def digest(t):
+    return hashlib.sha256(t.encode()).hexdigest()[:16]
+
 def discover():
     originals={};extras={};bylines={};kinds=Counter()
     for r in records:
@@ -19,6 +35,36 @@ def discover():
             seen+=compact(t)
             key=hashlib.sha256(t.encode()).hexdigest()[:16]
             originals[key]=t;extras.setdefault(id,[]).append([kind,key]);kinds[kind]+=1
+        def supplement(value,kind):
+            if not value:return
+            value=value.strip()
+            key=digest(value)
+            if kind=='label' and [kind,key] in extras.get(id,[]):return key
+            originals[key]=value
+            extras.setdefault(id,[]).append([kind,key])
+            kinds[kind]+=1
+            return key
+        if r['slug']=='introducing-swe-bench-verified':
+            criteria=next((div for div in s.select('div[id^="S:"]') if div.select_one('button h3') and 'well-specified' in plain(div)),None)
+            if criteria:
+                for node in criteria.select('h3,p'):
+                    supplement(plain(node),'criteriaHead' if node.name=='h3' else 'criteriaLine')
+            for title in m.select('span[class*="text-orange-100"]'):
+                if plain(title):supplement(plain(title),'exampleLabel')
+        if r['slug']=='new-tools-for-building-agents':
+            caption=m.select_one('table').find_next('div')
+            supplement(plain(caption).replace('(opens in a new window)',''),'evalCaption')
+        if r['slug'] in ('introducing-swe-bench-verified','new-tools-for-building-agents'):
+            charts=[]
+            for chart in chart_sources(s):
+                prefix={k:supplement(chart.get(k),'label') for k in ('title','xAxisLabel','yAxisLabel') if chart.get(k)}
+                rows=[]
+                for row in chart['chartData']:
+                    assert isinstance(row['value'],(int,float)) and 0<=row['value']<=100
+                    group=row.get('group') or row.get('name')
+                    rows.append([supplement(group,'label'),supplement(row.get('type'),'label'),row['value'],row.get('optionalValue')])
+                charts.append(dict(**prefix,rows=rows))
+            save(WORK/(id+'.charts.json'),charts)
         if r['site']=='openai':
             for h in m.select('h2,h3,h4'):
                 if plain(h) not in ('Author','Authors') or not h.find_parent('article'):continue
@@ -80,6 +126,8 @@ def compile_supplement():
             item={}
             if id in bylines:item['author']=bylines[id]
             if id in extras:item['extra']=[[k,key,zh[key]] for k,key in extras[id]]
+            charts=read(WORK/(id+'.charts.json'))
+            if charts:item['charts']=charts
             dest[id]=item
     save(DATA/'supplements.json',dest)
     print('prepared',len(dest))

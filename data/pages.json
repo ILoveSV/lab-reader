@@ -85,10 +85,13 @@
       "3007f82c38138e35",
       "f0247d2be6d23fda",
       "ff44501d216cdf26",
+      "a76463269fe24214",
       "9674175d11a5e150",
       "de02c29beeb748f9",
+      "12b54ccec592b443",
       "678054878ca13d53",
-      "6d7ad609a0608e58"
+      "6d7ad609a0608e58",
+      "b8397818825a87be"
     ],
     "openai": [
       "7c825765ca7384c2",
@@ -6442,10 +6445,19 @@
         "73": 3
       },
       "links": {
+        "3": [
+          "12b54ccec592b443"
+        ],
         "10": [
           "34e62ff4c7cf4def",
           "415f8f1af13b2f4b",
           "8ed1599eb95bc766"
+        ],
+        "50": [
+          "10b59b402b80208a"
+        ],
+        "80": [
+          "12b54ccec592b443"
         ]
       },
       "figures": [
@@ -8752,6 +8764,11 @@
         "25": 2,
         "29": 3,
         "32": 4
+      },
+      "links": {
+        "49": [
+          "0fdcee56178e3cbc"
+        ]
       },
       "figures": [
         [
@@ -18087,6 +18104,17 @@
       "levels": {
         "23": 3
       },
+      "links": {
+        "2": [
+          "33e5e5bcd68981ac"
+        ],
+        "25": [
+          "33e5e5bcd68981ac"
+        ],
+        "32": [
+          "33e5e5bcd68981ac"
+        ]
+      },
       "figures": [
         [
           14,
@@ -19065,6 +19093,23 @@
       ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/6ojJ6B55QUlmNdaLifgMkQ/22e429ec7b3fdd119a2499358af899b7/Art_Card.png?w=1280&q=90&fm=webp"
     },
+    "fd797e93058cd1d0": {
+      "related": [
+        "7c825765ca7384c2",
+        "88f5bfc0a828ea1a",
+        "e86aae62215a24bc"
+      ],
+      "topics": [
+        "research"
+      ],
+      "deck": "text",
+      "authorAt": 52,
+      "levels": {
+        "8": 3,
+        "32": 3
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/6PRLQARXtH3sfsTBcHlufc/ac545b82a82009609194d64e34538e62/SEO.png?w=1280&h=900&fit=fill"
+    },
     "67bcc7f0597adb97": {
       "summary": "8",
       "papers": [
@@ -19396,6 +19441,52 @@
       ],
       "cover": "https://assets.claude.com/afd0feb4fa4253cce031005d20d05736ea453480.jpg?w=1280&q=70&fm=webp&fit=max"
     },
+    "a76463269fe24214": {
+      "layout": "article",
+      "topics": [
+        "agents",
+        "claude-developer-platform",
+        "context-engineering",
+        "tool-use",
+        "safeguards"
+      ],
+      "links": {
+        "0": [
+          "38c43325a50c50c6",
+          "678054878ca13d53",
+          "9674175d11a5e150"
+        ],
+        "1": [
+          "9674175d11a5e150"
+        ],
+        "17": [
+          "6d7ad609a0608e58"
+        ]
+      },
+      "figures": [
+        [
+          5,
+          "https://assets.claude.com/903b624ada206b10753a24c6a1367e74a869165d.png?w=1280&q=70&fm=webp&fit=max",
+          1.0
+        ],
+        [
+          14,
+          "https://assets.claude.com/7e932a72d45541a6a8a7585181f10efbf018d5c8.png?w=1280&q=70&fm=webp&fit=max",
+          1.028
+        ],
+        [
+          19,
+          "https://assets.claude.com/62203b5b91fee236b0e2752e96ff564044bcbc2a.png?w=1280&q=70&fm=webp&fit=max",
+          3.8
+        ],
+        [
+          27,
+          "https://assets.claude.com/1dff25b906f1c276cfb27c2a36638b1128dc4d2a.png?w=1280&q=70&fm=webp&fit=max",
+          2.749
+        ]
+      ],
+      "cover": "https://assets.claude.com/1e1e0280da4b5559410849257963861f4e3f8682.jpg"
+    },
     "9674175d11a5e150": {
       "layout": "article",
       "topics": [
@@ -19535,6 +19626,62 @@
       ],
       "cover": "https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif"
     },
+    "33e5e5bcd68981ac": {
+      "related": [
+        "7c825765ca7384c2",
+        "7686e777aa8296aa",
+        "88f5bfc0a828ea1a"
+      ],
+      "topics": [
+        "research"
+      ],
+      "deck": "text",
+      "authorAt": 100,
+      "levels": {
+        "26": 4,
+        "27": 4,
+        "29": 4,
+        "30": 4,
+        "32": 4,
+        "33": 4,
+        "36": 4,
+        "37": 4,
+        "39": 4,
+        "40": 4,
+        "42": 4,
+        "43": 4,
+        "48": 4,
+        "49": 4,
+        "57": 4,
+        "58": 4,
+        "60": 4,
+        "62": 4,
+        "64": 4,
+        "65": 4,
+        "70": 4,
+        "71": 4,
+        "73": 4,
+        "75": 4,
+        "77": 4,
+        "78": 4,
+        "83": 4,
+        "84": 4,
+        "86": 4,
+        "88": 4,
+        "90": 4,
+        "92": 4,
+        "93": 4
+      },
+      "links": {
+        "1": [
+          "10b59b402b80208a"
+        ],
+        "18": [
+          "10b59b402b80208a"
+        ]
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/67cdXZRtkDCZdovtRa01iv/63c2d0c7ccda4580583cc030fb366f6d/SEO_Card.png?w=1280&h=900&fit=fill"
+    },
     "f6b93302265de776": {
       "related": [
         "88243b2551bd3a7b",
@@ -19626,6 +19773,43 @@
       ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/7e3gCpXDMIRl5xyjwMyGkq/b2d91b757eca2105807678a4490390d4/GPT-5.3-Codex_SEOcard_16x9.png?w=1280&h=900&fit=fill"
     },
+    "0fdcee56178e3cbc": {
+      "layout": "article",
+      "hero": "https://assets.claude.com/1e0dc591b293ca5e3296deac3eb5abb4b5f468b5.jpg?w=1280&q=70&fm=webp&fit=max",
+      "topics": [
+        "coding",
+        "education",
+        "how-people-use-ai",
+        "productivity",
+        "labor-market"
+      ],
+      "notesAt": 41,
+      "notes": {
+        "1": 42
+      },
+      "refs": {
+        "9": [
+          1
+        ]
+      },
+      "levels": {
+        "10": 3,
+        "19": 3
+      },
+      "figures": [
+        [
+          10,
+          "https://assets.claude.com/b009bf674206d736940ade254b112d1cf9fd380e.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          19,
+          "https://assets.claude.com/ab5167a53ff0de956bd500b01b30d8aba028d843.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ]
+      ],
+      "cover": "https://assets.claude.com/1e0dc591b293ca5e3296deac3eb5abb4b5f468b5.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
     "ae10eb4597fe2dea": {
       "related": [
         "88243b2551bd3a7b",
@@ -19678,6 +19862,116 @@
         ]
       ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5SVla4Q1Mj9zfLIRRvNBn4/00511d9c01c2bfe3bbe763b8eae1fd85/oai_Unrolling_the_Codex_agent_loop_SEO.png?w=1280&h=900&fit=fill"
+    },
+    "12b54ccec592b443": {
+      "layout": "article",
+      "topics": [
+        "agents",
+        "measurement-and-mitigation",
+        "benchmarks",
+        "claude-code",
+        "tool-use"
+      ],
+      "accent": {
+        "33": "bold",
+        "34": "bold",
+        "35": "bold",
+        "52": "bold",
+        "53": "bold",
+        "54": "bold",
+        "69": "bold",
+        "70": "bold",
+        "71": "bold",
+        "92": "bold",
+        "99": "bold",
+        "121": "bold",
+        "123": "bold",
+        "125": "bold",
+        "128": "bold",
+        "131": "bold",
+        "133": "bold",
+        "141": "bold",
+        "144": "bold",
+        "147": "bold",
+        "160": "bold",
+        "170": "bold",
+        "179": "bold",
+        "187": "bold",
+        "197": "bold",
+        "207": "bold"
+      },
+      "levels": {
+        "30": 3,
+        "84": 3,
+        "88": 3,
+        "96": 3,
+        "103": 3,
+        "108": 3,
+        "111": 3,
+        "120": 3,
+        "130": 3,
+        "140": 3
+      },
+      "links": {
+        "2": [
+          "38c43325a50c50c6"
+        ],
+        "16": [
+          "678054878ca13d53"
+        ]
+      },
+      "figures": [
+        [
+          7,
+          "https://assets.claude.com/bd42e7b2f3e9bb5218142796d3ede4816588dec0.png?w=1280&q=70&fm=webp&fit=max",
+          1.618
+        ],
+        [
+          18,
+          "https://assets.claude.com/0205b36f9639fc27f2f6566f73cb56b06f59d555.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          116,
+          "https://assets.claude.com/3ddac5be07a0773922ec9df06afec55922f8194a.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          153,
+          "https://assets.claude.com/0db40cc0e14402222a179fc6297b9c8818e97c8a.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          217,
+          "https://assets.claude.com/b77b8dbb7c2e57f063fbc8a087a853d5809b74b0.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ]
+      ],
+      "cover": "https://assets.claude.com/15c1e4c583560d32864f5859be82c4e64ffa73cf.jpg"
+    },
+    "eafd28afa8a69fbc": {
+      "related": [
+        "f0d10c2831494cc6",
+        "88243b2551bd3a7b",
+        "297804c941d40c1c"
+      ],
+      "topics": [
+        "engineering",
+        "company-announcements"
+      ],
+      "deck": "by",
+      "authorAt": 68,
+      "levels": {
+        "6": 3,
+        "11": 3,
+        "19": 4,
+        "29": 3,
+        "35": 3,
+        "42": 3,
+        "48": 3,
+        "58": 3
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/48FQHADjrPcGgwronRQxLp/1bce28770f356319023015f3c38f8b4c/OpenAI_SoraAndroid_16x9.png?w=1280&h=900&fit=fill"
     },
     "b05d2a6ff4893e4d": {
       "layout": "article",
@@ -19812,6 +20106,9 @@
         "50": 4
       },
       "links": {
+        "22": [
+          "b8397818825a87be"
+        ],
         "27": [
           "38c43325a50c50c6"
         ],
@@ -19832,6 +20129,79 @@
         ]
       ],
       "cover": "https://assets.claude.com/f30ee982765baffdf3c90058e6e9bafe9f1e5542.jpg"
+    },
+    "b8397818825a87be": {
+      "layout": "article",
+      "topics": [
+        "tool-use",
+        "agents",
+        "model-context-protocol",
+        "claude-code",
+        "context-engineering"
+      ],
+      "imageNotes": {
+        "84": "用详细格式在 Slack 搜索“bug”，首条消息为“登录流程中发现严重错误”，同时列出频道 ID、用户 ID 和精确时间戳，便于继续追查。",
+        "85": "改用简洁格式后，同样搜到 89 条消息，图中前两条各占一行，保留频道或私信标记、发件人、正文和日期，省去 ID 和精确时间戳。",
+        "92": "Stripe 查到 2,847 笔交易，截断后只列前 3 笔，同时汇总全部交易的总收入和日期范围，并示范如何按收款方或金额筛选、翻到下一页。",
+        "93": "改进前，把电子邮箱地址当作 userId 传给 Asana，工具只报 422 错误，提示“找不到资源”“值无效”，没说该怎么改。",
+        "94": "改进后，同一请求的报错会说明 userId 不存在或格式有误，列出两个有效的数字 ID 示例，并提示调用 user_search() 查找用户 ID。"
+      },
+      "levels": {
+        "21": 3,
+        "28": 3,
+        "31": 4,
+        "43": 4,
+        "49": 4,
+        "53": 3,
+        "60": 3,
+        "72": 3,
+        "77": 3,
+        "87": 3,
+        "95": 3
+      },
+      "figures": [
+        [
+          12,
+          "https://assets.claude.com/50174ea4fc501866625b411b73d490f84059560c.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          30,
+          "https://assets.claude.com/3a39cc76d1215b134f7e9784c56d8513dd47ee21.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          48,
+          "https://assets.claude.com/4d7c32b695b79f433893434ea1536c5d1851f5bd.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          84,
+          "https://assets.claude.com/539db7ca7a096880267718e85cc47b4fe399237b.png?w=1280&q=70&fm=webp&fit=max",
+          1.909
+        ],
+        [
+          85,
+          "https://assets.claude.com/d4f649a66482efb5a80cf14ea85e84974ede1c49.png?w=1280&q=70&fm=webp&fit=max",
+          2.648
+        ],
+        [
+          92,
+          "https://assets.claude.com/ab8215ec703f716da62dbab2da54367a99435667.png?w=1280&q=70&fm=webp&fit=max",
+          1.652
+        ],
+        [
+          93,
+          "https://assets.claude.com/2445187904704fec8c50af0b950e310ba743fac2.png?w=1280&q=70&fm=webp&fit=max",
+          2.619
+        ],
+        [
+          94,
+          "https://assets.claude.com/810661bd44a35fb273806ae95160040155978c3e.png?w=1280&q=70&fm=webp&fit=max",
+          2.259
+        ]
+      ],
+      "cover": "https://assets.claude.com/0c51189956cc37d10a212ef25a85f284ba188753.jpg"
     },
     "ea7cfd31aaf21dbe": {
       "layout": "article",
@@ -19869,6 +20239,27 @@
       ],
       "cover": "https://assets.claude.com/0c51189956cc37d10a212ef25a85f284ba188753.jpg"
     },
+    "bd68567228d606f3": {
+      "topics": [
+        "product-releases"
+      ],
+      "authorAt": 63,
+      "levels": {
+        "17": 4,
+        "22": 5,
+        "28": 4,
+        "35": 4,
+        "53": 4
+      },
+      "figures": [
+        [
+          0,
+          "https://images.ctfassets.net/kftzwdyauwt9/4QaBJvGYlSBY9iYMhWBN6I/c97e4a784aef38012d91e9a9cf2010c7/API_Agents_Hero_16.9.png?w=1280&q=90&fm=webp",
+          0
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/21TAeUtXqpbK8tuuofR8L5/e15dd37c788330cf3cd1b0fc66c1ee41/API_Agents_Art_16.9.png?w=1280&h=900&fit=fill"
+    },
     "38c43325a50c50c6": {
       "layout": "article",
       "hero": "https://assets.claude.com/5737fca1f63a2f45037da17ef48222174aa45b45.jpg?w=1280&q=70&fm=webp&fit=max",
@@ -19896,6 +20287,11 @@
         "65": 3,
         "87": 3,
         "94": 3
+      },
+      "links": {
+        "0": [
+          "a76463269fe24214"
+        ]
       },
       "figures": [
         [
@@ -19952,6 +20348,41 @@
         ]
       ],
       "cover": "https://assets.claude.com/5737fca1f63a2f45037da17ef48222174aa45b45.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
+    "10b59b402b80208a": {
+      "deck": "text",
+      "authorAt": 77,
+      "notes": {
+        "1": 81,
+        "2": 82,
+        "3": 83,
+        "4": 84
+      },
+      "refs": {
+        "3": [
+          1
+        ],
+        "10": [
+          2
+        ],
+        "27": [
+          3
+        ],
+        "56": [
+          4
+        ]
+      },
+      "levels": {
+        "16": 4,
+        "19": 4,
+        "38": 3,
+        "39": 3,
+        "54": 5,
+        "58": 5,
+        "59": 3,
+        "62": 5
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/7CT8ALqpXp1K5dzIx8ARtv/0ad3188a7b783f0e701d1eba5e9f510f/SWE_Bench_Verified_Thumbnail.png?w=1280&h=900&fit=fill"
     },
     "d7f602cae828f90d": {
       "topics": [

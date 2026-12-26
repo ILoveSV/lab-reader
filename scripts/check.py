@@ -6,6 +6,13 @@ from urllib.parse import urlsplit
 def check(write=False):
     items=read(DATA/'articles.json');stats=Counter()
     pages=read(DATA/'pages.json',{}).get('articles',{})
+    for more in read(DATA/'supplements.json',{}).values():
+        labels={key:t for kind,key,t in more.get('extra',[]) if kind=='label'}
+        for chart in more.get('charts',[]):
+            assert chart['title'] in labels
+            assert all(key in labels for k,key in chart.items() if k.endswith('Label'))
+            assert all(group in labels and (series is None or series in labels) and 0<=value<=100 for group,series,value,n in chart['rows'])
+            assert len({(row[0],row[1]) for row in chart['rows']})==len(chart['rows'])
     for info in pages.values():
         for refs in info.get('refs',{}).values():
             assert all(str(n) in info.get('notes',{}) for n in refs),refs

@@ -9145,6 +9145,30 @@
     "jump": 15
   },
   {
+    "id": "fd797e93058cd1d0",
+    "site": "openai",
+    "url": "https://openai.com/index/what-parameter-golf-taught-us",
+    "slug": "what-parameter-golf-taught-us",
+    "en": "What Parameter Golf taught us",
+    "date": "2026-05-12",
+    "count": 53,
+    "title": "Parameter Golf 教会了我们什么",
+    "topic": "研究",
+    "group": "研究",
+    "tags": [
+      "递归自我改进",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 6,
+    "classic": "递归自我改进",
+    "reason": "在模型压缩比赛中，编程智能体让更多人能跑实验，也带来了大量相似的提交。作者怎么分辨哪些改动真正有用？",
+    "rank": 20,
+    "jump": 42,
+    "collection": 2
+  },
+  {
     "id": "67bcc7f0597adb97",
     "site": "anthropic",
     "url": "https://www.anthropic.com/features/project-deal",
@@ -9190,6 +9214,30 @@
     "reason": "把自动化研究员的成果和人类研究员的成果放在一起评估，看看实验目标和评分标准由谁设定。",
     "rank": 5,
     "jump": 11
+  },
+  {
+    "id": "a76463269fe24214",
+    "site": "anthropic",
+    "url": "https://www.anthropic.com/research/managed-agents",
+    "slug": "managed-agents",
+    "en": "Scaling Managed Agents: Decoupling the brain from the hands",
+    "date": "2026-04-08",
+    "count": 31,
+    "title": "扩大 Managed Agents 的规模——让大脑和双手解耦",
+    "topic": "工程",
+    "group": "工程",
+    "tags": [
+      "智能体",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "classic": "多智能体",
+    "reason": "模型、会话和执行环境各自保存什么？看团队怎样让一个智能体切换环境，也让多个智能体各用各的环境。",
+    "rank": 18,
+    "jump": 21,
+    "collection": 2
   },
   {
     "id": "9674175d11a5e150",
@@ -9263,6 +9311,32 @@
     "dateSource": "https://www.anthropic.com/news"
   },
   {
+    "id": "33e5e5bcd68981ac",
+    "site": "openai",
+    "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified",
+    "slug": "why-we-no-longer-evaluate-swe-bench-verified",
+    "en": "Why SWE-bench Verified no longer measures frontier coding capabilities",
+    "date": "2026-02-23",
+    "count": 101,
+    "title": "为什么 SWE-bench Verified 已无法衡量前沿模型的编程能力",
+    "topic": "研究",
+    "group": "研究",
+    "tags": [
+      "开发",
+      "智能体",
+      "评测"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "classic": "评测方法",
+    "reason": "回看最初的筛选标准，再看一个正确解为何仍会失败，以及模型记住原题会怎样影响分数。",
+    "rank": 25,
+    "jump": 19,
+    "collection": 2,
+    "companion": "10b59b402b80208a"
+  },
+  {
     "id": "f6b93302265de776",
     "site": "openai",
     "url": "https://openai.com/index/harness-engineering",
@@ -9331,6 +9405,30 @@
     "jump": 24
   },
   {
+    "id": "0fdcee56178e3cbc",
+    "site": "anthropic",
+    "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+    "slug": "AI-assistance-coding-skills",
+    "en": "How AI assistance impacts the formation of coding skills",
+    "date": "2026-01-29",
+    "count": 43,
+    "title": "AI 辅助如何影响编程技能的形成",
+    "topic": "社会影响",
+    "group": "研究",
+    "tags": [
+      "开发",
+      "研究"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "classic": "日常开发",
+    "reason": "学习陌生的 Python 库时，直接要代码、追问原理、请 AI 帮忙排错，哪种用法更能帮助人掌握知识？留意作者对小样本分析的限制。",
+    "rank": 22,
+    "jump": 19,
+    "collection": 2
+  },
+  {
     "id": "ae10eb4597fe2dea",
     "site": "openai",
     "url": "https://openai.com/index/unrolling-the-codex-agent-loop",
@@ -9352,6 +9450,55 @@
     "reason": "跟着一次请求走过提示词构建、工具调用、模型推理和上下文压缩。",
     "rank": 10,
     "jump": 22
+  },
+  {
+    "id": "12b54ccec592b443",
+    "site": "anthropic",
+    "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+    "slug": "demystifying-evals-for-ai-agents",
+    "en": "Demystifying evals for AI agents",
+    "date": "2026-01-09",
+    "count": 230,
+    "title": "揭开 AI 智能体评估的面纱",
+    "topic": "工程",
+    "group": "工程",
+    "tags": [
+      "开发",
+      "智能体",
+      "评测"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 26,
+    "classic": "评测方法",
+    "reason": "同一智能体碰到同一任务，每次表现可能不同。多试几次能成功一次，和每一次都成功，应该分别怎样衡量？",
+    "rank": 26,
+    "jump": 111,
+    "collection": 2
+  },
+  {
+    "id": "eafd28afa8a69fbc",
+    "site": "openai",
+    "url": "https://openai.com/index/shipping-sora-for-android-with-codex",
+    "slug": "shipping-sora-for-android-with-codex",
+    "en": "How we used Codex to build Sora for Android in 28 days",
+    "date": "2025-12-12",
+    "count": 69,
+    "title": "我们如何用 Codex 在 28 天内开发出安卓版 Sora",
+    "topic": "工程",
+    "group": "工程",
+    "tags": [
+      "开发",
+      "智能体"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 12,
+    "classic": "日常开发",
+    "reason": "多个 Codex 会话同时写一个应用，团队如何划定模块边界？读完分工，再回看哪些基础工作是工程师亲手完成的。",
+    "rank": 23,
+    "jump": 42,
+    "collection": 2
   },
   {
     "id": "b05d2a6ff4893e4d",
@@ -9422,6 +9569,31 @@
     "jump": 36
   },
   {
+    "id": "b8397818825a87be",
+    "site": "anthropic",
+    "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+    "slug": "writing-tools-for-agents",
+    "en": "Writing effective tools for agents — with agents",
+    "date": "2025-09-11",
+    "count": 104,
+    "title": "与智能体一起，为智能体编写高效工具",
+    "topic": "工程",
+    "group": "工程",
+    "tags": [
+      "智能体",
+      "开发",
+      "递归自我改进"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 14,
+    "classic": "递归自我改进",
+    "reason": "团队让 Claude 阅读评测记录、修改自己使用的工具，再用留出的任务复测。改进的是工具，模型权重没有参与这轮更新。",
+    "rank": 21,
+    "jump": 53,
+    "collection": 2
+  },
+  {
     "id": "ea7cfd31aaf21dbe",
     "site": "anthropic",
     "url": "https://www.anthropic.com/research/multi-agent-research-system",
@@ -9444,6 +9616,30 @@
     "jump": 11
   },
   {
+    "id": "bd68567228d606f3",
+    "site": "openai",
+    "url": "https://openai.com/index/new-tools-for-building-agents",
+    "slug": "new-tools-for-building-agents",
+    "en": "New tools for building agents",
+    "date": "2025-03-11",
+    "count": 64,
+    "title": "构建智能体的新工具",
+    "topic": "产品",
+    "group": "产品",
+    "tags": [
+      "智能体",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 12,
+    "classic": "多智能体",
+    "reason": "直接看智能体之间如何交接任务、限制工具权限、留下可供检查的执行记录。文中的接口和价格以发布时为准。",
+    "rank": 19,
+    "jump": 46,
+    "collection": 2
+  },
+  {
     "id": "38c43325a50c50c6",
     "site": "anthropic",
     "url": "https://www.anthropic.com/research/building-effective-agents",
@@ -9464,6 +9660,32 @@
     "reason": "先看工作流和自主智能体各自适合哪些任务，再看什么时候应该让系统保持简单。",
     "rank": 2,
     "jump": 7
+  },
+  {
+    "id": "10b59b402b80208a",
+    "site": "openai",
+    "url": "https://openai.com/index/introducing-swe-bench-verified",
+    "slug": "introducing-swe-bench-verified",
+    "en": "Introducing SWE-bench Verified",
+    "date": "2024-08-13",
+    "count": 85,
+    "title": "推出 SWE-bench Verified",
+    "topic": "研究",
+    "group": "研究",
+    "tags": [
+      "开发",
+      "智能体",
+      "评测"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 13,
+    "classic": "评测方法",
+    "reason": "先看 93 名开发者如何筛掉题意不清或测试不公的任务，再读下篇对同一套题的复查。",
+    "rank": 24,
+    "jump": 28,
+    "collection": 2,
+    "companion": "33e5e5bcd68981ac"
   },
   {
     "id": "d7f602cae828f90d",
