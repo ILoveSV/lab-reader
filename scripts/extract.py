@@ -7,6 +7,64 @@ import html
 
 def plain(node):
     return re.sub(r'\s+',' ',node.get_text('',strip=False).replace('\u2060','').replace('\u200b','')).strip()
+def oral_history(s):
+    """Join the runs separated by illustration anchors in the oral history."""
+    prefix='self.__next_f.push('
+    chunks=[]
+    for tag in s.select('script'):
+        raw=tag.get_text().strip().rstrip(';')
+        if not raw.startswith(prefix):continue
+        try:packet=json.loads(raw[len(prefix):-1])
+        except ValueError:continue
+        if len(packet)>1 and packet[0]==1:chunks.append(packet[1])
+    data=None
+    for row in ''.join(chunks).splitlines():
+        if 'featureClaudeCodeHistory' not in row:continue
+        try:content=json.loads(row.split(':',1)[1])[3]['data']
+        except (ValueError,KeyError,IndexError,TypeError):continue
+        if content.get('chapters'):
+            data=content
+            break
+    if not data:raise ValueError('未找到访谈正文')
+    blocks=[['p',data['meta']['seoDescription']]]
+    images=[];aside=[];speakers=[]
+    for chapter in data['chapters']:
+        blocks.append(['h',chapter['title']])
+        sequence=chapter['content']
+        i=0
+        while i<len(sequence):
+            b=sequence[i]
+            if b.get('_type')!='block':raise ValueError(b['_type'])
+            line=''.join(k['text'] for k in b['children'])
+            i+=1
+            if not line.strip():continue
+            if b.get('style')=='h4':
+                speakers.append(len(blocks))
+                blocks.append(['speaker',line.strip()])
+                continue
+            media=[]
+            while i<len(sequence) and sequence[i]['_type']!='block':
+                entry=sequence[i]
+                media.append(entry)
+                line+=entry.get('inlineLinkText') or entry.get('videoLinkText') or entry.get('photoLinkText') or ''
+                i+=1
+                if i<len(sequence) and sequence[i].get('style')=='normal':
+                    line+=''.join(k['text'] for k in sequence[i]['children'])
+                    i+=1
+            blocks.append(['p',line.strip()])
+            for entry in media:
+                if entry['_type']=='historySlackBlock':
+                    aside.append(len(blocks))
+                    blocks.append(['quote',entry['user']+' · '+entry['time']+'\n'+entry['message']])
+                    continue
+                image=entry.get('image') or entry.get('video',{}).get('thumbnail')
+                if image:images.append([len(blocks),image['url'],round(image['width']/image['height'],3)])
+                cap=entry.get('caption') or (image or {}).get('description')
+                if cap:blocks.append(['caption',cap])
+    blocks.append(['caption',data['footer']['bodyText']])
+    assert len(speakers)>0 and images and aside
+    return blocks,images
+
 def extract(item,source,folder='inputs'):
     is_a=source=='anthropic'
     url=item['url']
@@ -14,6 +72,17 @@ def extract(item,source,folder='inputs'):
     raw=page(loc)
     if not raw.exists():return
     s=BeautifulSoup(raw.read_text(encoding='utf8',errors='replace'),'lxml')
+    if url.rstrip('/').endswith('/features/making-of-claude-code'):
+        blocks,_=oral_history(s)
+    else:
+        blocks=standard_blocks(s,is_a,url,item['title'])
+    total=''.join(t for k,t in blocks if k!='code')
+    id=key(url)
+    post=dict(**item,id=id,source=source,length=len(total),blocks=blocks)
+    save(WORK/folder/(id+'.json'),post)
+    return post
+
+def standard_blocks(s,is_a,url,title):
     root=s.select_one('d-article') or s.find('article') or s.find('main') or s.body
     if 'institute.anthropic.com/your-thoughts' in url or 'deploymentsafety.openai.com' in url:
         root=s.find('main') or root
@@ -25,6 +94,7 @@ def extract(item,source,folder='inputs'):
                 el.decompose()
             root=inner
     for el in root.select('script,style,nav,aside,footer,noscript,svg,button,form,[aria-hidden="true"],.section-authors,.byline, d-citation, [role="navigation"]'):
+        if el.find_parent('tr') and (el.name=='button' or el.get('aria-hidden')=='true'):continue
         el.decompose()
     for el in list(root.find_all(recursive=False)):
         if re.match('^(继续阅读|继续探索|Keep reading|Continue reading|Related articles|更多文章|相关阅读)',plain(el)):el.decompose()
@@ -39,15 +109,11 @@ def extract(item,source,folder='inputs'):
         if tag.name=='pre': txt=tag.get_text().strip()
         elif tag.name=='tr':txt=' | '.join(plain(t) for t in tag.select('td,th'))
         else:txt=plain(tag)
-        if not txt or txt==prev or txt==item['title'] or (not ('text-h2' in tag.get('class', []) and txt.isdecimal()) and re.fullmatch(r'(?:\d+:\d+|\d+年\d+月\d+日|[A-Za-z]+ \d+, 20\d\d|\d+|Share|分享|查看更多|查看全部|Read more|View all|Back to top|返回顶部|[←→ ↗]+)',txt)): continue
+        if not txt or txt==prev or txt==title or (not ('text-h2' in tag.get('class', []) and txt.isdecimal()) and re.fullmatch(r'(?:\d+:\d+|\d+年\d+月\d+日|[A-Za-z]+ \d+, 20\d\d|\d+|Share|分享|查看更多|查看全部|Read more|View all|Back to top|返回顶部|[←→ ↗]+)',txt)): continue
         if txt in ('继续阅读','Keep reading','Continue reading','相关阅读') and len(blocks)>4: break
         kind={'h2':'h','h3':'h','h4':'h','h5':'h','h6':'h','li':'li','tr':'tr','figcaption':'caption','blockquote':'quote','pre':'code'}.get(tag.name,'p')
         if tag.name=='p' and tag.find_parent('li'):kind='li'
         if tag.name=='p' and tag.find_parent('blockquote'):kind='quote'
         blocks.append([kind,txt])
         prev=txt
-    total=''.join(t for k,t in blocks if k!='code')
-    id=key(url)
-    post=dict(**item,id=id,source=source,length=len(total),blocks=blocks)
-    save(WORK/folder/(id+'.json'),post)
-    return post
+    return blocks

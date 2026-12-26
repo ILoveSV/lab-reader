@@ -1,7 +1,7 @@
 """Attach official illustration URLs and page structure, never remote scripts or HTML."""
 from index import A, O, soup, sections
 from shared import *
-from extract import plain
+from extract import plain, oral_history
 from urllib.parse import urljoin
 from collections import Counter
 
@@ -28,6 +28,22 @@ def word(soup,box):
 def gethub(name,url):
     local=WORK/name
     return soup(local if local.exists() else get(url))
+def block_tables(root,lines):
+    # This template uses a series of paragraphs in a grid, with no table tag.
+    result={};start=0
+    for tag in root.select('div[class$="_headerRow"]'):
+        children=tag.parent.find_all(recursive=False)
+        cols=len(tag.find_all(recursive=False))
+        if cols<2 or len(children)<2 or any(len(tr.find_all(recursive=False))!=cols for tr in children):continue
+        values=[['p',plain(cell)] for cell in tag.parent.select('p')]
+        if len(values)!=len(children)*cols:continue
+        for n in range(start,len(lines)-len(values)+1):
+            if lines[n:n+len(values)]==values:
+                result[n]=[len(children),cols]
+                start=n+len(values)
+                break
+    return result
+
 def build():
     local=read(DATA/'pages.json',{})
     out={r['id']:{} for r in records if not r.get('listing')}
@@ -90,6 +106,10 @@ def build():
         if r['slug'] in ('conjectures','claude-opus-5-6-and-sonnet-5-6','claude-fable-and-mythos-5-2','claude-mythos-and-fable-5-1','animating-worlds'):
             poster=image_tag(s.select_one('main video[poster]'),r['url'])
             if poster:info['poster']=poster
+        if r['slug']=='making-of-claude-code':
+            _,figures=oral_history(s)
+            info['figures']=[[n,img(u),ratio] for n,u,ratio in figures if img(u)]
+            continue
         root=s.select_one('d-article') or s.article or s.main or s.body
         if 'institute.anthropic.com/your-thoughts' in r['url'] or 'deploymentsafety.openai.com' in r['url']:root=s.main or root
         if r['site']=='openai':
@@ -115,8 +135,12 @@ def build():
             inner=root.select_one('div[class$="_ContentWrapper"]') or root
             if inner.select_one('div[class*="_body"]'):root=inner
         for bad in root.select('script,style,nav,aside,footer,noscript,svg,button,form,[aria-hidden="true"],.section-authors,.byline,d-citation,[role="navigation"],[class*="_ConstellationPanelSlot"],[class*="_Accordion"]'):
+            if bad.find_parent('tr') and (bad.name=='button' or bad.get('aria-hidden')=='true'):continue
             bad.decompose()
         lines=read(WORK/'inputs'/(id+'.json'),{}).get('blocks',[])
+        if r['site']=='anthropic':
+            grids=block_tables(root,lines)
+            if grids:info['grids']=grids
         pos=0;figs=[];seen=set();levels={};links={};notes={};refs={};captions={};accent={}
         for t in root.select('img,video[poster],h2,h3,h4,h5,h6,p,li,pre,tr,figcaption,blockquote,dt,dd'):
             if t.name in ('img','video'):
@@ -150,15 +174,23 @@ def build():
                         for a in t.select('sup a[href],a[role=doc-noteref]'):
                             num=re.fullmatch(r'#(?:footnote-|citation-bottom-)(\d+)',a['href'])
                             if num:refs.setdefault(n,[]).append(int(num[1]))
+                        if r['slug'] in ('recursive-self-improvement','project-deal'):
+                            for sup in t.select('sup'):
+                                if plain(sup).isdecimal():refs.setdefault(n,[]).append(int(plain(sup)))
                     if t.name=='p' and t.strong and len(plain(t.strong))>4 and plain(t.strong)==txt:accent[n]='bold'
                     dests=list(dict.fromkeys(linkid(a,r['site']) for a in t.select('a[href]') if a['href'].startswith(('/','https://openai.com/','https://www.anthropic.com/'))))
                     targets=[v for v in dests if v and v!=id and v in out]
                     if targets:links[n]=targets[:3]
                     pos=n+1;break
+        if r['slug']=='project-deal':
+            notes={n+1:i for n,i in enumerate(i for i,(kind,t) in enumerate(lines) if kind=='li')}
+            figs=[x for x in figs if x[0]>0]
+            papers=[img(a['href']) for a in root.select('p a[href$=".pdf"]') if a['href'].startswith('https://assets.claude.com/')]
+            if len(papers)==2:info['papers']=papers
         if 'notesAt' in info and not notes:
             start=info['notesAt']+1
             for n in range(start,len(lines)):
-                if lines[n][0]=='h':break
+                if lines[n][0]=='h' or (r['slug']=='recursive-self-improvement' and lines[n][0]!='li'):break
                 notes.setdefault(n-start+1,n)
         if notes:info['notes']=notes
         if refs:info['refs']=refs
@@ -169,8 +201,8 @@ def build():
         if figs:info['figures']=figs
     inserts=read(WORK/'nested.zh.json',{})
     for id,info in out.items():
-        extra=inserts.get(id,local.get('articles',{}).get(id,{}).get('prefaces',[]))
-        if extra:info['prefaces']=extra
+        prefaces=inserts.get(id,local.get('articles',{}).get(id,{}).get('prefaces',[]))
+        if prefaces:info['prefaces']=prefaces
         cover=covers.get(id) or info.get('hero') or info.get('social')
         if cover:info['cover']=cover
         info.pop('social',None)

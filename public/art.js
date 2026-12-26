@@ -3,7 +3,21 @@ const $=selector=>document.querySelector(selector);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const storage=(k,d)=>{try{return JSON.parse(localStorage.getItem('lab:'+k))??d}catch{return d}};
 function keep(k,v){try{localStorage.setItem('lab:'+k,JSON.stringify(v))}catch{}}
+// Apply the saved palette before the first paint, even on a direct article link.
+function initialTheme(){
+ const args=new URLSearchParams(location.search),chosen=args.get('theme');
+ const fallback=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+ if(chosen==='light'||chosen==='dark'){
+  keep('theme',chosen);args.delete('theme');
+  history.replaceState(history.state,'',location.pathname+(args.size?'?'+args:'')+location.hash);
+  return chosen
+ }
+ return storage('theme',fallback)==='dark'?'dark':'light'
+}
+document.documentElement.dataset.theme=initialTheme();
 const paths={
+ moon:'<path d="M20.7 14.25A9 9 0 0 1 9.75 3.3a9 9 0 1 0 10.95 10.95Z"/>',
+ sun:'<circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.3m0 16.4v2.3M1.5 12h2.3m16.4 0h2.3M4.6 4.6l1.6 1.6m11.6 11.6 1.6 1.6m0-14.8-1.6 1.6M6.2 17.8l-1.6 1.6"/>',
  search:'<circle cx="10" cy="10" r="7.6"/><path d="m15.5 15.5 6 6"/>',
  save:'<path d="M6 3h12v18l-6-4.4L6 21z"/>',
  back:'<path d="M21 12H3m7-7-7 7 7 7"/>',
@@ -44,7 +58,6 @@ function tip(message){
 }
 const labels={anthropic:'Anthropic',openai:'OpenAI'};
 const cats={'company-announcements':'公司',research:'研究','product-releases':'产品','safety-alignment':'安全与对齐',engineering:'工程',science:'科学',security:'信息安全','intelligence-age':'智能时代','global-affairs':'全球事务','ai-adoption':'AI 采用','applied-ai':'应用 AI','':'全部'};
-const dates=['2026-12','2026-11','2026-10','2026-09','2026-08','2026-07','2026-06'];
 function stamp(d){const [y,m,day]=d.split('-');return y+'年'+Number(m)+'月'+Number(day)+'日'}
 const urlOf=r=>'#read/'+r.id;
 const getMeta=()=>new URLSearchParams(location.hash.split('?')[1]||'');
@@ -65,6 +78,7 @@ function privateMenu(){
  ${active==='anthropic'?'<a class="smallnav" href="#anthropic">新闻</a><a class="smallnav" href="#anthropic?section=research">研究</a><a class="smallnav" href="#anthropic?section=engineering">工程</a>':''}
  <button data-search>搜索文章 <span>⌘ K</span></button>
  <a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a>
+ <a href="#classics">往期精选 ${icon('book',16)}</a>
  <a href="#${active}?view=saved" class="navSave">我的收藏 ${icon('save',16)}</a>
  <a href="#${other}" class="swap">切换至 ${labels[other]} ${icon('switch',16)}</a>
  <a href="#about">收录说明</a>`
@@ -83,8 +97,8 @@ function bar(){
  const navA=`<nav class="left">${left}</nav>${brand}<nav class="right">${drop('公司',topic('公告')+topic('合作')+topic('产品'),'company right')}${empty('试用 Claude'+arrow,'trial')}<button aria-label="搜索文章" class="glass" data-search>${icon('search',18)}</button>${hamb}</nav>`;
  const navO=`${brand}<nav class="oleft">${[['研究','research'],['产品','product-releases'],['企业','ai-adoption'],['开发人员','engineering'],['公司','company-announcements']].map(([k,v])=>' <a href="#openai?cat='+v+'">'+k+'</a>').join('')}${empty('基金会')}</nav><nav class="oright">${empty('登录 '+arrow,'login')}${empty('试用 ChatGPT '+icon('out',14),'trial')}${hamb}</nav>`;
  $('#mast').innerHTML=`<header class="wrap sitehead">${a?navA:navO}</header>`;
- const tools=`<a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a><a href="#${active}?view=saved">我的收藏</a><a href="#${a?'openai':'anthropic'}">切换至 ${a?'OpenAI':'Anthropic'}</a><a href="/articles.json" download="文章网址.json">下载网址</a><a href="#about">非官方私人阅读版</a>`;
- const footerA=`${!current&&location.hash.split('?')[0]!=='#about'?'<div class="press"><div class="wrap"><h2>联系我们或下载媒体资料包</h2><div><span>媒体联络<small>press@anthropic.com</small></span><span>支持<small>如何获得支持</small></span><span>媒体素材<small>下载媒体资料包</small></span></div></div></div>':''}
+ const tools=`<a href="#classics">往期精选</a><a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a><a href="#${active}?view=saved">我的收藏</a><a href="#${a?'openai':'anthropic'}">切换至 ${a?'OpenAI':'Anthropic'}</a><a href="/articles.json" download="文章网址.json">下载网址</a><a href="#about">非官方私人阅读版</a>`;
+ const footerA=`${!current&&!['#about','#classics'].includes(location.hash.split('?')[0])?'<div class="press"><div class="wrap"><h2>联系我们或下载媒体资料包</h2><div><span>媒体联络<small>press@anthropic.com</small></span><span>支持<small>如何获得支持</small></span><span>媒体素材<small>下载媒体资料包</small></span></div></div></div>':''}
  <div class="wrap afoot"><div>${brand}</div><div>${[['研究',research],['政策',topic('政策')],['承诺',topic('安全防护')],['公司',topic('公告')+topic('合作')],['产品',topic('产品')],['模型',topic('模型')],['解决方案',topic('合作')],['帮助与安全',topic('安全')],['条款与政策',topic('政策')]].map(([k,v])=>'<details><summary>'+k+arrow+'</summary><div>'+v+'</div></details>').join('')}</div>
  <div class="copyright">© 2026 Anthropic PBC</div><div class="mission"><div><b>我们的使命</b><p>${esc(pages.copy[64].replace(/^我们的使命。/,''))}</p></div><div><b>登录</b><p>Claude.ai ↗</p><p>Claude 控制台 ↗</p></div></div></div>`;
  const columns=[

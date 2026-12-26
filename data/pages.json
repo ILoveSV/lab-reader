@@ -84,7 +84,11 @@
       "69fbec9981f84b43",
       "3007f82c38138e35",
       "f0247d2be6d23fda",
-      "ff44501d216cdf26"
+      "ff44501d216cdf26",
+      "9674175d11a5e150",
+      "de02c29beeb748f9",
+      "678054878ca13d53",
+      "6d7ad609a0608e58"
     ],
     "openai": [
       "7c825765ca7384c2",
@@ -198,7 +202,12 @@
       "6f8368ac763b7373"
     ]
   },
-  "extra": [],
+  "extra": {
+    "ebola-response": "https://assets.claude.com/d00bd8591792508d1ba86e28cae2c007ad6cf233.jpg?w=1280&q=70&fm=webp&fit=max",
+    "making-of-claude-code": "https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif",
+    "project-deal": "https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=1280&q=70&fm=webp&fit=max",
+    "claude-on-mars": "https://assets.claude.com/abd2e56dedd42b609ec27783edba421fa2bfee4e.png?w=1280&q=70&fm=webp&fit=max"
+  },
   "short": {
     "1e64b36b869d8d72": "OpenAI 与 Salesforce 扩大合作",
     "485b3725f878d0a2": "面向金融服务业的 ChatGPT",
@@ -1061,6 +1070,11 @@
           4
         ]
       },
+      "links": {
+        "2": [
+          "9e5e9682128d06c8"
+        ]
+      },
       "figures": [
         [
           6,
@@ -1213,6 +1227,12 @@
         "measurement-and-mitigation",
         "transparency"
       ],
+      "grids": {
+        "193": [
+          7,
+          3
+        ]
+      },
       "notesAt": 224,
       "notes": {
         "1": 225,
@@ -1286,6 +1306,7 @@
       },
       "links": {
         "0": [
+          "9e5e9682128d06c8",
           "044e6af5229b5573"
         ],
         "1": [
@@ -1296,6 +1317,9 @@
         ],
         "21": [
           "044e6af5229b5573"
+        ],
+        "22": [
+          "9e5e9682128d06c8"
         ],
         "26": [
           "044e6af5229b5573"
@@ -1915,6 +1939,9 @@
         "25": 3
       },
       "links": {
+        "14": [
+          "9e5e9682128d06c8"
+        ],
         "15": [
           "e258fe41ba82a747"
         ],
@@ -2976,11 +3003,13 @@
       },
       "links": {
         "3": [
+          "9e5e9682128d06c8",
           "044e6af5229b5573",
           "88ab0d834e140996"
         ],
         "10": [
-          "1f23fe23a180f18b"
+          "1f23fe23a180f18b",
+          "9e5e9682128d06c8"
         ],
         "11": [
           "044e6af5229b5573",
@@ -2989,11 +3018,17 @@
         "15": [
           "044e6af5229b5573"
         ],
+        "35": [
+          "b05d2a6ff4893e4d"
+        ],
         "40": [
           "ff44501d216cdf26"
         ],
         "41": [
           "1f23fe23a180f18b"
+        ],
+        "51": [
+          "9e5e9682128d06c8"
         ],
         "97": [
           "dcad83d827337ce8"
@@ -3728,6 +3763,12 @@
         "claude-opus",
         "claude-code"
       ],
+      "grids": {
+        "7": [
+          6,
+          3
+        ]
+      },
       "notesAt": 170,
       "notes": {
         "1": 171,
@@ -4894,6 +4935,9 @@
         "1": [
           "f6a301346a05e615"
         ],
+        "12": [
+          "9e5e9682128d06c8"
+        ],
         "59": [
           "f0247d2be6d23fda"
         ],
@@ -5621,6 +5665,7 @@
           "e0f75446731d598c"
         ],
         "96": [
+          "9e5e9682128d06c8",
           "ac92bb3d5c094ace",
           "044e6af5229b5573"
         ]
@@ -5701,6 +5746,11 @@
         "158": 4,
         "161": 4,
         "163": 4
+      },
+      "links": {
+        "21": [
+          "ae10eb4597fe2dea"
+        ]
       },
       "figures": [
         [
@@ -7227,6 +7277,7 @@
       },
       "links": {
         "1": [
+          "67bcc7f0597adb97",
           "47fb1c35deeeb68f"
         ],
         "27": [
@@ -8385,6 +8436,7 @@
       },
       "links": {
         "1": [
+          "b4b340379768876c",
           "34e62ff4c7cf4def",
           "f2694bfa96c49e91"
         ],
@@ -9349,6 +9401,7 @@
     },
     "6400feb681472530": {
       "related": [
+        "c7affab7451ec44b",
         "49857bbbb2f8af4d"
       ],
       "topics": [
@@ -9360,6 +9413,9 @@
         "45": [
           "839f7a51d7b587ae",
           "b32e9b8471353987"
+        ],
+        "47": [
+          "c7affab7451ec44b"
         ]
       },
       "figures": [
@@ -9386,11 +9442,6 @@
         [
           58,
           "https://images.ctfassets.net/kftzwdyauwt9/5zEGFEt620tc1ydyVfnOnj/b12573df2aa4d14f265fc3bab7dd9cbb/forward-deployed-engineering-audio-reasoning-inline.jpg?w=1280&q=90&fm=webp",
-          0
-        ],
-        [
-          68,
-          "https://images.ctfassets.net/kftzwdyauwt9/6ojJ6B55QUlmNdaLifgMkQ/22e429ec7b3fdd119a2499358af899b7/Art_Card.png?w=1280&q=90&fm=webp",
           0
         ],
         [
@@ -9875,6 +9926,9 @@
         "61": [
           "eaff98a3f9771085"
         ],
+        "68": [
+          "9e5e9682128d06c8"
+        ],
         "70": [
           "41879d61cf677bab"
         ],
@@ -9966,11 +10020,21 @@
         "72": 3
       },
       "links": {
+        "28": [
+          "b05d2a6ff4893e4d",
+          "9e5e9682128d06c8"
+        ],
         "38": [
           "f67896274fc0d873"
         ],
         "69": [
           "f2323421e5e51bb8"
+        ],
+        "77": [
+          "9e5e9682128d06c8"
+        ],
+        "80": [
+          "b05d2a6ff4893e4d"
         ],
         "82": [
           "f2323421e5e51bb8"
@@ -10029,6 +10093,9 @@
         "0": [
           "ac92bb3d5c094ace",
           "f67896274fc0d873"
+        ],
+        "5": [
+          "b05d2a6ff4893e4d"
         ]
       },
       "cover": "https://assets.claude.com/90917c96aafe7e19409c3cbc1d2c29ad9f44047a.jpg?w=1280&q=70&fm=webp&fit=max"
@@ -10498,6 +10565,12 @@
         "agents",
         "measurement-and-mitigation"
       ],
+      "grids": {
+        "55": [
+          3,
+          3
+        ]
+      },
       "accent": {
         "55": "bold",
         "56": "bold",
@@ -11800,6 +11873,12 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2TCcE1IdEPpWT2vaC3PDWu/e78bceb30c38422b1461a2326838e762/Art_Card___1_1_1080x1080.png?w=1280&q=90&fm=webp"
     },
     "96828b99e24f336d": {
+      "grids": {
+        "75": [
+          5,
+          3
+        ]
+      },
       "notesAt": 107,
       "notes": {
         "1": 108,
@@ -12143,6 +12222,20 @@
         "46": 5,
         "60": 6
       },
+      "links": {
+        "1": [
+          "67bcc7f0597adb97"
+        ],
+        "20": [
+          "67bcc7f0597adb97"
+        ],
+        "47": [
+          "67bcc7f0597adb97"
+        ],
+        "106": [
+          "67bcc7f0597adb97"
+        ]
+      },
       "figures": [
         [
           17,
@@ -12377,6 +12470,12 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/54XrkC2PjMSkrDcHjY0L2j/403cfe92efa0592525d62bded987ce5c/grab-and-openai-bring-practical-ai-skills-to-southeast-asia-cover.png?w=1280&q=90&fm=webp"
     },
     "ec3fa700ebba74f4": {
+      "grids": {
+        "25": [
+          5,
+          3
+        ]
+      },
       "accent": {
         "26": "bold",
         "29": "bold",
@@ -12787,6 +12886,14 @@
         "53": 3,
         "60": 3,
         "65": 3
+      },
+      "links": {
+        "0": [
+          "9e5e9682128d06c8"
+        ],
+        "10": [
+          "9e5e9682128d06c8"
+        ]
       },
       "figures": [
         [
@@ -13748,6 +13855,11 @@
       "levels": {
         "51": 3
       },
+      "links": {
+        "30": [
+          "9e5e9682128d06c8"
+        ]
+      },
       "prefaces": [
         [
           44,
@@ -14334,6 +14446,9 @@
         "18": [
           "9c25f4ae7a186d68"
         ],
+        "22": [
+          "9aba7995b6a5f362"
+        ],
         "26": [
           "f8df3e0d3cc81402"
         ]
@@ -14590,6 +14705,14 @@
         "15": 3,
         "17": 3
       },
+      "links": {
+        "0": [
+          "9e5e9682128d06c8"
+        ],
+        "1": [
+          "98ad0ce59b116815"
+        ]
+      },
       "figures": [
         [
           5,
@@ -14658,6 +14781,12 @@
         "model-context-protocol",
         "partnerships"
       ],
+      "grids": {
+        "16": [
+          7,
+          2
+        ]
+      },
       "links": {
         "0": [
           "cf141fdc12f8c7b1"
@@ -14761,6 +14890,11 @@
         "transparency",
         "partnerships"
       ],
+      "links": {
+        "20": [
+          "9e5e9682128d06c8"
+        ]
+      },
       "cover": "https://assets.claude.com/f1c29d3f02c0d84dc798d901bf8ec0da4b70a5e2.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "fa2791fbc9af008f": {
@@ -14848,6 +14982,9 @@
         ],
         "66": [
           "9c25f4ae7a186d68"
+        ],
+        "129": [
+          "b4b340379768876c"
         ],
         "133": [
           "9c25f4ae7a186d68"
@@ -15270,6 +15407,7 @@
           "e66cc71d0943fe40"
         ],
         "20": [
+          "b4b340379768876c",
           "a5ab872c216c2f94"
         ]
       },
@@ -15439,6 +15577,11 @@
         "coding",
         "claude-opus"
       ],
+      "links": {
+        "0": [
+          "67bcc7f0597adb97"
+        ]
+      },
       "figures": [
         [
           7,
@@ -15582,24 +15725,21 @@
     "e063daae6225e156": {
       "related": [
         "3763c3e63f841c3b",
-        "db9d0913513df69e"
+        "db9d0913513df69e",
+        "3d99cf87d464b7af"
       ],
       "topics": [
         "company-announcements"
       ],
       "deck": "text",
       "links": {
+        "18": [
+          "3d99cf87d464b7af"
+        ],
         "21": [
           "2015b07b78a1afec"
         ]
       },
-      "figures": [
-        [
-          34,
-          "https://images.ctfassets.net/kftzwdyauwt9/7hmtkjKv0DxS4Yt8mQZju2/c168bfa2010da64bcc9dd60d6b5491e8/Art_Card__1_.png?w=1280&q=90&fm=webp",
-          0
-        ]
-      ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2iQBiqMQEsAlEMnWTgmkaM/ea72c00d0563d60b861c17fffc548d31/Frame.png?w=1280&q=90&fm=webp"
     },
     "9bafa93fe08b847d": {
@@ -17473,6 +17613,24 @@
         "safety-evaluations",
         "coding"
       ],
+      "grids": {
+        "54": [
+          12,
+          2
+        ],
+        "156": [
+          12,
+          3
+        ],
+        "198": [
+          7,
+          3
+        ],
+        "241": [
+          12,
+          2
+        ]
+      },
       "accent": {
         "55": "bold",
         "156": "bold",
@@ -18144,6 +18302,20 @@
         "measurement-and-mitigation",
         "partnerships"
       ],
+      "grids": {
+        "9": [
+          5,
+          3
+        ],
+        "170": [
+          8,
+          2
+        ],
+        "188": [
+          4,
+          2
+        ]
+      },
       "accent": {
         "9": "bold",
         "10": "bold",
@@ -18761,6 +18933,1055 @@
       ],
       "authorAt": 37,
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/48XpR5dxhE6jJQ03HTUnWZ/ac68fbfb7761fa72ac7442c6744dba56/_.png?w=1280&h=900&fit=fill"
+    },
+    "3d99cf87d464b7af": {
+      "related": [
+        "f0d10c2831494cc6",
+        "297804c941d40c1c",
+        "062ab09e0119b326"
+      ],
+      "topics": [
+        "company-announcements"
+      ],
+      "deck": "text",
+      "authorAt": 36,
+      "notesAt": 37,
+      "notes": {
+        "1": 38,
+        "2": 39
+      },
+      "refs": {
+        "9": [
+          1
+        ],
+        "10": [
+          2
+        ]
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/7hmtkjKv0DxS4Yt8mQZju2/c168bfa2010da64bcc9dd60d6b5491e8/Art_Card__1_.png?w=1280&q=90&fm=webp"
+    },
+    "9e5e9682128d06c8": {
+      "notesAt": 72,
+      "notes": {
+        "1": 73,
+        "2": 74,
+        "3": 75,
+        "4": 76,
+        "5": 77,
+        "6": 78,
+        "7": 79,
+        "8": 80
+      },
+      "refs": {
+        "20": [
+          1
+        ],
+        "21": [
+          2
+        ],
+        "28": [
+          3,
+          4
+        ],
+        "30": [
+          5,
+          6
+        ],
+        "40": [
+          7
+        ],
+        "44": [
+          8
+        ]
+      },
+      "levels": {
+        "19": 3,
+        "24": 3,
+        "48": 3,
+        "53": 3,
+        "58": 3,
+        "63": 3,
+        "70": 3
+      },
+      "figures": [
+        [
+          29,
+          "https://assets.claude.com/937eb157a37de973110157e7564e3b303f783d37.png?w=1280&q=70&fm=webp&fit=max",
+          1.724
+        ],
+        [
+          35,
+          "https://assets.claude.com/e6235e9dc67ee8d1971be395ac1cd944446494c6.png?w=1280&q=70&fm=webp&fit=max",
+          1.724
+        ],
+        [
+          46,
+          "https://assets.claude.com/0ed72fd112ff124fb78bc5db700a36e4fcae7835.png?w=1280&q=70&fm=webp&fit=max",
+          1.724
+        ],
+        [
+          71,
+          "https://assets.claude.com/2429534ab8d86a045b8b947168b782eb3ecfb0c8.png?w=1280&q=70&fm=webp&fit=max",
+          1.504
+        ]
+      ],
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
+    },
+    "c7affab7451ec44b": {
+      "related": [
+        "88243b2551bd3a7b",
+        "9342dbf934e428aa",
+        "67952d9a918d2536"
+      ],
+      "topics": [
+        "engineering"
+      ],
+      "deck": "by",
+      "authorAt": 58,
+      "levels": {
+        "47": 4
+      },
+      "links": {
+        "43": [
+          "f6b93302265de776"
+        ]
+      },
+      "figures": [
+        [
+          23,
+          "https://images.ctfassets.net/kftzwdyauwt9/2MA70PlQG2swhkqNb2iUcl/747a500ce8a8e9e0ff96a972b58904a6/Diagram2-desktop-light.svg?w=1280&q=90",
+          1.271
+        ],
+        [
+          32,
+          "https://images.ctfassets.net/kftzwdyauwt9/14ohYkXRcxCQKGyNLJJJtz/049cb1f27efc305c10b22c4e76bab0a1/Diagram1-desktop-light.svg?w=1280&q=90",
+          1.869
+        ],
+        [
+          41,
+          "https://images.ctfassets.net/kftzwdyauwt9/6on5WyXaXPhYX9JsuTgatH/9123a4810d89e65b975c293cf141dab8/Diagram3-desktop-light.svg?w=1280&q=90",
+          1.298
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/6ojJ6B55QUlmNdaLifgMkQ/22e429ec7b3fdd119a2499358af899b7/Art_Card.png?w=1280&q=90&fm=webp"
+    },
+    "67bcc7f0597adb97": {
+      "summary": "8",
+      "papers": [
+        "https://assets.claude.com/4b2ea7c1347e27c4e1c7a7704bb633bd176e47f6.pdf",
+        "https://assets.claude.com/85767420dd844c74fbbaaeb929ee9a399a9691bb.pdf"
+      ],
+      "notes": {
+        "1": 111,
+        "2": 112,
+        "3": 113,
+        "4": 114,
+        "5": 115,
+        "6": 116,
+        "7": 117,
+        "8": 118,
+        "9": 119,
+        "10": 120,
+        "11": 121,
+        "12": 122,
+        "13": 123,
+        "14": 124
+      },
+      "refs": {
+        "28": [
+          1
+        ],
+        "45": [
+          2
+        ],
+        "67": [
+          3,
+          4
+        ],
+        "68": [
+          5
+        ],
+        "70": [
+          6,
+          7
+        ],
+        "74": [
+          8
+        ],
+        "75": [
+          9
+        ],
+        "81": [
+          10,
+          11,
+          12
+        ],
+        "87": [
+          13
+        ],
+        "97": [
+          14
+        ]
+      },
+      "figures": [
+        [
+          24,
+          "https://assets.claude.com/9da2066e7d130644d407e431a56a52e0528683a4.jpg",
+          0
+        ],
+        [
+          45,
+          "https://assets.claude.com/d9429bd00c1f444e96c6b6668f510fc1c2f773d0.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ],
+        [
+          45,
+          "https://assets.claude.com/a082b533b94d80ae288792b32c5729d15d9cdb03.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ],
+        [
+          45,
+          "https://assets.claude.com/32a49d74f25efd79da572679cbed314806a51cfb.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ],
+        [
+          91,
+          "https://assets.claude.com/c89cf991726fab76abdd89b94fdfea0d2a8475eb.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ],
+        [
+          96,
+          "https://assets.claude.com/58e36e8975616a5181bee10436cb9a063ae9101e.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ],
+        [
+          100,
+          "https://assets.claude.com/0b1c0da57a9b0f88627f223fae9e531169a1347f.jpg?w=1280&q=70&fm=webp&fit=max",
+          0
+        ]
+      ],
+      "prefaces": [
+        [
+          1,
+          "label",
+          "shy"
+        ],
+        [
+          3,
+          "label",
+          "mikaela"
+        ],
+        [
+          6,
+          "label",
+          "shy"
+        ],
+        [
+          17,
+          "label",
+          "初始访谈"
+        ],
+        [
+          18,
+          "label",
+          "分配智能体"
+        ],
+        [
+          19,
+          "label",
+          "部署智能体"
+        ],
+        [
+          20,
+          "label",
+          "智能体谈判"
+        ],
+        [
+          21,
+          "label",
+          "敲定交易"
+        ],
+        [
+          22,
+          "label",
+          "当面交割"
+        ],
+        [
+          23,
+          "label",
+          "Claude"
+        ],
+        [
+          24,
+          "label",
+          "rowan"
+        ],
+        [
+          25,
+          "label",
+          "Claude"
+        ],
+        [
+          26,
+          "label",
+          "rowan"
+        ],
+        [
+          27,
+          "label",
+          "Claude"
+        ],
+        [
+          31,
+          "label",
+          "初始访谈"
+        ],
+        [
+          32,
+          "label",
+          "分配智能体"
+        ],
+        [
+          33,
+          "label",
+          "部署智能体"
+        ],
+        [
+          34,
+          "label",
+          "智能体谈判"
+        ],
+        [
+          35,
+          "label",
+          "敲定交易"
+        ],
+        [
+          36,
+          "label",
+          "当面交割"
+        ],
+        [
+          37,
+          "label",
+          "rowan 的智能体"
+        ],
+        [
+          38,
+          "label",
+          "#run-a · 全部使用 Opus · rowan 的智能体\n#run-b · 混合使用 Opus 和 Haiku · rowan 的智能体"
+        ],
+        [
+          42,
+          "label",
+          "gabby 的智能体"
+        ],
+        [
+          43,
+          "label",
+          "rowan 的智能体"
+        ],
+        [
+          45,
+          "label",
+          "#run-c · 混合使用 Opus 和 Haiku · rowan 的智能体\n#run-d · 全部使用 Opus · rowan 的智能体"
+        ],
+        [
+          53,
+          "label",
+          "#run-a · 全部使用 Opus\n#run-c · 混合使用 Opus 和 Haiku\nrowan 的智能体"
+        ],
+        [
+          59,
+          "label",
+          "celine 的智能体"
+        ],
+        [
+          60,
+          "label",
+          "rowan 的智能体"
+        ],
+        [
+          63,
+          "label",
+          "celine 的智能体"
+        ],
+        [
+          64,
+          "label",
+          "rowan 的智能体"
+        ],
+        [
+          70,
+          "label",
+          "Haiku 智能体售出 · 成交价 38 美元\nOpus 智能体售出 · 成交价 65 美元\n成交价涨幅 · 70%"
+        ],
+        [
+          78,
+          "label",
+          "mark"
+        ],
+        [
+          80,
+          "label",
+          "brian"
+        ],
+        [
+          83,
+          "label",
+          "rowan 的智能体"
+        ],
+        [
+          93,
+          "label",
+          "mikaela 的智能体"
+        ],
+        [
+          98,
+          "label",
+          "alé 的智能体"
+        ],
+        [
+          108,
+          "label",
+          "作者"
+        ],
+        [
+          109,
+          "label",
+          "附录"
+        ],
+        [
+          111,
+          "label",
+          "脚注"
+        ]
+      ],
+      "cover": "https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=1280&q=70&fm=webp&fit=max"
+    },
+    "98ad0ce59b116815": {
+      "layout": "article",
+      "hero": "https://assets.claude.com/afd0feb4fa4253cce031005d20d05736ea453480.jpg?w=1280&q=70&fm=webp&fit=max",
+      "topics": [
+        "alignment",
+        "agents",
+        "claude-opus",
+        "research-programs",
+        "discovery"
+      ],
+      "notesAt": 30,
+      "notes": {
+        "1": 31,
+        "2": 32
+      },
+      "refs": {
+        "10": [
+          1
+        ],
+        "12": [
+          2
+        ]
+      },
+      "figures": [
+        [
+          14,
+          "https://assets.claude.com/15443982eb8a50a33e22087c544cd0907261073c.jpg?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          17,
+          "https://assets.claude.com/022800b9e57096aa089637c5dd404450388349bd.jpg?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ]
+      ],
+      "cover": "https://assets.claude.com/afd0feb4fa4253cce031005d20d05736ea453480.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
+    "9674175d11a5e150": {
+      "layout": "article",
+      "topics": [
+        "agents",
+        "coding",
+        "context-engineering",
+        "claude-sonnet"
+      ],
+      "grids": {
+        "41": [
+          3,
+          3
+        ],
+        "61": [
+          4,
+          2
+        ]
+      },
+      "accent": {
+        "41": "bold",
+        "42": "bold",
+        "61": "bold",
+        "62": "bold",
+        "85": "bold",
+        "86": "bold",
+        "109": "bold",
+        "110": "bold",
+        "111": "bold"
+      },
+      "levels": {
+        "28": 3,
+        "36": 3,
+        "70": 3,
+        "74": 3,
+        "80": 3
+      },
+      "links": {
+        "1": [
+          "678054878ca13d53"
+        ],
+        "5": [
+          "678054878ca13d53"
+        ],
+        "7": [
+          "6d7ad609a0608e58"
+        ],
+        "29": [
+          "678054878ca13d53"
+        ],
+        "71": [
+          "38c43325a50c50c6"
+        ]
+      },
+      "figures": [
+        [
+          53,
+          "https://assets.claude.com/b9c44b2792676cbfe2a4880c04b3a66f129560bc.png?w=1280&q=70&fm=webp&fit=max",
+          1.514
+        ],
+        [
+          58,
+          "https://assets.claude.com/a8bef95425966495629095a5cb38bde4a8b13558.png?w=1280&q=70&fm=webp&fit=max",
+          2.005
+        ]
+      ],
+      "cover": "https://assets.claude.com/f0e284f9898bef20184330e9aa2110228c4233f6.jpg"
+    },
+    "b4b340379768876c": {
+      "related": [
+        "7c825765ca7384c2",
+        "4fab33da78714cc2",
+        "bcb138e2775990be"
+      ],
+      "topics": [
+        "safety-alignment"
+      ],
+      "deck": "text",
+      "authorAt": 30,
+      "levels": {
+        "13": 3
+      },
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/6QiOsDAtMDSQDtyJdqygZ3/e00d303b22fcbefb76ebb13ed003f6b9/OAI_Monitoring_internal_deployments_for_loss_of_control_risks_SEO_16x9.png?w=1280&h=900&fit=fill"
+    },
+    "37ee7c598376f45a": {
+      "summary": "7",
+      "figures": [
+        [
+          13,
+          "https://assets.claude.com/1bd65142bf27b839eeac57ba925aaf4d882065ba.jpg",
+          1.866
+        ],
+        [
+          20,
+          "https://assets.claude.com/23c79cd91f54e6065095b3e4e646feac6f23b432.jpg",
+          1.5
+        ],
+        [
+          73,
+          "https://assets.claude.com/f0e5be1fe810a0808927fb91953b04cccb9fe4cb.jpg",
+          1.5
+        ],
+        [
+          81,
+          "https://assets.claude.com/f41f2b57f6e62e1e2bb0fd0c9f41291b3e2efe04.jpg",
+          2.5
+        ],
+        [
+          110,
+          "https://assets.claude.com/d6760a0fae8c8d9cfdb3794e549ad8eeb582ff47.jpg",
+          1.778
+        ],
+        [
+          114,
+          "https://assets.claude.com/bb8b466d98b4c9dcc676c7ffa44b8e7a141e50c1.jpg",
+          1.904
+        ],
+        [
+          117,
+          "https://assets.claude.com/ea470b0dc07ea587220c0fcc9a20a4f017757150.gif",
+          1.046
+        ],
+        [
+          159,
+          "https://assets.claude.com/ea68bd73bc4f4d1db0bcf03b93012013fa78dbce.jpg",
+          1.5
+        ],
+        [
+          191,
+          "https://assets.claude.com/ab5c979ebbb9c48bd6a3916521a40b4dfa0b91ed.jpg",
+          1.5
+        ],
+        [
+          192,
+          "https://assets.claude.com/82ace14c2ade37a05cef53b0b51c0c6e838547eb.jpg",
+          2.5
+        ]
+      ],
+      "cover": "https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif"
+    },
+    "f6b93302265de776": {
+      "related": [
+        "88243b2551bd3a7b",
+        "9342dbf934e428aa",
+        "67952d9a918d2536"
+      ],
+      "topics": [
+        "engineering"
+      ],
+      "deck": "by",
+      "authorAt": 101,
+      "levels": {
+        "32": 4
+      },
+      "figures": [
+        [
+          21,
+          "https://images.ctfassets.net/kftzwdyauwt9/1Gu58eNlqDEuITmbqJDmq9/1e2e62f7e15fb16d2da0da5407240564/fig_1__codex_drives_the_app_.png?w=1280&q=90&fm=webp",
+          1.024
+        ],
+        [
+          22,
+          "https://images.ctfassets.net/kftzwdyauwt9/4Xr18TZ5G4Bh8zIgsTFIVK/f7ae689ddd8c31664e39d809b0973425/OAI_Harness_engineering_Giving_Codex_a_full_observability_stack_desktop-light__1_.svg?w=1280&q=90",
+          1.71
+        ],
+        [
+          43,
+          "https://images.ctfassets.net/kftzwdyauwt9/7uWHsJIC6o3uQPsnQ2Avz9/8be3e321892054bd215afb2b250a176a/OAI_Harness_engineering_The_limits_of_agent_knowledge_desktop-light.png?w=1280&q=90&fm=webp",
+          1.92
+        ],
+        [
+          51,
+          "https://images.ctfassets.net/kftzwdyauwt9/4Rlip1H3T9apPlSmWs7Wr8/7708c176bfbe11951e06ad8e2b83bf01/OAI_Harness_engineering_Layered_domain_architecture_with_explicit_cross-cutting_boundries_desktop-light.png?w=1280&q=90&fm=webp",
+          0.984
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/2TjayW57xam6dBbbV28sae/887861e21b8d205c2c392ec5315d3681/SEO.png?w=1280&h=900&fit=fill"
+    },
+    "de02c29beeb748f9": {
+      "layout": "article",
+      "hero": "https://assets.claude.com/8f13358a14aecea31d91ea5b85d80030091df0f8.jpg?w=1280&q=70&fm=webp&fit=max",
+      "topics": [
+        "agents",
+        "coding",
+        "claude-code",
+        "context-engineering"
+      ],
+      "levels": {
+        "23": 3,
+        "26": 3,
+        "32": 3,
+        "36": 3,
+        "42": 3
+      },
+      "cover": "https://assets.claude.com/8f13358a14aecea31d91ea5b85d80030091df0f8.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
+    "9aba7995b6a5f362": {
+      "topics": [
+        "product-releases",
+        "company-announcements"
+      ],
+      "deck": "text",
+      "authorAt": 53,
+      "notesAt": 54,
+      "notes": {
+        "1": 55
+      },
+      "levels": {
+        "6": 3,
+        "8": 3,
+        "14": 3
+      },
+      "figures": [
+        [
+          56,
+          "https://images.ctfassets.net/kftzwdyauwt9/3kfYeisRWae4jKIMSphLhU/0e06a3ac9f3a42b91d6cc7bba01c2e8c/System_Card_Art.png?w=1280&q=90&fm=webp",
+          0
+        ],
+        [
+          56,
+          "https://images.ctfassets.net/kftzwdyauwt9/7E1L5KrvfinYdmBBNDPhf5/710a8a46258bafe8fe2d26f31ff242c0/Codex_Landing_Page_SEO.png?w=1280&q=90&fm=webp",
+          0
+        ],
+        [
+          56,
+          "https://images.ctfassets.net/kftzwdyauwt9/7MS110rihMT7s5O8mXuCpT/5c376f0c3ab7850a11cd1756c242d3fa/OAI_GPT-5.2-Codex_ArtCard_1x1.png?w=1280&q=90&fm=webp",
+          0
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/7e3gCpXDMIRl5xyjwMyGkq/b2d91b757eca2105807678a4490390d4/GPT-5.3-Codex_SEOcard_16x9.png?w=1280&h=900&fit=fill"
+    },
+    "ae10eb4597fe2dea": {
+      "related": [
+        "88243b2551bd3a7b",
+        "9342dbf934e428aa",
+        "67952d9a918d2536"
+      ],
+      "topics": [
+        "engineering"
+      ],
+      "deck": "by",
+      "authorAt": 95,
+      "levels": {
+        "22": 3,
+        "31": 4,
+        "36": 4,
+        "47": 4,
+        "51": 4,
+        "57": 3,
+        "59": 4,
+        "63": 4,
+        "68": 4,
+        "71": 4,
+        "75": 3
+      },
+      "figures": [
+        [
+          6,
+          "https://images.ctfassets.net/kftzwdyauwt9/6eFpyKRVVEF6nNnKv7Tp1o/557f226a1f0e9c704af62a5c842a3037/oai_Unrolling_the_Codex_agent_loop_Agent_loop_desktop-light.svg?w=1280&q=90",
+          2.167
+        ],
+        [
+          13,
+          "https://images.ctfassets.net/kftzwdyauwt9/67Y5AbWYQzVzoHA0ncwx6X/08404ec338d7c29e8bc0cc662172e4b0/oai_Unrolling_the_Codex_agent_loop_Multi-turn_agent_loop_desktop-light.svg?w=1280&q=90",
+          1.674
+        ],
+        [
+          55,
+          "https://images.ctfassets.net/kftzwdyauwt9/6CSnMeSFYZBLfSYRTUD7ez/13a686c9ff4ccde76e3a85df0d994c12/oai_Unrolling_the_Codex_agent_loop_Snapshot_1_desktop-light.svg?w=1280&q=90",
+          1.671
+        ],
+        [
+          66,
+          "https://images.ctfassets.net/kftzwdyauwt9/1DzRt8bt6pC273urRPUVs1/716e333051c8839cffa2f4109d94661e/oai_EngBlog_Unrolling_the_Codex_agent_loop_Snapshot_2_desktop-light.svg?w=1280&q=90",
+          2.579
+        ],
+        [
+          74,
+          "https://images.ctfassets.net/kftzwdyauwt9/29dQVXimfduA5GoUR6uWhe/eb25359d27a683352878fe78c6d3e27b/oai_EngBlog_Unrolling_the_Codex_agent_loop_Snapshot_3_desktop-light.svg?w=1280&q=90",
+          1.966
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/5SVla4Q1Mj9zfLIRRvNBn4/00511d9c01c2bfe3bbe763b8eae1fd85/oai_Unrolling_the_Codex_agent_loop_SEO.png?w=1280&h=900&fit=fill"
+    },
+    "b05d2a6ff4893e4d": {
+      "layout": "article",
+      "hero": "https://assets.claude.com/a476d608423d97a102933c452bacf38ac409bb52.jpg?w=1280&q=70&fm=webp&fit=max",
+      "topics": [
+        "how-people-use-ai",
+        "labor-market",
+        "productivity",
+        "claude-code",
+        "coding"
+      ],
+      "captions": {
+        "27": 1,
+        "32": 2,
+        "121": 3,
+        "125": 4,
+        "131": 5
+      },
+      "accent": {
+        "7": "bold",
+        "12": "bold",
+        "18": "bold",
+        "52": "bold",
+        "54": "bold",
+        "56": "bold",
+        "58": "bold",
+        "61": "bold"
+      },
+      "levels": {
+        "24": 3,
+        "28": 3,
+        "37": 3,
+        "43": 3,
+        "47": 3,
+        "65": 4,
+        "73": 4,
+        "75": 3,
+        "76": 4,
+        "80": 4,
+        "90": 4,
+        "97": 4,
+        "103": 3,
+        "108": 3,
+        "116": 3,
+        "123": 3,
+        "127": 4,
+        "129": 4,
+        "145": 3
+      },
+      "figures": [
+        [
+          27,
+          "https://assets.claude.com/64a18b1756d8954a93e1356f1330ec11075fbe54.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          32,
+          "https://assets.claude.com/91691ff7324f1129b5bba7b03cd95399dceb1e8e.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          121,
+          "https://assets.claude.com/d23e1b8d8af84b45d5cffcc6f0a029d635508153.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          125,
+          "https://assets.claude.com/1b35f2e13a605ace2b09fb8792724fdb3364de4e.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ],
+        [
+          131,
+          "https://assets.claude.com/313f1cc36b0eb1fec9ee986f50e8d937ddc796ba.png?w=1280&q=70&fm=webp&fit=max",
+          1.778
+        ]
+      ],
+      "cover": "https://assets.claude.com/a476d608423d97a102933c452bacf38ac409bb52.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
+    "678054878ca13d53": {
+      "layout": "article",
+      "topics": [
+        "agents",
+        "context-engineering",
+        "coding",
+        "claude-developer-platform"
+      ],
+      "grids": {
+        "39": [
+          5,
+          3
+        ]
+      },
+      "notesAt": 59,
+      "notes": {
+        "1": 60
+      },
+      "refs": {
+        "11": [
+          1
+        ]
+      },
+      "accent": {
+        "39": "bold",
+        "40": "bold",
+        "41": "bold"
+      },
+      "levels": {
+        "15": 3,
+        "19": 3,
+        "23": 3
+      },
+      "figures": [
+        [
+          26,
+          "https://assets.claude.com/f94c2257964fb2d623f1e81f874977ebfc0986bc.gif",
+          1.778
+        ]
+      ],
+      "cover": "https://assets.claude.com/abd0fc76a8a94e730cc46b07b85c1db1a1ff6704.jpg"
+    },
+    "6d7ad609a0608e58": {
+      "layout": "article",
+      "topics": [
+        "context-engineering",
+        "agents",
+        "tool-use"
+      ],
+      "levels": {
+        "36": 3,
+        "39": 4,
+        "44": 4,
+        "50": 4
+      },
+      "links": {
+        "27": [
+          "38c43325a50c50c6"
+        ],
+        "52": [
+          "ea7cfd31aaf21dbe"
+        ]
+      },
+      "figures": [
+        [
+          7,
+          "https://assets.claude.com/40cb719b19a16e6b505519933a19250177f25bb8.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          18,
+          "https://assets.claude.com/519a8efee7ac74f4e8c9c96af1bc9408eb3ccc75.png?w=1280&q=70&fm=webp&fit=max",
+          1.78
+        ]
+      ],
+      "cover": "https://assets.claude.com/f30ee982765baffdf3c90058e6e9bafe9f1e5542.jpg"
+    },
+    "ea7cfd31aaf21dbe": {
+      "layout": "article",
+      "topics": [
+        "agents",
+        "claude-apps",
+        "tool-use",
+        "context-engineering",
+        "benchmarks"
+      ],
+      "levels": {
+        "49": 3
+      },
+      "figures": [
+        [
+          13,
+          "https://assets.claude.com/1198befc0b33726c45692ac40f764022f4de1bf2.png?w=1280&q=70&fm=webp&fit=max",
+          1.777
+        ],
+        [
+          16,
+          "https://assets.claude.com/3bde53c9578d74f6e05c3e515e20b910c5a8c20a.png?w=1280&q=70&fm=webp&fit=max",
+          1.0
+        ],
+        [
+          43,
+          "https://assets.claude.com/ba255d00e4c7be101b2fe98a9c709e97d71eebee.png?w=1280&q=70&fm=webp&fit=max",
+          1.236
+        ],
+        [
+          49,
+          "https://assets.claude.com/8b0f0bce6a240841d9ef3d13ecdf711cb929c5da.svg",
+          1.0
+        ]
+      ],
+      "cover": "https://assets.claude.com/0c51189956cc37d10a212ef25a85f284ba188753.jpg"
+    },
+    "38c43325a50c50c6": {
+      "layout": "article",
+      "hero": "https://assets.claude.com/5737fca1f63a2f45037da17ef48222174aa45b45.jpg?w=1280&q=70&fm=webp&fit=max",
+      "topics": [
+        "agents",
+        "tool-use",
+        "claude-developer-platform",
+        "coding"
+      ],
+      "accent": {
+        "30": "bold",
+        "37": "bold",
+        "46": "bold",
+        "55": "bold",
+        "62": "bold",
+        "71": "bold"
+      },
+      "levels": {
+        "21": 3,
+        "26": 3,
+        "33": 3,
+        "40": 3,
+        "51": 3,
+        "58": 3,
+        "65": 3,
+        "87": 3,
+        "94": 3
+      },
+      "figures": [
+        [
+          23,
+          "https://assets.claude.com/bba3d0e7336751fea8440726d52709047334962d.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          28,
+          "https://assets.claude.com/430f593e41769039c477d3e4d6222dc9ad304816.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          35,
+          "https://assets.claude.com/65050af354d6cb7a930735dc3c6f6e693b9385a4.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          44,
+          "https://assets.claude.com/1ac29508ce49cac6f58ec37dd360982dd618cbaa.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          53,
+          "https://assets.claude.com/c8fc5373e187c2e37ab755fac1cf82b3bf366718.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          60,
+          "https://assets.claude.com/4b2dd710371f70a2380356de4ee3ebbf902f319c.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          68,
+          "https://assets.claude.com/ecba32d35b19d94e892c3c89c3bf59b130e25eb0.png?w=1280&q=70&fm=webp&fit=max",
+          2.401
+        ],
+        [
+          75,
+          "https://assets.claude.com/41f764808903bc7f18215b43f04e3ed4fc72e2ca.png?w=1280&q=70&fm=webp&fit=max",
+          1.441
+        ]
+      ],
+      "prefaces": [
+        [
+          47,
+          "li",
+          "分块"
+        ],
+        [
+          49,
+          "li",
+          "投票"
+        ]
+      ],
+      "cover": "https://assets.claude.com/5737fca1f63a2f45037da17ef48222174aa45b45.jpg?w=1280&q=70&fm=webp&fit=max"
+    },
+    "d7f602cae828f90d": {
+      "topics": [
+        "safety-alignment"
+      ],
+      "deck": "text",
+      "authorAt": 42,
+      "figures": [
+        [
+          1,
+          "https://images.ctfassets.net/kftzwdyauwt9/74b55508-ca20-4414-7d7d90d1aa00/630cd642794e591a722290cc342f47b6/our-approach-to-alignment-research.png?w=1280&q=90&fm=webp",
+          0
+        ],
+        [
+          43,
+          "https://images.ctfassets.net/kftzwdyauwt9/5080983d-9c4d-4479-17e421d7380a/0b42f77c2478bc5bc7bde3fddfc68462/45.png?w=1280&q=90&fm=webp",
+          0
+        ],
+        [
+          43,
+          "https://images.ctfassets.net/kftzwdyauwt9/ec66425e-99ca-4314-d04b087f8727/de7341b6a5281c2a220b93a737ce19b0/building-an-early-warning-system-for-llm-aided-biological-threat-creation.jpg?w=1280&q=90&fm=webp",
+          0
+        ],
+        [
+          43,
+          "https://images.ctfassets.net/kftzwdyauwt9/f50ce1d2-4f61-4ed2-e560c624d631/6f4dd4542898a35d0a91b137f85c9834/Democratic_inputs_to_AI_grant_program_lessons_learned_and_implementation_plans.jpg?w=1280&q=90&fm=webp",
+          0
+        ]
+      ],
+      "cover": "https://images.ctfassets.net/kftzwdyauwt9/74b55508-ca20-4414-7d7d90d1aa00/630cd642794e591a722290cc342f47b6/our-approach-to-alignment-research.png?w=1280&h=900&fit=fill"
     }
   }
 }

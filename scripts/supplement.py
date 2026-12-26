@@ -37,6 +37,14 @@ def discover():
                 div=m.h1.parent.find_next_sibling('div')
                 if div:collect(div.get_text(' ',strip=True),'subhead')
             continue
+        if r['slug']=='automated-alignment-researchers':
+            for p in m.select('h1 span'):collect(plain(p),'subhead')
+            for p in m.select('a[href*="automated-w2s-researcher"]'):
+                if plain(p)=='Read the research':collect(plain(p),'action')
+        if r['slug']=='multi-agent-research-system':
+            for p in m.select('a[href*="skilljar.com"]'):collect(plain(p),'action')
+        if r['slug']=='recursive-self-improvement':
+            for p in m.select('[class*="_subtitle"]'):collect(plain(p),'subhead')
         if r['slug']=='scaling-agents':
             for p in m.select('header [class*="_subheading"],header [class$="_beat"] p'):
                 collect(plain(p),'subhead' if 'subheading' in str(p.get('class')) else 'intro')

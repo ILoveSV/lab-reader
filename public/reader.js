@@ -20,6 +20,7 @@ function options(key,values,label){
  return `<label>${label}<select data-param="${key}" aria-label="${label}"><option value="">全部</option>${values.map(v=>`<option value="${esc(v)}" ${v===getParam(key)?'selected':''}>${esc(viewNames[v]||v)}</option>`).join('')}</select></label>`
 }
 function filters(rows){
+ const dates=[...new Set(rows.map(r=>r.date.slice(0,7)))].sort().reverse();
  const tags=[...new Set(rows.flatMap(r=>r.tags))],topics=[...new Set(rows.map(r=>r.topic))];
  return menu('筛选'+(usingA()?icon('arrow',15):''),options('month',dates,'月份')+options('topic',topics,'栏目')+options('tag',tags,'专题')+options('view',['ready','full','saved','pending'],'阅读状态')+`<a href="#${active}">清除筛选</a>`,'filter '+(usingA()?'':'right'))
 }
@@ -69,7 +70,8 @@ function slides(section){
  if(section==='news'){
    slideSet[0]={...slideSet[0],display:'专题报道'};
    for(const [i,[s,d]] of [['making-of-claude-code','02-23'],['project-deal','04-21'],['claude-on-mars','01-24']].entries()){
-    slideSet.push({slug:s,title:pages.topics[s],date:'2026-'+d,topic:i===1?'智能体':'专题报道',blurb:pages.copy[7+i],image:pages.extra[s]})
+    const item=slug(s);
+    slideSet.push({...(item||{slug:s,title:pages.topics[s]}),date:'2026-'+d,topic:i===1?'智能体':'专题报道',blurb:pages.copy[7+i],image:pages.extra[s]})
    }
  }
  const r=slideSet[screen%slideSet.length];if(!r)return '';
@@ -138,7 +140,12 @@ function controls(r){
  const choices=doc?.english?[['zh','中文'],['both','中英对照'],['en','英文']]:[];
  return `<div class="readingtools"><small>${good(r)} · 约 ${r.mins} 分钟</small><div>${choices.map(([v,k])=>`<button data-mode="${v}" ${mode===v?'class="selected"':''} ${!r.done&&v!=='en'?'disabled':''}>${k}</button>`).join('')}</div><div><button data-font="-1" aria-label="缩小字号">A−</button><button data-font="1" aria-label="放大字号">A+</button>${saveBtn(r)}</div>${orig(r)}</div>`
 }
-function tablestr(txt,first){
+function tablestr(txt,first,width=0){
+ if(width){
+  const parts=txt.split(/[|｜]/).map(t=>t.trim());
+  if(parts.length===2&&!parts[0])return '<th></th><th colspan="'+(width-1)+'">'+esc(parts[1])+'</th>';
+  return parts.map((t,i)=>first||i===0?'<th scope="'+(first?'col':'row')+'">'+esc(t)+'</th>':'<td>'+esc(t)+'</td>').join('')
+ }
  const cells=txt.split(/\s*[|｜]\s*/);
  return cells.map((c,i)=>`<${first?'th':'td'}>${esc(c)}</${first?'th':'td'}>`).join('')
 }
@@ -177,7 +184,7 @@ function renderText(r){
  const credit=addenda(['credit','title']);
  const by=addenda(['byline']);
  const actions=addenda(['action']);
- if($('#supHeader'))$('#supHeader').innerHTML=(full==='mountain'?'':deck)+by+(actions?'<div class="actions">'+actions+'</div>':'');
+ if($('#supHeader'))$('#supHeader').innerHTML=(full==='mountain'?'':deck)+by+(actions&&r.slug!=='multi-agent-research-system'?'<div class="actions">'+actions+'</div>':'');
  if($('#mountainIntro'))$('#mountainIntro').innerHTML=deck;
  if($('#introText'))$('#introText').innerHTML=intro;
  const nested=Object.fromEntries((data.prefaces||[]).map(([pos,kind,t])=>[pos,t]));
@@ -190,23 +197,50 @@ function renderText(r){
  }
  const figures=n=>figs[n]?`<figure class="gallery ${figs[n].length>1?'multi':''}">${figs[n].join('')}</figure>`:'';
  if($('#subtitle'))$('#subtitle').innerHTML='';
- let table=false;
+ let table=false,collapsedTo=0;
  for(const [i,[kind,ch,original]] of shown.entries()){
+  if(i<collapsedTo)continue;
   const val=en?original:ch;if(!val)continue;
   if(table&&(kind!=='tr'||figs[i])){content.push('</tbody></table></div>');table=false}
   content.push(figures(i));
+  if(/^【未译[^】]*】$/.test(ch)&&!nested[i]&&!foot[i]){
+    let stop=i+1;
+    while(stop<shown.length&&shown[stop][1]===ch&&!nested[stop]&&!foot[stop])stop++;
+    if(stop-i>1){
+      const aliases=Array.from({length:stop-i-1},(_,t)=>`<span id="para${i+t+1}" class="piece alias"></span>`).join('');
+      content.push(`<aside class="piece grouped" id="para${i}">${aliases}<small>第 ${i+1} 至 ${stop} 段 · 共 ${stop-i} 段有删节</small><p>${esc(val)}</p></aside>`);
+      collapsedTo=stop;continue
+    }
+  }
   const twin=mode==='both'&&ch!==original&&original?`<p lang="en" class="parallel">${esc(original)}</p>`:'';
   if(full==='mountain'&&i<3)continue;
   if(full==='world'&&i===0&&$('#filmLine')){$('#filmLine').innerHTML=esc(val)+twin;continue}
   if(((i===0&&data.deck)||(full==='world'&&i===1)||(r.slug==='how-we-built-intelligent-ui'&&i===6))&&$('#subtitle')){
-    $('#subtitle').innerHTML=`<div class="piece ${data.deck||'by'}" id="para0">${esc(val)}${twin}</div>`;
+    $('#subtitle').innerHTML=`<div class="piece ${data.deck||'by'}" id="para${i}">${esc(val)}${twin}</div>`;
     continue
   }
   const id='para'+i;
+  const grid=data.grids?.[i];
+  if(grid&&!r.skipped&&i+grid[0]*grid[1]<=shown.length){
+    const [rows,cols]=grid;
+    content.push('<div class="scrollTable"><table class="blockGrid"><tbody>');
+    for(let y=0;y<rows;y++){
+      content.push('<tr>');
+      for(let x=0;x<cols;x++){
+        const j=i+y*cols+x,[,zh,original]=shown[j],tag=y===0?'th':'td';
+        const both=mode==='both'&&original&&original!==zh?'<p lang="en" class="parallel">'+esc(original)+'</p>':'';
+        content.push(`<${tag} class="piece" id="para${j}">${references(en?original:zh,j,data)}${both}</${tag}>`)
+      }
+      content.push('</tr>')
+    }
+    content.push('</tbody></table></div>');collapsedTo=i+rows*cols;continue
+  }
   if(kind==='tr'){
-    if(!table)content.push('<div class="scrollTable"><table><tbody>');
-    content.push(`<tr id="${id}" class="piece">${tablestr(val,!table)}</tr>`);
-    if(twin)content.push('<tr class="parallel" lang="en">'+tablestr(original,false)+'</tr>');
+    const width=({'3d99cf87d464b7af':6,'db9d0913513df69e':9})[r.id]||0;
+    const header=!table||!!(width&&shown[i-1]?.[1]?.startsWith('|'));
+    if(!table)content.push('<div class="scrollTable"><table'+(width?' class="matrix"':'')+'><tbody>');
+    content.push(`<tr id="${id}" class="piece">${tablestr(val,header,width)}</tr>`);
+    if(twin)content.push('<tr class="parallel" lang="en">'+tablestr(original,header,width)+'</tr>');
     table=true;continue
   }
   const level=data.levels?.[i]||2;
@@ -215,22 +249,33 @@ function renderText(r){
   const metric=kind==='p'&&original.length<32&&/^[+−~<>≈$]?\d[\d,.–~+xKMB%×\s$]*$/i.test(original);
   if(nested[i]){
     const prefix=doc.prefaces?.[i],zh=nested[i];
-    const small=['animating-worlds','surprising-agent-behavior-in-eim1','ebola-response','redeploying-fable-5'].includes(r.slug);
+    const small=['project-deal','animating-worlds','surprising-agent-behavior-in-eim1','ebola-response','redeploying-fable-5'].includes(r.slug);
     const hint=mode==='both'&&prefix?'<p lang="en" class="parallel">'+esc(prefix)+'</p>':'';
     content.push(`<div class="prelude ${small?'small':''}">${esc(en&&prefix?prefix:zh)}${hint}</div>`)
+  }
+  if(full==='interview'&&kind==='speaker'){
+    const name=val.split(/[　\n]/);
+    content.push(`<div class="piece speaker" id="${id}"><p>${name.map(esc).join('<br>')}</p>${twin}</div>`);continue
+  }
+  if(full==='deal'&&i===0&&$('#dealDate')){
+    $('#dealDate').innerHTML=`<div class="piece" id="${id}">${esc(val)}${twin}</div>`;continue
   }
   const noteNum=foot[i];
   const origin=noteNum&&Object.keys(data.refs||{}).find(p=>data.refs[p].includes(Number(noteNum)));
   const back=origin?` <a href="#para${origin}" data-jump="${origin}" aria-label="返回脚注出处">↩</a>`:'';
   const cap=data.captions?.[i];
   const prefix=cap&&!/^(?:图|Figure)/.test(val)?`<b>${en?'Figure ':'图 '}${cap}　</b>`:'';
+  const paper=data.papers?.[i-109];
+  const download=paper?` <a class="pdfLink" href="${esc(paper)}" rel="noopener noreferrer" target="_blank">PDF ${icon('out',14)}</a>`:'';
   const links=(data.links?.[i]||[]).map(key=>idx.get(key)).filter(Boolean).map(x=>`<a class="inlineLink" href="${urlOf(x)}" title="${esc(x.title)}" aria-label="${esc(x.title)}">${icon('share',15)}</a>`).join('');
   const label=noteNum&&!/^0?\d+/.test(val)?'<span class="noteNo">'+noteNum+'</span>':'';
   const author=i===data.authorAt&&doc.author?'<p class="authorname">'+esc(doc.author)+'</p>':'';
-  content.push(`<div class="piece ${noteNum?'footnote':metric?'metric':kind} ${data.accent?.[i]||''} ${i===data.authorAt?'authorsection':''}" id="${id}"><${tag}>${label}${prefix}${references(val,i,data)}${links}${back}</${tag}>${twin}${author}</div>`)
+  const formatted=full==='deal'?references(val,i,data).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/^\*([^*]+)\*$/,'<em>$1</em>'):references(val,i,data);
+  content.push(`<div class="piece ${noteNum?'footnote':metric?'metric':kind} ${data.accent?.[i]||''} ${i===data.authorAt?'authorsection':''}" id="${id}"><${tag}>${label}${prefix}${formatted}${links}${download}${back}</${tag}>${twin}${author}</div>`)
  }
  if(table)content.push('</tbody></table></div>');
  content.push(figures(shown.length));
+ if(r.slug==='multi-agent-research-system'&&actions&&(r.ready||en))content.push('<div class="actions">'+actions+'</div>');
  if(credit&&(r.ready||en))content.push('<section class="credits">'+credit+'</section>');
  if(!r.ready&&!en){
   content.push(`<div class="notice">${r.done?'已经译到第 '+r.done+' 段，共 '+r.count+' 段。':'这篇还在翻译队列中。'} ${doc.english?'<button data-mode="en">展开英文原文</button>':''} <a href="#${active}?view=ready">先读已完成的译文 →</a></div>`)
@@ -240,15 +285,19 @@ function renderText(r){
  $('#copy').lang=en?'en':'zh-Hans';
  $('#copy').style.fontSize=((usingA()?18:16)+fontDelta)+'px';
  $('#copy').innerHTML=content.join('');
- if(!full||full==='mountain'||full==='world')$('.readerHead h1').textContent=en?r.en:r.title;
+ if(full==='interview'&&innerWidth>1024&&$('#chapters details'))$('#chapters details').open=true;
+ if(!full||['mountain','world','self','interview'].includes(full))$('.readerHead h1').textContent=en?r.en:r.title;
  $('#toolsToggle').setAttribute('aria-label','阅读设置，'+good(r))
 }
 function isSpecial(r){
- return ({'claude-opus-5-6-and-sonnet-5-6':'launch','conjectures':'leaf','scaling-agents':'mountain','animating-worlds':'world'})[r.slug]||''
+ return ({'recursive-self-improvement':'self','project-deal':'deal','making-of-claude-code':'interview','claude-opus-5-6-and-sonnet-5-6':'launch','conjectures':'leaf','scaling-agents':'mountain','animating-worlds':'world'})[r.slug]||''
 }
 function articleHeader(r){
  const data=info(r),a=usingA(),special=isSpecial(r);
  const down='<button class="skipper" data-skip aria-label="跳到正文">↓</button>';
+ if(special==='self')return `<section class="story readerHead self"><div><time>${stamp(r.date)}</time><h1>${esc(r.title)}</h1><div id="supHeader"></div></div><div class="selfArt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>${down}</section>`;
+ if(special==='deal')return `<section class="story readerHead deal"><h1 aria-label="${esc(r.title)}">project deal</h1><div id="dealDate"></div>${down}</section>`;
+ if(special==='interview')return `<div class="readerHead"><div class="oralModes"><button data-oral="dark" aria-pressed="false">&gt;_ 终端阅读</button> / <button data-oral="light" aria-pressed="true">¶ 文章阅读</button></div><h1>${esc(r.title)}</h1></div>`;
  if(special==='mountain')return `<section class="story mountain readerHead"><div class="summit"><time>${stamp(r.date)}</time><h1>${esc(r.title)}</h1><div id="mountainIntro"></div></div>${down}</section>`;
  if(special==='launch')return `<section class="story launch readerHead"><h1><span>Claude<br>Opus 5.6</span><span>Claude<br>Sonnet 5.6</span></h1>${down}</section>`;
  if(special==='leaf')return `<section class="story leaf readerHead">${picture(data.poster,'','leafArt',true)}<h1>Claude<br>Conjectures</h1>${down}</section>`;
@@ -273,20 +322,50 @@ async function article(r,version){
  const next=[...new Set([...(info(r).related||[]),...library.filter(x=>x.ready&&x.site===r.site&&x.group===r.group).map(x=>x.id)])].map(id=>idx.get(id)).filter(x=>x&&x.id!==r.id&&!x.listing).slice(0,3);
  mode='zh';
  const resume=places[r.id]>0&&places[r.id]<r.done?`<button class="resume" data-jump="${places[r.id]}">接着上次读到的地方 ↓</button>`:'';
- $('#main').innerHTML=`<div class="wrap reader">${articleHeader(r)}
+ $('#main').innerHTML=`<div class="wrap reader ${r.slug==='making-of-claude-code'?'oral':''}">${articleHeader(r)}
  <article class="paper">
  <div class="sharebar"><details class="dropdown readingpanel"><summary id="toolsToggle" aria-label="阅读设置">${icon('book',16)} 阅读设置</summary><div id="toolbar" class="panel"></div></details>${resume}
  <button data-share>${icon('share',17)} 分享</button></div>
  <aside id="chapters"></aside>
  ${r.skipped?'<p class="notice">本篇有 '+r.skipped+' 段涉及删节，文中已逐处标记。</p>':''}
- <div id="introText"></div><div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div></article>
+ <div id="introText"></div><div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div>
+ ${r.dateSource?`<p class="dateNote"><a href="${esc(r.dateSource)}" target="_blank" rel="noopener noreferrer">Anthropic 新闻页</a>标注日期为 ${stamp(r.date)}。${r.slug==='making-of-claude-code'?'文末注明访谈录制于 2026 年 2 月至 5 月。':'篇首先展示一则 4 月 24 日的商品帖。'}</p>`:''}
+ ${r.classic?'<a class="backPast" href="#classics?topic='+pastTopics.find(t=>t[1]===r.classic)[0]+'">'+icon('back',17)+' 往期精选 · '+esc(r.classic)+'</a>':''}</article>
  ${next.length?'<section class="related"><h2>继续阅读</h2><div class="tiles">'+next.map(tile).join('')+'</div></section>':''}</div>`;
  if(doc)renderText(r);
  else{$('#toolbar').innerHTML=controls(r);$('#copy').innerHTML='<p class="notice">'+(r.listing?'本页只收录标题和原始网址。':'本机尚未导入这篇的正文。')+'</p>'}
  scrollTo(0,0)
 }
+const pastRows=()=>library.filter(r=>r.classic).sort((a,b)=>a.rank-b.rank);
+const pastTopics=[
+ ['agents','多智能体','从研究搜索和编译器开发，看智能体如何分工，再看它们替人谈判时会发生什么。'],
+ ['rsi','递归自我改进','读这几篇时，留意每次被改进的对象。工作流程、研发速度和下一代模型是三个不同的问题。'],
+ ['dev','日常开发','从一次 Codex 请求到持续几天的项目，再读工程师和早期用户的亲身经历。']
+];
+function classics(){
+ const rows=pastRows(),ready=rows.filter(r=>r.ready),chosen=getParam('topic');
+ const group=pastTopics.find(([key])=>chosen===key);
+ const index=group?rows.filter(r=>r.classic===group[1]):rows;
+ const tab=(key,t,count)=>`<a href="#classics${key?'?topic='+key:''}" aria-current="${key===(group?.[0]||'')?'page':'false'}">${t}<small>${count}</small></a>`;
+ const row=r=>`<article class="cStory">
+ <a class="cPoster" href="${urlOf(r)}" aria-label="${esc(r.title)}">${cover(r,'wide',r.rank<3)}</a>
+ <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${saveBtn(r)}</div>
+ <h3><a href="${urlOf(r)}">${esc(r.title)}</a></h3><p>${esc(r.reason)}</p>
+ ${r.heading?`<a class="cJump" href="${urlOf(r)}?p=${r.jump}">${icon('book',16)}<span>直达「${esc(r.heading)}」</span>${icon('next',16)}</a>`:''}</div></article>`;
+ document.title='往期精选 · 私人中文阅读';
+ $('#main').innerHTML=`<div class="wrap classics">
+ <div class="cHead"><div><div class="cTime">2022 年 8 月 — 2026 年 6 月</div><h1>往期精选</h1></div><p>Anthropic 与 OpenAI 的 ${rows.length} 篇往期文章，${ready.length===rows.length?'均已译成中文':'已译完 '+ready.length+' 篇'}。<br>点标题从头读，点「直达」跳到选定的小节。</p></div>
+ <nav aria-label="按主题查看往期文章">${tab('','全部',rows.length)}${pastTopics.map(([k,t])=>tab(k,t,rows.filter(r=>r.classic===t).length)).join('')}</nav>
+ ${pastTopics.filter(([k])=>!group||k===group[0]).map(([key,t,lead])=>`<section class="cPart"><div><h2>${t}</h2><p>${lead}</p></div><div class="cRows">${index.filter(r=>r.classic===t).map(row).join('')}</div></section>`).join('')}
+ </div>`;
+}
+function pastLink(){
+ const rows=pastRows(),done=rows.filter(r=>r.ready).length;
+ return rows.length?`<a class="gPast" href="#classics"><span><strong>往期精选</strong><small>${done===rows.length?'全部已译':'已译 '+done+' 篇'} · 共 ${rows.length} 篇</small></span><span>按主题阅读 ${icon('next',16)}</span></a>`:''
+}
+
 function about(){
- $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。两家来源共收录 ${library.length} 个网址，按原站发布日期筛选，范围为 2026 年 6 月 26 日至 12 月 26 日。首页轮播保留了原站指向更早文章的几张预告，它们不计入半年文章目录。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏与阅读位置只保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
+ $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。两家来源共收录 ${library.length} 个网址，其中 ${library.length-pastRows().length} 篇按原站发布日期收录于 2026 年 6 月 26 日至 12 月 26 日，另有 <a href="#classics">${pastRows().length} 篇往期精选</a>。往期的选文、推荐理由和小节入口由本站整理。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏与阅读位置只保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
  scrollTo(0,0)
 }
 async function route(){
@@ -294,7 +373,7 @@ async function route(){
  const version=++seq,[kind,id]=location.hash.slice(1).split('?')[0].split('/');
  current=kind==='read'&&idx.has(id)?id:'';
  active=current?idx.get(id).site:labels[kind]?kind:active;
- document.documentElement.classList.remove('pastIntro');
+ document.documentElement.classList.remove('pastIntro','terminalMode');
  document.documentElement.dataset.scene=current?isSpecial(idx.get(current)):'';
  $('#progress').style.width='0';screen=track=0;bar();
  if(current){
@@ -305,6 +384,7 @@ async function route(){
   }
  }
  else if(kind==='about')about();
+ else if(kind==='classics'){classics();scrollTo(0,history.state?.y||0)}
  else{home();const y=history.state?.y||0;scrollTo(0,y)}
 }
 function showFind(){
@@ -360,6 +440,10 @@ document.addEventListener('click',async e=>{
   tip(saved.includes(id)?'已收藏':'已取消收藏')
  }else if('search'in d)showFind();
  else if('share'in d){try{await navigator.clipboard.writeText(location.href);tip('本机阅读链接已复制')}catch{tip('可以复制浏览器地址栏中的本地链接')}}
+ else if(d.oral){
+  document.documentElement.classList.toggle('terminalMode',d.oral==='dark');
+  document.querySelectorAll('[data-oral]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.oral===d.oral)))
+ }
  else if('skip'in d)$('.paper')?.scrollIntoView({behavior:'smooth'});
  else if(d.more)change('n',d.more);
  else if(d.layout)change('layout',d.layout);
@@ -429,12 +513,13 @@ function guideIndex(){
  ${doc?'<button data-guide-action="tools">阅读设置</button>':''}${orig(r)}</div></section>`:'';
  return `${context}
  <section class="gFirst"><h3>找已经翻译的文章</h3><p>共 ${ready.length} 篇可以读中文，其中 ${cut.length} 篇有删节。</p>
+ ${pastLink()}
  <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}</div></section>
  <section><h3>按主题找正文</h3><div class="gThemes">${guideThemes.map((t,i)=>{
    const count=guideRows(t).length;
    return `<button data-guide-topic="${i}"><b>${t.title}</b><span>${count} 篇 ${icon('next',15)}</span></button>`
  }).join('')}</div></section>
- <section><h3>从哪里开始读？</h3><ol class="gSteps"><li>点<strong>文章标题或封面</strong>打开文章。绿色「已译」可以直接读，橙色「有删节」会标出省略处。</li><li>进入文章后，点右下角的<strong>阅读指南 → 跳到正文</strong>，可以越过封面。长文可点「打开目录」直接选小节。</li><li>点<strong>阅读设置</strong>切换中英对照、调字号或收藏。「翻译中」只显示已完成的段落，「仅目录」只保留原始网址。</li></ol></section>
+ <section><h3>从哪里开始读？</h3><ol class="gSteps"><li>点<strong>文章标题或封面</strong>打开文章。绿色「已译」可以直接读，橙色「有删节」会标出省略处。</li><li>进入文章后，点右下角的<strong>阅读指南 → 跳到正文</strong>，可以越过封面。长文可点「打开目录」直接选小节。</li><li>点「阅读指南」旁的月亮或太阳切换夜间与日间模式。</li><li>点<strong>阅读设置</strong>切换中英对照、调字号或收藏。「翻译中」只显示已完成的段落，「仅目录」只保留原始网址。</li></ol></section>
  <nav class="gLinks"><a href="#anthropic">Anthropic 新闻</a><a href="#anthropic?section=research">研究</a><a href="#anthropic?section=engineering">工程</a><a href="#openai">OpenAI 新闻</a><a href="#${active}?view=saved">本站收藏</a></nav>`
 }
 function guideTopic(num){
@@ -447,6 +532,7 @@ function guideTopic(num){
   const item=idx.get(id);if(!item?.ready)return '';
   return `<a href="${urlOf(item)}?p=${para}"><span><b>${esc(t)}</b><small>${labels[item.site]} · ${esc(item.title)}</small></span>${icon('next',17)}</a>`
  }).join('')}</div>
+ <a class="gReturn" href="#classics?topic=${pastTopics[num][0]}">往期精选 · ${pastTopics[num][1]} ${icon('next',15)}</a>
  <h4>全部相关文章</h4><div class="gStories">${rows.map(r=>`<a href="${urlOf(r)}"><small>${labels[r.site]} · ${stamp(r.date)} ${badge(r)}</small><b>${esc(r.title)}</b></a>`).join('')}</div>`
 }
 function openGuide(num){
@@ -471,6 +557,33 @@ function guideAction(action){
   if(panel){$('.paper')?.scrollIntoView({block:'start'});panel.open=true;panel.querySelector('summary')?.focus({preventScroll:true})}
  }
 }
+function setTheme(theme,remember=false){
+ const dark=theme==='dark',label=dark?'切换到日间模式':'切换到夜间模式';
+ const root=document.documentElement;
+ root.dataset.theme=dark?'dark':'light';
+ if(!dark&&root.classList.contains('terminalMode')){
+  root.classList.remove('terminalMode');
+  document.querySelectorAll('[data-oral]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.oral==='light')))
+ }
+ if(remember)keep('theme',root.dataset.theme);
+ document.querySelectorAll('[data-switch-theme]').forEach(el=>{
+  el.title=label;
+  el.setAttribute('aria-label',label);
+  el.innerHTML=icon(dark?'sun':'moon',19);
+ })
+}
+function mountThemes(){
+ setTheme(document.documentElement.dataset.theme);
+ document.querySelectorAll('[data-switch-theme]').forEach(btn=>{
+  btn.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true)
+ });
+ const system=matchMedia('(prefers-color-scheme: dark)');
+ system.addEventListener('change',e=>{if(!storage('theme',null))setTheme(e.matches?'dark':'light')});
+ window.addEventListener('storage',e=>{
+  if(e.key==='lab:theme'||!e.key)setTheme(initialTheme())
+ })
+}
+mountThemes();
 function mountGuide(){
  const box=$('#readingGuide');
  if(!box)return;
@@ -513,7 +626,7 @@ async function refresh(){
  if(!prev){
   pages=await fetch('/pages.json').then(r=>r.json());
   window.addEventListener('hashchange',route);await route();mountGuide()
- }else if(prev!==library.map(r=>r.done).join()&&!current&&!location.hash.startsWith('#about')&&!$('#finder').open&&!$('.dropdown[open]')&&scrollY<80){bar();home()}
+ }else if(prev!==library.map(r=>r.done).join()&&!current&&!location.hash.startsWith('#about')&&!$('#finder').open&&!$('.dropdown[open]')&&scrollY<80){bar();if(location.hash.startsWith('#classics'))classics();else home()}
 }
 history.scrollRestoration='manual';
 refresh().catch(e=>{console.error(e);$('#main').innerHTML='<p class="loading">连接本地服务失败，请重新打开启动阅读站。</p>'});

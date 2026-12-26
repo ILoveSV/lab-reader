@@ -1865,5 +1865,157 @@
   },
   "30f48121decc708b": {
     "author": "OpenAI"
+  },
+  "3d99cf87d464b7af": {
+    "author": "OpenAI"
+  },
+  "9e5e9682128d06c8": {
+    "extra": [
+      [
+        "subhead",
+        "197f1ddb7544e21e",
+        "我们在实现递归式自我改进方面取得的进展及其意义。"
+      ]
+    ]
+  },
+  "c7affab7451ec44b": {
+    "author": "Aravind Srinivasan, Samay Shamdasani, Arthur Fernandes Araujo, John de Wasseige"
+  },
+  "98ad0ce59b116815": {
+    "extra": [
+      [
+        "subhead",
+        "b87ed5a112b1c8ac",
+        "用大语言模型扩大可扩展监督的应用规模"
+      ],
+      [
+        "action",
+        "c3021d7255c26389",
+        "阅读研究原文"
+      ]
+    ]
+  },
+  "9674175d11a5e150": {
+    "extra": [
+      [
+        "credit",
+        "115fe3c41ec01d9a",
+        "特别感谢 Mike Krieger、Michael Agaby、Justin Young、Jeremy Hadfield、David Hershey、Julius Tarng、Xiaoyi Zhang、Barry Zhang、Orowa Sidker、Michael Tingley、Ibrahim Madha、Martina Long 和 Canyon Robbins 为这项工作作出的贡献。"
+      ],
+      [
+        "credit",
+        "c1b7d28012f4df01",
+        "也感谢 Jake Eaton、Alyssa Leonard 和 Stef Sequeira 帮助我们构思和打磨本文。"
+      ]
+    ]
+  },
+  "b4b340379768876c": {
+    "author": "Marcus Williams, Hao Sun, Swetha Sekhar, Micah Carroll, David G. Robinson, Ian Kivlichan"
+  },
+  "f6b93302265de776": {
+    "author": "Ryan Lopopolo"
+  },
+  "de02c29beeb748f9": {
+    "extra": [
+      [
+        "credit",
+        "f64ff383f2703e4a",
+        "特别感谢 Josef Bacik、Edwin Chen、Bernardo Meurer Costa、Jake Eaton、Dan Kelley、Felix Klock、Jannet Park、Steve Weis 以及 Anthropic 各部门的许多同事给予的帮助和作出的贡献。"
+      ]
+    ]
+  },
+  "9aba7995b6a5f362": {
+    "author": "OpenAI"
+  },
+  "ae10eb4597fe2dea": {
+    "author": "Michael Bolin"
+  },
+  "b05d2a6ff4893e4d": {
+    "extra": [
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "5ffecea26d3fa640",
+        "Saffron Huang 牵头开展了这个项目，负责设计并实施问卷调查、访谈和数据分析，绘制图表并撰写博文。Bryan Seethor 参与设计问卷调查和访谈，共同牵头收集问卷和访谈数据，分析访谈主题，参与撰稿并管理项目进度。Esin Durmus 参与实验设计，并在整个过程中提供了细致的指导和反馈。Kunal Handa 为访谈工作提供了基础设施支持。Deep Ganguli 提供了关键指导和组织支持。所有作者都在整个过程中提供了细致的指导和反馈。"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "af1df91b0dc281ea",
+        "此外，感谢 Ruth Appel、Sally Aldous、Avital Balwit、Drew Bent、Zoe Blumenfeld、Miriam Chaum、Jack Clark、Jake Eaton、Sarah Heck、Kamya Jagadish、Jen Martinez、Peter McCrory、Jared Mueller、Christopher Nulty、Sasha de Marigny、Sarah Pollack、Hannah Pritchett、Stuart Ritchie、David Saunders、Alex Tamkin、Janel Thamkul、Sar Warner 和 Heather Whitney 提供的有益思路、讨论、反馈和支持。感谢 Casey Yamaguma 为图表绘制插图。我们也感谢 Anton Korinek、Ioana Marinescu、Silvana Tenreyro 和 Neil Thompson 提出的建设性意见以及与我们开展的富有成效的讨论。"
+      ]
+    ]
+  },
+  "678054878ca13d53": {
+    "extra": [
+      [
+        "credit",
+        "ac8bbe1649a2ed07",
+        "本文由 Justin Young 撰写。特别感谢 David Hershey、Prithvi Rajasakeran、Jeremy Hadfield、Naia Bouscal、Michael Tingley、Jesse Mu、Jake Eaton、Marius Buleandara、Maggie Vo、Pedram Navid、Nadine Yasser 和 Alex Notov 作出的贡献。"
+      ],
+      [
+        "credit",
+        "5acfa4e9038c35db",
+        "这项工作凝聚了 Anthropic 多个团队的共同努力，尤其是代码强化学习团队和 Claude Code 团队。正是他们让 Claude 能够安全地自主开展长期软件工程工作。欢迎有意参与这项工作的人士前往 anthropic.com/careers 应聘。"
+      ]
+    ]
+  },
+  "6d7ad609a0608e58": {
+    "extra": [
+      [
+        "credit",
+        "469596192c13f36e",
+        "本文由 Anthropic 应用 AI 团队的 Prithvi Rajasekaran、Ethan Dixon、Carly Ryan 和 Jeremy Hadfield 撰写，团队成员 Rafi Ayub、Hannah Moran、Cal Rueb 和 Connor Jennings 也作出了贡献。特别感谢 Molly Vorwerck、Stuart Ritchie 和 Maggie Vo 的支持。"
+      ]
+    ]
+  },
+  "ea7cfd31aaf21dbe": {
+    "extra": [
+      [
+        "action",
+        "5d484de2d8c3c9bb",
+        "浏览课程"
+      ],
+      [
+        "title",
+        "350ad433c42fe8ce",
+        "贡献者"
+      ],
+      [
+        "credit",
+        "f07f6ee519687a50",
+        "本文由 Jeremy Hadfield、Barry Zhang、Kenneth、Florian Scholz、Jeremy Fox 和 Daniel Ford 撰写。"
+      ],
+      [
+        "title",
+        "4be0f860ee356091",
+        "致谢"
+      ],
+      [
+        "credit",
+        "4ae62e46045e8d18",
+        "这项工作凝聚了 Anthropic 多个团队的共同努力，正是他们让 Research 功能得以实现。特别感谢 Anthropic 应用工程团队，他们的全心投入让这套复杂的多智能体系统得以在生产环境中上线。我们也感谢早期用户提供的宝贵反馈。"
+      ]
+    ]
+  },
+  "38c43325a50c50c6": {
+    "extra": [
+      [
+        "credit",
+        "1ca1af7b2271c4de",
+        "本文由 Erik S. 和 Barry Zhang 撰写。我们在这项工作中借鉴了自己在 Anthropic 构建智能体的经验，也从客户分享的宝贵见解中获益良多，在此深表感谢。"
+      ]
+    ]
+  },
+  "d7f602cae828f90d": {
+    "author": "Jan Leike, John Schulman, Jeffrey Wu"
   }
 }

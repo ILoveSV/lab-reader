@@ -87,7 +87,7 @@ def test(browser):
     p.wait_for_selector('.readerHead')
     for width in [320,390,768,1024,1080,1280,1440]:
         p.set_viewport_size({'width':width,'height':844})
-        for path in ['#anthropic','#anthropic?section=research','#anthropic?section=engineering','#openai','#openai?cat=engineering','#read/f0247d2be6d23fda','#read/062ab09e0119b326','#read/0bd92d5ec1998d78','#about']:
+        for path in ['#anthropic','#anthropic?section=research','#anthropic?section=engineering','#openai','#openai?cat=engineering','#read/f0247d2be6d23fda','#read/062ab09e0119b326','#read/0bd92d5ec1998d78','#about','#classics','#classics?topic=dev','#read/9e5e9682128d06c8','#read/37ee7c598376f45a','#read/67bcc7f0597adb97']:
             p.goto(site+path,wait_until='commit')
             p.wait_for_timeout(135)
             width_check(path)
@@ -101,6 +101,48 @@ def test(browser):
         p.set_viewport_size({'width':width,'height':870})
         goto('?guide=1#anthropic','#readingGuide[open]')
         click('#guideClose')
+        click('#guideOpen')
+        click('.gPast')
+        p.wait_for_selector('.classics')
+        assert p.locator('.cStory').count()==18
+        assert p.locator('.cStory .translation.done').count()==18
+        for topic,count in [('agents',4),('rsi',5),('dev',9)]:
+            click('.classics nav a[href$="topic='+topic+'"]')
+            p.wait_for_selector('.classics nav [aria-current=page][href$="topic='+topic+'"]')
+            assert p.locator('.cJump').count()==count
+            for link in p.locator('.cJump').all():
+                target=link.get_attribute('href')
+                section=link.inner_text().split('「')[-1].split('」')[0]
+                num=target.split('?p=')[1]
+                link.click()
+                anchor=p.locator('#para'+num+'.arrived')
+                anchor.wait_for()
+                assert section in anchor.inner_text(),(target,section,anchor.inner_text())
+                width_check(target)
+                p.go_back(wait_until='commit')
+                p.wait_for_selector('.classics .cStory')
+        goto('#read/678054878ca13d53?p=38','.blockGrid')
+        assert p.locator('.blockGrid tr').count()==5
+        assert p.locator('.blockGrid th').count()==3
+        assert p.locator('.blockGrid td').count()==12
+        goto('#read/37ee7c598376f45a','.oral')
+        assert p.locator('.speaker').count()==76
+        assert p.locator('.oral #chapters a').count()==7
+        click('[data-oral=dark]')
+        p.wait_for_selector('html.terminalMode')
+        click('[data-oral=light]')
+        assert not p.locator('html.terminalMode').count()
+        for key,count in [('9e5e9682128d06c8',8),('67bcc7f0597adb97',14)]:
+            goto('#read/'+key,'.reader')
+            p.wait_for_function('id=>doc?.id===id',arg=key)
+            assert p.locator('.footnote').count()==count
+            assert p.locator('#copy sup a').count()==count
+            assert p.locator('.footnote a[data-jump]').count()==count
+        for key,count in [('3d99cf87d464b7af',25),('db9d0913513df69e',64)]:
+            goto('#read/'+key,'.matrix')
+            p.wait_for_function('id=>doc?.id===id',arg=key)
+            cells=p.locator('.matrix td').all_inner_texts()
+            assert len(cells)==count and all(t.endswith('%') for t in cells)
         for topic in [0,1,2]:
             for sub in [0,1,2]:
                 click('#guideOpen')
@@ -139,9 +181,41 @@ def test(browser):
         p.keyboard.press('Shift+/')
         p.wait_for_selector('#readingGuide[open]')
         click('#guideClose')
+    # The OS preference is used only until a reader makes their own choice.
+    p.emulate_media(color_scheme='dark')
+    p.wait_for_selector('html[data-theme=dark]')
+    p.emulate_media(color_scheme='light')
+    p.wait_for_selector('html[data-theme=light]')
+    for width in [320,390,1440]:
+        p.set_viewport_size({'width':width,'height':870})
+        goto('?theme=dark#read/ea7cfd31aaf21dbe?p=28','#para28.arrived')
+        assert 'theme=' not in p.url
+        assert p.locator('html').get_attribute('data-theme')=='dark'
+        position=p.evaluate('scrollY')
+        click('#themeToggle')
+        assert p.locator('html').get_attribute('data-theme')=='light'
+        assert p.evaluate('scrollY')==position
+        click('#themeToggle')
+        assert p.evaluate('scrollY')==position
+        assert p.locator('#themeToggle').get_attribute('aria-label')=='切换到日间模式'
+        p.reload(wait_until='domcontentloaded')
+        p.wait_for_selector('#para28.arrived')
+        assert p.locator('html').get_attribute('data-theme')=='dark'
+        for path,selector in [('#classics','.cStory'),('#anthropic','.newslead'),('#openai','.openhome'),('#read/3d99cf87d464b7af','.matrix')]:
+            goto(path,selector)
+            assert p.locator('html').evaluate('el=>getComputedStyle(el).colorScheme')=='dark'
+            width_check(path)
+        click('#guideOpen')
+        assert p.locator('.gHeader').evaluate('e=>e.scrollWidth<=e.clientWidth')
+        click('.gHeader [data-switch-theme]')
+        assert p.locator('html').get_attribute('data-theme')=='light'
+        click('#guideClose')
+        p.reload(wait_until='domcontentloaded')
+        p.wait_for_selector('.matrix')
+        assert p.locator('html').get_attribute('data-theme')=='light'
     assert not errors,errors
     assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
-    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links')
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 18 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
     p.close()
 if __name__=='__main__':
     with sync_playwright() as pw:

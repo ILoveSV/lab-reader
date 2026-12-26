@@ -11,18 +11,25 @@ def check(write=False):
             assert all(str(n) in info.get('notes',{}) for n in refs),refs
     assert len(items)==len({x['id'] for x in items})==len({x['url'] for x in items})
     assert items==sorted(items,key=lambda r:r['date'],reverse=True)
+    ranks=[i['rank'] for i in items if i.get('classic')]
+    assert sorted(ranks)==list(range(len(ranks)))
     for entry in items:
         id=entry['id']
         assert key(entry['url'])==id
         assert entry['site'] in ('openai','anthropic')
         assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com')
-        assert START<=str(date.fromisoformat(entry['date']))<=END
+        released=str(date.fromisoformat(entry['date']))
+        if entry.get('classic'):
+            assert released<START and entry.get('reason') and isinstance(entry.get('rank'),int)
+            stats['classics']+=1
+        else:assert START<=released<=END
         assert entry['title'] and entry['count']>0
         doc=read(WORK/'inputs'/(id+'.json'))
         stats[entry['site']]+=1
         if not doc:continue
         assert doc['url']==entry['url'] and len(doc['blocks'])==entry['count'],(id,entry['url'])
         assert all(k and t for k,t in doc['blocks'])
+        if entry.get('classic'):assert doc['blocks'][entry['jump']][0]=='h'
         stats['english']+=1
         stats['paragraphs']+=len(doc['blocks'])
         stats['words']+=sum(len(t.split()) for k,t in doc['blocks'] if k!='code')
@@ -32,6 +39,9 @@ def check(write=False):
         assert len(v['blocks'])<=v['count']
         for n,(line,(kind,original)) in enumerate(zip(v['blocks'],doc['blocks'])):
             assert line.strip() and line!='=' and not (kind!='code' and original==line and len(original.split())>12),(id,n)
+            if kind=='tr' and entry['slug'] in ('how-agents-are-transforming-work','how-ai-is-expanding-what-people-do-at-work'):
+                a,b=([v.strip() for v in text.split('|')] for text in (line,original))
+                assert len(a)==len(b) and all(a[1:]) and (not b[1].endswith('%') or a[1:]==b[1:])
         stats['translated_paragraphs']+=len(v['blocks'])
         stats['translated_words']+=sum(len(t.split()) for k,t in doc['blocks'][:len(v['blocks'])] if k!='code')
         skipped=sum('未译' in s for s in v['blocks'])

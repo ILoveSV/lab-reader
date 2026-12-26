@@ -34,7 +34,10 @@ def status(item):
     ready=bool(count and done==count and count==v.get('count'))
     skipped=sum(omitted(item['id'],n,t) for n,t in enumerate(v.get('blocks',[])))
     skipped+=sum('未译' in t for n,k,t in published.get(item['id'],{}).get('prefaces',[]) if n<done)
-    return dict(ready=ready,done=done,count=count,skipped=skipped)
+    state=dict(ready=ready,done=done,count=count,skipped=skipped)
+    if item.get('classic') and done>item['jump']:
+        state['heading']=v['blocks'][item['jump']]
+    return state
 def body(id):
     if index[id].get('listing'): return None
     raw=load(CACHE/'inputs'/(id+'.json'))
