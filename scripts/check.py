@@ -5,6 +5,10 @@ from datetime import date
 from urllib.parse import urlsplit
 def check(write=False):
     items=read(DATA/'articles.json');stats=Counter()
+    pages=read(DATA/'pages.json',{}).get('articles',{})
+    for info in pages.values():
+        for refs in info.get('refs',{}).values():
+            assert all(str(n) in info.get('notes',{}) for n in refs),refs
     assert len(items)==len({x['id'] for x in items})==len({x['url'] for x in items})
     assert items==sorted(items,key=lambda r:r['date'],reverse=True)
     for entry in items:
@@ -31,6 +35,11 @@ def check(write=False):
         stats['translated_paragraphs']+=len(v['blocks'])
         stats['translated_words']+=sum(len(t.split()) for k,t in doc['blocks'][:len(v['blocks'])] if k!='code')
         skipped=sum('未译' in s for s in v['blocks'])
+        inserts=pages.get(id,{}).get('prefaces',[])
+        if inserts:
+            assert all(n<entry['count'] and t.strip() for n,k,t in inserts)
+            stats['additional_list_texts']+=sum(n<len(v['blocks']) for n,k,t in inserts)
+            skipped+=sum(n<len(v['blocks']) and '未译' in t for n,k,t in inserts)
         if skipped:stats['omitted_blocks']+=skipped
         if v['count']==len(v['blocks']):
             if skipped:stats['abridged']+=1

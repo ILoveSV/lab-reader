@@ -14,6 +14,9 @@ articles=load(ROOT/'data/articles.json',[])
 index={d['id']:d for d in articles}
 supplements=load(ROOT/'data/supplements.json',{})
 extra_english=load(CACHE/'supp.en.json',{})
+side_text=load(CACHE/'nested.json',{})
+side_zh=load(CACHE/'nested.zh.json',{})
+published=load(ROOT/'data/pages.json',{}).get('articles',{})
 def manuscript(id):
     v=load(CACHE/'books'/(id+'.json'))
     if not v:
@@ -30,6 +33,7 @@ def status(item):
     done=len(v.get('blocks',[]));count=item['count']
     ready=bool(count and done==count and count==v.get('count'))
     skipped=sum(omitted(item['id'],n,t) for n,t in enumerate(v.get('blocks',[])))
+    skipped+=sum('未译' in t for n,k,t in published.get(item['id'],{}).get('prefaces',[]) if n<done)
     return dict(ready=ready,done=done,count=count,skipped=skipped)
 def body(id):
     if index[id].get('listing'): return None
@@ -48,7 +52,11 @@ def body(id):
         if omitted(id,n,t): doc[n]=['caption',t or '〔该段未译〕','〔该段有删节〕']
     more=supplements.get(id,{})
     extras=[[k,t,extra_english.get(key,'') if english else ''] for k,key,t in more.get('extra',[])]
-    return dict(id=id,blocks=doc,english=bool(english),author=more.get('author',''),extras=extras,**ready)
+    prefaces={}
+    if english:
+        for (n,_,t),(m,_,o) in zip(side_zh.get(id,[]),side_text.get(id,[])):
+            if n==m and '未译' not in t:prefaces[n]=o
+    return dict(id=id,blocks=doc,prefaces=prefaces,english=bool(english),author=more.get('author',''),extras=extras,**ready)
 def normalize(t):
     return re.sub(r'\s+','',unicodedata.normalize('NFKC',t).casefold())
 def signature(id):
@@ -58,7 +66,8 @@ def signature(id):
 def searchable(id,times):
     d=body(id)
     if not d:return ''
-    return normalize(d.get('author',''))+'\n'+'\n'.join(normalize(s) for k,t,o in d['blocks']+d['extras'] for s in (t,o) if s)
+    preface=' '.join(t for n,k,t in published.get(id,{}).get('prefaces',[]))
+    return normalize(d.get('author','')+' '+preface)+'\n'+'\n'.join(normalize(s) for k,t,o in d['blocks']+d['extras'] for s in (t,o) if s)
 def find(q):
     q=normalize(q)[:100]
     if not q:return []

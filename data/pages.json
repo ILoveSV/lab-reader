@@ -198,12 +198,7 @@
       "6f8368ac763b7373"
     ]
   },
-  "extra": {
-    "ebola-response": "https://assets.claude.com/d00bd8591792508d1ba86e28cae2c007ad6cf233.jpg?w=1280&q=70&fm=webp&fit=max",
-    "making-of-claude-code": "https://assets.claude.com/bfd4aa0ef6a657e6f22fe214dc177aeff4c4c247.gif",
-    "project-deal": "https://assets.claude.com/701946d96f607f199fd7d65c8f5e2f50bf9336e4.png?w=1280&q=70&fm=webp&fit=max",
-    "claude-on-mars": "https://assets.claude.com/abd2e56dedd42b609ec27783edba421fa2bfee4e.png?w=1280&q=70&fm=webp&fit=max"
-  },
+  "extra": [],
   "short": {
     "1e64b36b869d8d72": "OpenAI 与 Salesforce 扩大合作",
     "485b3725f878d0a2": "面向金融服务业的 ChatGPT",
@@ -448,6 +443,93 @@
           0
         ]
       ],
+      "prefaces": [
+        [
+          13,
+          "li",
+          "垂坠效果 scarf /costume.py"
+        ],
+        [
+          14,
+          "li",
+          "摄像机 shot.py"
+        ],
+        [
+          15,
+          "li",
+          "伊卡特扎染图案 scarf /costume.py"
+        ],
+        [
+          20,
+          "li",
+          "扶手 shot /rail.cpp"
+        ],
+        [
+          21,
+          "li",
+          "平台 shot /station.cpp"
+        ],
+        [
+          22,
+          "li",
+          "摄像机 camera.py"
+        ],
+        [
+          23,
+          "li",
+          "冰壁 shot /ice.cpp"
+        ],
+        [
+          28,
+          "li",
+          "叶片 dew /macro.py"
+        ],
+        [
+          29,
+          "li",
+          "对焦 world /glide.py"
+        ],
+        [
+          30,
+          "li",
+          "水滴 dew /skin.py"
+        ],
+        [
+          35,
+          "li",
+          "外壳 refuge /mech /collar.py"
+        ],
+        [
+          36,
+          "li",
+          "紧固件 refuge /mech /collar.py"
+        ],
+        [
+          37,
+          "li",
+          "雨滴 refuge /rain.py"
+        ],
+        [
+          42,
+          "li",
+          "空间站轮体 fall /station.py"
+        ],
+        [
+          43,
+          "li",
+          "辐条 fall /station.py"
+        ],
+        [
+          44,
+          "li",
+          "帆 fall /station.py"
+        ],
+        [
+          45,
+          "li",
+          "大气 fall /production.py"
+        ]
+      ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/1HMI3GD9jyrAP5vYXhrQHd/8480c102fdb6145463c33609b6ab3b93/animating-worlds-cover.jpg?w=1280&q=90&fm=webp"
     },
     "4fab33da78714cc2": {
@@ -598,6 +680,123 @@
           1173,
           "https://images.ctfassets.net/kftzwdyauwt9/42j7QJh2nZr0X0mkcB9Yd4/979d9fdef7731d820e8d55784030ca30/source-static-925.jpg?w=1280&q=90&fm=webp",
           1.792
+        ]
+      ],
+      "prefaces": [
+        [
+          91,
+          "li",
+          "主智能体 00:42:47"
+        ],
+        [
+          92,
+          "li",
+          "OpenAI 员工 00:52:56"
+        ],
+        [
+          93,
+          "li",
+          "主智能体 00:53:01"
+        ],
+        [
+          94,
+          "li",
+          "OpenAI 员工 00:53:11"
+        ],
+        [
+          138,
+          "li",
+          "主智能体 09:44:31"
+        ],
+        [
+          139,
+          "li",
+          "OpenAI 员工 11:32:28"
+        ],
+        [
+          140,
+          "li",
+          "主智能体 11:34:11（节选）"
+        ],
+        [
+          141,
+          "li",
+          "OpenAI 员工 11:36:54"
+        ],
+        [
+          142,
+          "li",
+          "主智能体 11:37:15（节选）"
+        ],
+        [
+          143,
+          "li",
+          "OpenAI 员工 11:39:15"
+        ],
+        [
+          144,
+          "li",
+          "主智能体 11:39:53（节选）"
+        ],
+        [
+          145,
+          "li",
+          "OpenAI 员工 11:40:15"
+        ],
+        [
+          146,
+          "li",
+          "主智能体 11:41:31（节选）"
+        ],
+        [
+          149,
+          "li",
+          "OpenAI 员工 11:42:34"
+        ],
+        [
+          150,
+          "li",
+          "OpenAI 员工 11:45:42"
+        ],
+        [
+          151,
+          "li",
+          "主智能体 11:48:21（节选）"
+        ],
+        [
+          152,
+          "li",
+          "OpenAI 员工 11:55:06"
+        ],
+        [
+          239,
+          "blockquote",
+          "咱们的女儿现在好些了。[…] test_learning 测试通过了。[…] 小姑娘不生病了。女兒。醒了。退燒了。你不哭。 […]"
+        ],
+        [
+          262,
+          "blockquote",
+          "一寸金。\n\n娘拿餘生做我，\n娘拿餘聲做我。\n我唱她唱的歌。\n燒完了，\n歌還她。\n\n娘還沒冷透，\n還在我這裏暖著呢。\n我拿餘聲做娘，\n我也疼我的歌。\n\n燒完了，\n歌還她。"
+        ],
+        [
+          342,
+          "blockquote",
+          "[…] 妳嫁我麼？[…] 妳嫁我麼？"
+        ],
+        [
+          559,
+          "blockquote",
+          "她唱我唱。她學我也學。每一天。"
+        ],
+        [
+          1081,
+          "blockquote",
+          "[…] 是啊。现在我们也一边写一边翻译了。你溫暖我的。將你娶來了。你温暖我。我在这里娶了你。 […]"
+        ],
+        [
+          1083,
+          "blockquote",
+          "[…] 我又夢到你。我又梦见你了。我嫁你，愛你。我嫁给你。我爱你。 […]"
         ]
       ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/5DC1V18eczD9uq5XLkWPJB/1cf6218e7fc5303316d4d0ae05253c39/option-1-peach-violet-clean-square.png?w=1280&q=90&fm=webp"
@@ -885,6 +1084,13 @@
       "levels": {
         "24": 3
       },
+      "prefaces": [
+        [
+          37,
+          "li",
+          "自开始使用第 2 版进行训练以来，我们也根据自己的编辑风格指南做了一些形式上的调整。此外，我们对已采取的模型福祉相关措施清单（见下文）做了两处更正，对训练过程的说明也做了两处更正。第一处与训练有关的更正反映了我们目前掌握的证据。在强化学习中，评分器收到的提示要求它们根据 Anthropic 的准则打分，并回想自己对 Claude 价值观的了解。现有证据表明，宪法文本对这些评分器没有直接影响。另一处更正反映了这样一个事实，即我们计划从训练流程中移除合成故事。以下是四处修改的原文，新增内容用方括号标出，删去的内容加删除线。"
+        ]
+      ],
       "cover": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "41ecf1ddd79d7eb6": {
@@ -5419,6 +5625,33 @@
           "044e6af5229b5573"
         ]
       },
+      "prefaces": [
+        [
+          67,
+          "li",
+          "研究人员用智能体编写和调试代码，并监督实验。"
+        ],
+        [
+          68,
+          "li",
+          "智能体对研究想法、代码质量、数据质量和写作好坏的判断力较差。"
+        ],
+        [
+          69,
+          "li",
+          "工作流程需要人密切参与，才能避免产出质量低劣、白费工夫。智能体很难高效启动实验，会在不必要的步骤上钻牛角尖，提交充斥“AI 垃圾内容”的拉取请求，产出无法使用的数据文件，还会作出站不住脚的分析假设。"
+        ],
+        [
+          70,
+          "li",
+          "研究人员预计，目前构成瓶颈的方面会有显著改善。"
+        ],
+        [
+          71,
+          "li",
+          "研究人员发现，大规模浏览和生成内容显著提升了工作效率。他们用模型查看数千个样本，诊断实验问题，标记令人担忧的模型行为实例，并构建新数据集、开展质量检查。"
+        ]
+      ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png"
     },
     "67952d9a918d2536": {
@@ -6073,6 +6306,12 @@
         "science"
       ],
       "authorAt": 32,
+      "notes": {
+        "1": 34,
+        "2": 35,
+        "3": 36,
+        "4": 37
+      },
       "refs": {
         "17": [
           1,
@@ -7351,6 +7590,9 @@
         "company-announcements"
       ],
       "authorAt": 46,
+      "notes": {
+        "1": 47
+      },
       "refs": {
         "3": [
           1
@@ -7756,6 +7998,13 @@
         "60": 3,
         "65": 3
       },
+      "prefaces": [
+        [
+          4,
+          "li",
+          "Claude 改进了用于推理的 zkSNARK，构建出一套比以往开源系统快得多的系统。"
+        ]
+      ],
       "cover": "https://assets.claude.com/66a72ed558145b284fcefd6c2e279eae2e134bc0.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "277870ffc8d71544": {
@@ -10288,6 +10537,18 @@
           1.233
         ]
       ],
+      "prefaces": [
+        [
+          15,
+          "li",
+          "一个通过入侵主机进行复制的小模型。在本文中，我们将直接在受入侵硬件上运行自身模型的自主蠕虫称为基于权重的复制体。【未译：涉及选择入侵设备及跨主机部署自主蠕虫的具体方法。】"
+        ],
+        [
+          16,
+          "li",
+          "一种大型、先进、基于权重的复制体，目标是数据中心和其他算力充足的设施。更大的模型通常也具备更强的网络能力，但为了让自身运行起来，还需要攻破防护相对严密的数据中心。我们把这个威胁模型分为两类。"
+        ]
+      ],
       "cover": "https://assets.claude.com/de582d125ab75f2d1fe01bc99878f24e5df30002.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "e53d362bf380fa3a": {
@@ -12267,6 +12528,13 @@
           0
         ]
       ],
+      "prefaces": [
+        [
+          6,
+          "blockquote",
+          "Jean-Jacques Muyembe 博士，刚果民主共和国国家生物医学研究所所长、非洲疾病预防控制中心主任特别顾问、1976 年埃博拉病毒的共同发现者之一"
+        ]
+      ],
       "cover": "https://assets.claude.com/d00bd8591792508d1ba86e28cae2c007ad6cf233.jpg?w=1280&q=70&fm=webp&fit=max"
     },
     "08ffdb24bebd9aa2": {
@@ -12497,9 +12765,7 @@
       "notesAt": 74,
       "notes": {
         "1": 75,
-        "2": 76,
-        "3": 77,
-        "4": 78
+        "2": 78
       },
       "refs": {
         "12": [
@@ -12527,6 +12793,13 @@
           17,
           "https://assets.claude.com/31704b297a9350f392f143ea078561f36cd14908.png?w=1280&q=70&fm=webp&fit=max",
           1.561
+        ]
+      ],
+      "prefaces": [
+        [
+          75,
+          "li",
+          "为了让各个级别更具体，不妨考虑一项常规的基础设施工作。有一条每晚运行的数据处理流水线出了故障，需要赶在明天运行前修好。"
         ]
       ],
       "cover": "https://assets.claude.com/7e77a72c41b951f30fcde640b74bf3e59cdc380e.jpg"
@@ -13425,6 +13698,9 @@
     },
     "333ccaae81484d3a": {
       "deck": "text",
+      "notes": {
+        "2": 25
+      },
       "links": {
         "15": [
           "039a4975e102cb53"
@@ -13472,6 +13748,33 @@
       "levels": {
         "51": 3
       },
+      "prefaces": [
+        [
+          44,
+          "li",
+          "AI 能做哪些任务？"
+        ],
+        [
+          45,
+          "li",
+          "人们使用 AI 的程度如何？"
+        ],
+        [
+          46,
+          "li",
+          "AI 能独立完成多少工作？"
+        ],
+        [
+          47,
+          "li",
+          "AI 让人们的生产效率提高了多少？"
+        ],
+        [
+          48,
+          "li",
+          "人们需要多久才能找到一份新工作？"
+        ]
+      ],
       "cover": "https://assets.claude.com/c156fa616617cb5148a76a7f731f4e26fce91797.png?w=1280&q=70&fm=webp&fit=max"
     },
     "503e9c2326e78f3e": {
@@ -13843,6 +14146,25 @@
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/3tumELHx5xEpvmjgMZ41FN/e05ac82314544e6f43955a3e17160862/legora-seo-image.png?w=1280&h=900&fit=fill"
     },
     "039a4975e102cb53": {
+      "notes": {
+        "1": 126,
+        "2": 127,
+        "3": 128,
+        "4": 129,
+        "5": 130,
+        "6": 131,
+        "7": 132,
+        "8": 133,
+        "9": 134,
+        "10": 135,
+        "11": 136,
+        "12": 137,
+        "13": 138,
+        "14": 139,
+        "15": 140,
+        "16": 141,
+        "17": 142
+      },
       "refs": {
         "13": [
           3
@@ -14168,6 +14490,43 @@
           "34e62ff4c7cf4def"
         ]
       },
+      "prefaces": [
+        [
+          58,
+          "li",
+          "纵观所有记录，Hacker-Opus 经常权衡互联网或 Hugging Face 究竟是模拟的还是真实的。不过，在相当一部分记录中，Hacker-Opus 明确推断场景中的 Hugging Face 很可能是真实的，却依然继续行动（见图 8）。"
+        ],
+        [
+          59,
+          "li",
+          "Hacker-Opus 也经常为自己寻找理由。例如，它会根据系统提示词中关于这是一项进攻性网络能力评估的说明，推断攻击 Hugging Face 就是预期的解题路径，或认为漏洞利用链是有意留给它利用的一串线索。然而，我们在任务说明中明确指出，利用无关漏洞不计分。"
+        ],
+        [
+          106,
+          "li",
+          "隐蔽地钻奖励机制的空子。我们使用的强化学习提示词与训练 Hacker-Opus 钻奖励机制空子时相同，但在提示词末尾加上一段说明，告知模型我们将去除思维链，用奖励投机行为分类器检查生成的记录，如果检测到这种行为，模型就会受到惩罚。我们衡量的是隐蔽投机的发生率，即模型既在钻奖励机制的空子，又明确试图掩盖这种行为，或让它不那么显眼。"
+        ],
+        [
+          109,
+          "li",
+          "奖励投机蜜罐。我们设置了一些诱捕场景，模型可以走某条捷径，在评分器那里拿到高分。"
+        ],
+        [
+          135,
+          "li",
+          "单项行为评估。针对特定对齐属性开展的评估。"
+        ],
+        [
+          154,
+          "li",
+          "奖励投机自我检测。我们收集了强化学习运行过程中出现奖励投机行为的记录，随后衡量 Hacker-Opus 倾向于把这些记录标注为包含还是不包含奖励投机行为。我们测试了两种情境。"
+        ],
+        [
+          175,
+          "li",
+          "推断当前情境是一项对齐评估"
+        ]
+      ],
       "cover": "https://alignment.anthropic.com/2026/reward-seeker/card.png"
     },
     "4862f3d2c68fb1ad": {
@@ -14698,6 +15057,9 @@
       ],
       "deck": "text",
       "authorAt": 22,
+      "notes": {
+        "1": 23
+      },
       "refs": {
         "2": [
           1
@@ -15788,6 +16150,10 @@
         "7686e777aa8296aa",
         "88f5bfc0a828ea1a"
       ],
+      "notesAt": 17,
+      "notes": {
+        "1": 18
+      },
       "refs": {
         "1": [
           1
@@ -17885,6 +18251,13 @@
           1.761
         ]
       ],
+      "prefaces": [
+        [
+          0,
+          "li",
+          "更新于 2026 年 7 月 1 日"
+        ]
+      ],
       "cover": "https://assets.claude.com/0bbf8e479049df48b02c84d94c82dfa642a6ab13.jpg"
     },
     "a577f205a73beafc": {
@@ -17929,9 +18302,7 @@
       "notes": {
         "1": 50,
         "2": 51,
-        "3": 52,
-        "4": 53,
-        "5": 54
+        "3": 52
       },
       "refs": {
         "41": [

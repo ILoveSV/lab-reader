@@ -448,3 +448,7 @@ html[data-scene=world]:not(.pastIntro) .trial{background:white;color:black}
  .story.mountain h1{font-size:36px}
  .story #filmLine{font-size:30px}
 }
+.prelude{margin:1.4em 0 .6em;font-weight:500}
+.prelude.small{font:500 13px/1.6 var(--sans);color:var(--low);margin:26px 0 8px;white-space:pre-line}
+.prelude+.piece.quote{margin-top:12px}
+.leafArt.unavailable:after{content:none}

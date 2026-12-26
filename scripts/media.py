@@ -139,7 +139,10 @@ def build():
                 if txt==lines[n][1]:
                     if t.name in ('h3','h4','h5','h6'):levels[n]=int(t.name[1])
                     if txt in ('Authors','Author') and t.name in ('h2','h3','h4'):info['authorAt']=n
-                    if txt=='Footnotes' and t.name in ('h2','h3','h4'):info['notesAt']=n
+                    if txt in ('Footnotes','Footnote') and t.name in ('h2','h3','h4'):info['notesAt']=n
+                    footnode=t if t.get('id') else t.find_parent(id=re.compile('^(?:citation-bottom-|footnote-)[0-9]+$'))
+                    entry=re.fullmatch(r'(?:citation-bottom-|footnote-)([0-9]+)',footnode.get('id','')) if footnode else None
+                    if entry:notes.setdefault(int(entry[1]),n)
                     if t.name=='figcaption':
                         fig=re.search(r'Figure (\d+)',t.get('style',''))
                         if fig:captions[n]=int(fig[1])
@@ -152,19 +155,22 @@ def build():
                     targets=[v for v in dests if v and v!=id and v in out]
                     if targets:links[n]=targets[:3]
                     pos=n+1;break
-        if 'notesAt' in info:
+        if 'notesAt' in info and not notes:
             start=info['notesAt']+1
             for n in range(start,len(lines)):
                 if lines[n][0]=='h':break
-                notes[n-start+1]=n
-            if notes:info['notes']=notes
+                notes.setdefault(n-start+1,n)
+        if notes:info['notes']=notes
         if refs:info['refs']=refs
         if captions:info['captions']=captions
         if accent:info['accent']=accent
         if levels:info['levels']=levels
         if links:info['links']=links
         if figs:info['figures']=figs
+    inserts=read(WORK/'nested.zh.json',{})
     for id,info in out.items():
+        extra=inserts.get(id,local.get('articles',{}).get(id,{}).get('prefaces',[]))
+        if extra:info['prefaces']=extra
         cover=covers.get(id) or info.get('hero') or info.get('social')
         if cover:info['cover']=cover
         info.pop('social',None)

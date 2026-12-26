@@ -180,6 +180,7 @@ function renderText(r){
  if($('#supHeader'))$('#supHeader').innerHTML=(full==='mountain'?'':deck)+by+(actions?'<div class="actions">'+actions+'</div>':'');
  if($('#mountainIntro'))$('#mountainIntro').innerHTML=deck;
  if($('#introText'))$('#introText').innerHTML=intro;
+ const nested=Object.fromEntries((data.prefaces||[]).map(([pos,kind,t])=>[pos,t]));
  const foot=Object.fromEntries(Object.entries(data.notes||{}).map(([n,i])=>[i,n]));
  if(!r.skipped&&r.ready&&!r.listing){
   for(const [n,u,ratio] of data.figures||[]){
@@ -212,6 +213,12 @@ function renderText(r){
   const tag={h:'h'+level,li:'p',code:'pre',quote:'blockquote',caption:'small'}[kind]||'p';
   if(kind==='h'&&val.length<150)toc.push(`<a data-jump="${i}" href="#${id}" class="level${level}">${esc(val)}</a>`);
   const metric=kind==='p'&&original.length<32&&/^[+−~<>≈$]?\d[\d,.–~+xKMB%×\s$]*$/i.test(original);
+  if(nested[i]){
+    const prefix=doc.prefaces?.[i],zh=nested[i];
+    const small=['animating-worlds','surprising-agent-behavior-in-eim1','ebola-response','redeploying-fable-5'].includes(r.slug);
+    const hint=mode==='both'&&prefix?'<p lang="en" class="parallel">'+esc(prefix)+'</p>':'';
+    content.push(`<div class="prelude ${small?'small':''}">${esc(en&&prefix?prefix:zh)}${hint}</div>`)
+  }
   const noteNum=foot[i];
   const origin=noteNum&&Object.keys(data.refs||{}).find(p=>data.refs[p].includes(Number(noteNum)));
   const back=origin?` <a href="#para${origin}" data-jump="${origin}" aria-label="返回脚注出处">↩</a>`:'';
