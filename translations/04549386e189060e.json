@@ -1,0 +1,155 @@
+{
+  "id": "04549386e189060e",
+  "method": "direct",
+  "count": 37,
+  "rows": [
+    [
+      "p",
+      "一年前，我们推出了 AlphaEvolve，一款由 Gemini 驱动、用于设计先进算法的编程智能体。我们展示了 AlphaEvolve 如何帮助人们在数学和计算机科学的未解问题上取得新发现，以及如何优化算法。此后，这些算法已经部署到 Google 基础设施的多个关键环节。"
+    ],
+    [
+      "p",
+      "如今，算法几乎渗透到生活的方方面面，因此 AlphaEvolve 能发挥作用的范围也更广了。从帮助解释自然界的物理规律，到支撑电网和计算基础设施运行，AlphaEvolve 有无数种方式帮助各领域的科学家和企业加快进展。"
+    ],
+    [
+      "p",
+      "我们很高兴与大家分享 AlphaEvolve 迄今影响最显著的一些成果。"
+    ],
+    [
+      "h",
+      "增进社会福祉，推动可持续发展"
+    ],
+    [
+      "p",
+      "在健康和可持续发展研究中，AlphaEvolve 帮助人们发现了一些关键联系。"
+    ],
+    [
+      "p",
+      "在基因组学领域，研究人员用 AlphaEvolve 改进了 Google Research 开发的 DNA 测序纠错模型 DeepConsensus，使变异检测错误减少了 30%。这些改进正帮助 PacBio 的科学家以更低的成本、更高的准确度分析遗传数据。"
+    ],
+    [
+      "quote",
+      "“Google 团队用 AlphaEvolve 找到的解决方案，显著提高了我们测序仪器的准确率。对研究人员来说，这些质量更高的数据或许能帮助他们发现过去未能察觉的致病突变。”——PacBio 高级总监 Aaron Wenger"
+    ],
+    [
+      "p",
+      "在电网优化方面，AlphaEvolve 被用于解决交流最优潮流问题。在它的帮助下，我们训练的图神经网络（GNN）模型找到该问题可行解的成功率从 14% 提高到了 88% 以上，大幅减少了电网对其他高成本后处理步骤的需求。"
+    ],
+    [
+      "p",
+      "在地球科学领域，AlphaEvolve 把复杂的地理空间数据转化为更可靠、能指导实际行动的见解。它帮助实现了 Earth AI 模型优化的自动化，使自然灾害风险预测的整体准确率提高了 5%。这一结果汇总了野火、洪水、龙卷风等 20 类灾害的数据。"
+    ],
+    [
+      "h",
+      "推进前沿研究"
+    ],
+    [
+      "p",
+      "AlphaEvolve 正成为强有力的研究伙伴，加快各个科学领域取得新发现的步伐。"
+    ],
+    [
+      "p",
+      "在量子物理领域，AlphaEvolve 提出的量子电路，其误差仅为此前用常规方法优化所得基线电路的 1/10。这些优化使我们能够在 Google 的 Willow 量子处理器上运行复杂的分子模拟。这项成果立刻为一些开创性的量子计算实验演示作出了重要贡献，也指明了一个未来方向——借助 AlphaEvolve 找到能超越经典计算机能力的算法。"
+    ],
+    [
+      "p",
+      "通过与陶哲轩（Terence Tao）等世界知名数学家合作，这套系统帮助解决了埃尔德什（Erdős）提出的一些问题。"
+    ],
+    [
+      "quote",
+      "“AlphaEvolve 这类工具正在赋予数学家非常有用的新能力。尤其在优化问题上，我们现在可以迅速检验猜想中的不等式有没有反例，或是验证我们对哪些对象能取到极值的判断。这大大加深了我们对这些问题的直觉理解，也让我们更容易找到严格的证明。”——加州大学洛杉矶分校数学教授陶哲轩（Terence Tao）"
+    ],
+    [
+      "p",
+      "AlphaEvolve 还在一些经典数学难题上打破了纪录，其中包括改进旅行商问题和拉姆齐数的下界。"
+    ],
+    [
+      "p",
+      "此外，这种自主发现能力还在许多不同领域同时推动创新，从发现可解释的神经科学模型、证明微观经济学中有关市场的新界限，到快速推进神经网络基础组件、保护用户隐私的密码技术、合成数据生成以及前沿 AI 模型的关键安全风险缓解措施。"
+    ],
+    [
+      "caption",
+      "AlphaEvolve 正在优化“塔梅斯问题”（Tammes problem）的一个实例。在公开的示例库（Gallery）中，你还可以浏览一批由 AlphaEvolve 给出候选解的其他问题。"
+    ],
+    [
+      "h",
+      "改进 AI 基础设施"
+    ],
+    [
+      "p",
+      "AlphaEvolve 已经走出试点阶段，成为我们基础设施的核心组成部分。在优化下一代 TPU 的设计时，AlphaEvolve 已是常用工具。它还帮助我们发现了更高效的缓存替换策略，只用了两天就完成了过去需要大量人员协作数月的工作。"
+    ],
+    [
+      "quote",
+      "“AlphaEvolve 开始着手优化支撑我们 AI 技术栈的最底层硬件。它提出的一种电路设计非常反直觉，效率却高到让我们直接把它集成进了下一代 TPU 的硅芯片。这是 TPU 的‘大脑’帮助设计下一代 TPU‘身体’的最新例子。”——Google DeepMind 和 Google Research 首席科学家 Jeff Dean"
+    ],
+    [
+      "p",
+      "AlphaEvolve 通过改进 Google Spanner 中日志结构合并树（LSM 树）的压实启发式策略，提高了系统效率。这项优化使“写放大”降低了 20%。写放大是指实际写入存储设备的数据量与最初请求写入的数据量之比。AlphaEvolve 还为新的编译器优化策略提供了思路，这些策略使软件占用的存储空间减少了近 9%。"
+    ],
+    [
+      "h",
+      "扩大商业应用规模"
+    ],
+    [
+      "p",
+      "我们正与 Google Cloud 携手，将 AlphaEvolve 的能力带给各行各业的企业。"
+    ],
+    [
+      "li",
+      "在金融服务业，Klarna 用这套系统优化了其规模最大的几个 Transformer 模型之一，训练速度翻了一番，模型质量也有所提升。"
+    ],
+    [
+      "li",
+      "在半导体制造业，Substrate 将 AlphaEvolve 用于其计算光刻框架，使运行速度提高数倍，因而能对先进半导体开展规模大得多的模拟。"
+    ],
+    [
+      "li",
+      "在物流业，FM Logistic 用这项技术优化旅行商问题等复杂的路线规划难题。与此前已经过大量优化的方案相比，新方案的路线效率提高了 10.4%，每年少行驶超过 15,000 公里。"
+    ],
+    [
+      "li",
+      "在广告和营销领域，WPP 使用 AlphaEvolve 改进 AI 模型组件，处理复杂的高维营销活动数据。与他们原本已颇具竞争力的人工模型优化方案相比，准确率提高了 10%。"
+    ],
+    [
+      "li",
+      "在计算材料科学和生命科学领域，Schrödinger 采用 AlphaEvolve，将机器学习力场（MLFF）的训练和推理速度都提高到原来的约 4 倍。"
+    ],
+    [
+      "quote",
+      "“有了 AlphaEvolve，我们能以前所未有的速度和效率探索更大的化学空间。MLFF 推理提速带来了实实在在的商业影响，缩短了药物发现、催化剂设计和材料开发的研发周期。过去企业要花几个月才能完成候选分子的筛选，如今几天就够了。”——Schrödinger 机器学习技术负责人 Gabriel Marques"
+    ],
+    [
+      "h",
+      "AlphaEvolve 的未来"
+    ],
+    [
+      "p",
+      "过去一年让我们看到，AlphaEvolve 正迅速成长为一套用途广泛的通用系统。它正在表明，推动下一轮突破的将是能够学习、演化和自我优化的算法。展望未来，我们期待拓展这些能力，用这项技术应对更多来自外部的挑战。"
+    ],
+    [
+      "h",
+      "致谢"
+    ],
+    [
+      "p",
+      "AlphaEvolve 由 Matej Balog、Alexander Novikov、Ngân Vũ、Marvin Eisenberger、Emilien Dupont、Po-Sen Huang、Adam Zsolt Wagner、Sergey Shirobokov、Borislav Kozlovskii、Francisco J. R. Ruiz、Abbas Mehrabian、M. Pawan Kumar、Abigail See、Swarat Chaudhuri、George Holland、Alex Davies、Sebastian Nowozin 和 Pushmeet Kohli 开发。这项研究属于一个更大范围的计划，重点是利用 AI 发现算法。初期开发完成后，Aja Huang、Anton Kovsharov、Alexey Cherepanov、Anindya Basu、Becky Evangelakos、Jamie Smith 和 Mario Pinto 加入团队，为扩大 AlphaEvolve 的影响作出了贡献。"
+    ],
+    [
+      "p",
+      "Adam Connors、Alex Bäuerle、Anna Trostanetski、Fernanda Viegas、Gabi Cardoso、Jonathan Caton、Lucas Dixon、Mariana Felix、Martin Wattenberg、Matin Akhlaghinia、Richard Green、Yosuke Ushigome 和 Yunhan Xu 与我们团队合作开发了 AlphaEvolve 用户界面，还有许多人为此提供了支持。"
+    ],
+    [
+      "p",
+      "Anant Nawalgaria、Diego Ballesteros、Gemma Jennings、Jakob Oesinghaus、Kartik Sanu、Laurynas Tamulevičius、Nicolas Stroppa、Nishta Dhawan、Oliver Hilsenbeck、Puneet Jagralapudi、Reah Miyara、Skander Hannachi、Tom Beyer 和 Vishal Agarwal 与我们团队合作开发了 AlphaEvolve API，并与 Google Cloud 客户开展交流。还有许多人为此提供了支持。"
+    ],
+    [
+      "p",
+      "我们衷心感谢各位合作者，他们牵头把 AlphaEvolve 应用于关键问题，也为这份报告作出了贡献。他们包括 Aaron Wenger、Abhradeep Guha Thakurta、Akanksha Jain、Alex Vitvitskyi、Amir Yazdan Bakhsh、Andrew Carroll、Aranyak Mehta、Arthur Conmy、Ansh Nagda、Davide Paglieri、Eric Perim Martins、Gabriella Marfani、Hassler Thurston、Hongzheng Chen、Jack Mason、János Kramár、Jasper Xian、Jeremy Ratcliff、Jessica Sapick、Johannes Bausch、Jonathan Katz、Kevin Miller、Kim Stachenfeld、Mark Kurzeja、Mircea Trofin、Myriam Khan、Nero Geng、Pablo Samuel Castro、Petar Veličković、Pi-Chuan Chang、Prabhakar Raghavan、Raghav Gupta、Rohin Shah、Sasha Vezhnevets、Sébastien Lahaie、Sergio Guadarrama、Shravya Shetty、Shruthi Gorantala、Terence Tao、Todd Lipcon、Tom O'Brien、Vinod Nair、Ziyue Wang、Zun Li，以及其他众多 AlphaEvolve 用户。"
+    ],
+    [
+      "p",
+      "最后，感谢领导团队的 Amin Vahdat、Ankur Jain、Demis Hassabis、Jeff Dean、Parthasarathy Ranganathan、Pushmeet Kohli、Saurabh Tiwary 和 Sundar Pichai 给予指导和支持。我们也感谢 Google DeepMind、Google Cloud、Google Labs、Google Research 及其他产品部门的合作团队，让由 AlphaEvolve 驱动的应用和产品得以落地。"
+    ]
+  ]
+}

@@ -4,7 +4,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlsplit, parse_qs
 from pathlib import Path
 from functools import lru_cache
-import argparse, webbrowser, json, threading, re, unicodedata, sys, urllib.request
+import os, tempfile, argparse, webbrowser, json, threading, re, unicodedata, sys, urllib.request
 ROOT=Path(__file__).resolve().parent
 CACHE=ROOT/'.cache'
 def load(path, fallback=None):
@@ -17,6 +17,40 @@ extra_english=load(CACHE/'supp.en.json',{})
 side_text=load(CACHE/'nested.json',{})
 side_zh=load(CACHE/'nested.zh.json',{})
 published=load(ROOT/'data/pages.json',{}).get('articles',{})
+PRIVATE=Path(os.environ.get('LAB_PRIVATE_DIR') or ROOT/'private')
+FAVORITES=PRIVATE/'favorites.json'
+favorites_lock=threading.Lock()
+
+def favorites(update=None):
+    with favorites_lock:
+        ids=load(FAVORITES,[]) if FAVORITES.exists() else []
+        if not isinstance(ids,list) or not all(isinstance(i,str) for i in ids):
+            raise RuntimeError('Invalid favorites file')
+        if update is not None:
+            before=list(ids)
+            if 'import' in update:
+                for i in update['import']:
+                    if i in index and i not in ids: ids.append(i)
+            elif update['saved']:
+                if update['id'] not in ids: ids.insert(0,update['id'])
+            elif update['id'] in ids:
+                ids.remove(update['id'])
+            if before!=ids:
+                PRIVATE.mkdir(mode=0o700,parents=True,exist_ok=True)
+                # Replace the entire file only after the new version is on disk.
+                with tempfile.NamedTemporaryFile(mode='w',encoding='utf8',dir=PRIVATE,delete=False) as file:
+                    try:
+                        json.dump(ids,file,indent=2)
+                        file.write('\n')
+                        file.flush()
+                        os.fsync(file.fileno())
+                        file.close()
+                        os.replace(file.name,FAVORITES)
+                    finally:
+                        Path(file.name).unlink(missing_ok=True)
+        return {'ids':[i for i in ids if i in index]}
+
+
 def manuscript(id):
     v=load(CACHE/'books'/(id+'.json'))
     if not v:
@@ -35,7 +69,7 @@ def status(item):
     skipped=sum(omitted(item['id'],n,t) for n,t in enumerate(v.get('blocks',[])))
     skipped+=sum('未译' in t for n,k,t in published.get(item['id'],{}).get('prefaces',[]) if n<done)
     state=dict(ready=ready,done=done,count=count,skipped=skipped)
-    if item.get('classic') and done>item['jump']:
+    if 'jump' in item and done>item['jump']:
         state['heading']=v['blocks'][item['jump']]
     return state
 def body(id):
@@ -93,19 +127,45 @@ class Reader(BaseHTTPRequestHandler):
         self.send_header('Content-Length',str(len(data)))
         self.send_header('X-Content-Type-Options','nosniff')
         self.send_header('Referrer-Policy','no-referrer')
-        self.send_header('Content-Security-Policy',"default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data: https://assets.claude.com https://images.ctfassets.net https://alignment.anthropic.com https://cdn.openai.com https://cdn.sanity.io https://www.anthropic.com https://institute.anthropic.com https://openai.com https://deploymentsafety.openai.com; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'")
+        self.send_header('Content-Security-Policy',"default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data: https://assets.claude.com https://images.ctfassets.net https://alignment.anthropic.com https://cdn.openai.com https://cdn.sanity.io https://www.anthropic.com https://institute.anthropic.com https://openai.com https://deploymentsafety.openai.com https://antigravity.google https://lh3.googleusercontent.com https://storage.googleapis.com https://research.google https://deepmind.google https://img.youtube.com https://blogger.googleusercontent.com; media-src https://storage.googleapis.com https://antigravity.google; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'")
         self.end_headers()
         if self.command!='HEAD': self.wfile.write(data)
     def api(self,data,code=200):self.reply(data,'application/json',code)
+    def favorites_reply(self,update=None):
+        try: result=favorites(update)
+        except (ValueError,OSError,RuntimeError):
+            return self.api({'error':'无法读取或保存本机收藏，原文件已保留'},500)
+        self.api(result)
+    def do_POST(self):
+        if self.path!='/api/favorites':return self.api({},404)
+        host=self.headers.get('Host','')
+        expected={f'{name}:{self.server.server_port}' for name in ('localhost','127.0.0.1')}
+        if host not in expected or self.headers.get('Origin')!='http://'+host:return self.api({},403)
+        if self.headers.get_content_type()!='application/json':return self.api({},415)
+        try:
+            size=int(self.headers.get('Content-Length','0'))
+            if not 0<size<=128000:return self.api({},413)
+            value=json.loads(self.rfile.read(size))
+        except (ValueError,RecursionError):return self.api({},400)
+        if not isinstance(value,dict):return self.api({},400)
+        if set(value)=={'import'}:
+            values=value['import']
+            if not isinstance(values,list) or not all(isinstance(i,str) for i in values):return self.api({},400)
+        elif set(value)=={'id','saved'}:
+            if type(value['saved'])!=bool or not isinstance(value['id'],str) or value['id'] not in index:return self.api({},400)
+        else:return self.api({},400)
+        return self.favorites_reply(value)
+
     def do_HEAD(self): self.do_GET()
     def do_GET(self):
         path=urlsplit(self.path)
         if self.headers.get('Host','').split(':')[0] not in {'localhost','127.0.0.1'}:return self.api({},403)
         p=path.path
-        assets={'/pages.json':('../data/pages.json','application/json'),'/':('index.html','text/html'),'/reader.js':('reader.js','text/javascript'),'/art.js':('art.js','text/javascript'),'/style.css':('style.css','text/css'),'/icon.svg':('icon.svg','image/svg+xml'),'/articles.json':('../data/articles.json','application/json')}
+        assets={'/library.js':('library.js','text/javascript'),'/library.css':('library.css','text/css'),'/pages.json':('../data/pages.json','application/json'),'/':('index.html','text/html'),'/reader.js':('reader.js','text/javascript'),'/art.js':('art.js','text/javascript'),'/style.css':('style.css','text/css'),'/icon.svg':('icon.svg','image/svg+xml'),'/articles.json':('../data/articles.json','application/json')}
         if p in assets:
             filename,mime=assets[p]
             return self.reply((ROOT/'public'/filename).read_bytes(),mime)
+        if p=='/api/favorites':return self.favorites_reply()
         if p=='/api/health':return self.api({'name':'lab-reader','count':len(articles)})
         if p=='/api/library':return self.api([dict(x,**status(x)) for x in articles])
         if p=='/api/search':return self.api(find(parse_qs(path.query).get('q',[''])[0]))
@@ -131,6 +191,7 @@ if __name__=='__main__':
                     print('本地阅读站已启动',url);sys.exit(0)
         except Exception:pass
         sys.exit('端口已占用，请用 --port 8766 选择其他端口。')
+    url='http://127.0.0.1:%d/'%server.server_port
     print('私人中文阅读站',url,'· 按 Control+C 退出',flush=True)
     if args.open: threading.Timer(.45,webbrowser.open,args=(url,)).start()
     try:server.serve_forever()

@@ -20413,6 +20413,852 @@
         ]
       ],
       "cover": "https://images.ctfassets.net/kftzwdyauwt9/74b55508-ca20-4414-7d7d90d1aa00/630cd642794e591a722290cc342f47b6/our-approach-to-alignment-research.png?w=1280&h=900&fit=fill"
+    },
+    "52cf3ca1129d8ab5": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif"
+    },
+    "dfb12c3f85ead756": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png"
+    },
+    "908cfff2df0caa01": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
+    },
+    "907da1cd29727012": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
+    },
+    "ea2f6250042c9b36": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif"
+    },
+    "97468ff51b265be9": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif"
+    },
+    "eb18a02d6be740e2": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif"
+    },
+    "5333c8c95fdbd25e": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png"
+    },
+    "c3b59dc5a5a6dfe3": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png"
+    },
+    "056234a9e40888ec": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png"
+    },
+    "852ae66f47e66952": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png"
+    },
+    "e8ade8d5cf9c3da9": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg"
+    },
+    "5b91da256f36ad75": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning1-UserMediatedReality.png"
+    },
+    "8a952e6dea4cd375": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepCrossAttention1_Banner.gif"
+    },
+    "84a578f05a50fce6": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Duplex1-TasksInGeminiHero.png"
+    },
+    "42a47f4c360b7d6e": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/QuantumContextuality1-MagicSquareGame.png"
+    },
+    "e2307d7e10d03920": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
+      "figures": [],
+      "author": "Vahab Mirrokni, Google Fellow and VP, Google Research",
+      "videos": [
+        [
+          32,
+          "https://storage.googleapis.com/gweb-research2023-media/media/AntigravityTeamwork_HillClimbing_1x.mp4",
+          0.7743
+        ]
+      ]
+    },
+    "c608eba2d1b2d865": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png"
+    },
+    "009b316662ff4c3f": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png"
+    },
+    "f65775ad44370722": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Hypertension1_Overview.png"
+    },
+    "18868753b53dd265": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png"
+    },
+    "e97319d8730a2e80": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/LLMSleep_Cover.jpg"
+    },
+    "30a34d758ba63be2": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png"
+    },
+    "27c0a5d3fc255134": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png"
+    },
+    "9394bb5d588b9fd8": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AutonomousWetLabs_Cover.gif"
+    },
+    "6e6aab638b2a9ab0": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg"
+    },
+    "b5f10d8395692173": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg"
+    },
+    "f4c3b9d58e154e81": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/EarthAITechReport1_Overview.gif"
+    },
+    "5c27d8596f5d5deb": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/BetterWork2-AverageRedliningScore.png"
+    },
+    "d100e7052f5d6239": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/PDFMPublicHealth1-hero.jpg"
+    },
+    "93854539beed00db": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/PrivacySecurity_ContextualAngle2-ModelOverview.png"
+    },
+    "13a08db808bbe118": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/ProvablyPrivateLearning2-Data_Curves.png"
+    },
+    "b05df22ee8988874": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/DiffusionController_hero.gif"
+    },
+    "813cd9f4296a9ed0": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AI-video-co-director_hero.jpg"
+    },
+    "8bc15d2d1c9f7dbc": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/middle-mile_logistics2-LifeOfShipment.png"
+    },
+    "9a68e948c26f7b48": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/LearningInteractives4_Library.png"
+    },
+    "acfc7f548a899d3e": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Retrieve-for-Train_hero.png"
+    },
+    "08a3d9b2900ccf7d": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/ToolGrad1_teaser.png"
+    },
+    "9864db7c0affa455": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/BBJ_GenomicPrediction5-UniqueGeneticTraits.png"
+    },
+    "7fd820e1b998b43e": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Male-Fruit-Fly-Brain-Map-hero.jpg"
+    },
+    "9d08610d0aa41c2f": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/MAPL-EMIT-overview-hero.png"
+    },
+    "dea1017d6754b207": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/TimesFM31_Architecture.png"
+    },
+    "c5b24f7b84897b1a": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/PlanetaryPredictionEngine_Cover.png"
+    },
+    "05cc66113318e80d": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/GlucoFM1_Overview.png"
+    },
+    "b10425dbb6909dfa": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgentHands5_Workflow.png"
+    },
+    "6307133702148d12": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Biomarker-Discovery-Framework-1.png"
+    },
+    "e1b962a17419559b": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/MobilityPOIs_Hero.png"
+    },
+    "f987f977374481b4": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/PhotoScanIR_Overview.png"
+    },
+    "503d2ff076e3c25f": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/KnowledgeProfiling1_Overview.png"
+    },
+    "695b538e38b8d190": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AMIE_Video-hero.png"
+    },
+    "b718c754e1fc2a84": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Science-One-1-final.png",
+      "figures": [
+        [
+          11,
+          "https://storage.googleapis.com/gweb-research2023-media/images/Science-One-1-final.width-1250.png",
+          2.3191
+        ],
+        [
+          18,
+          "https://storage.googleapis.com/gweb-research2023-media/images/Science-One-2.width-1250.jpg",
+          2.49
+        ],
+        [
+          22,
+          "https://storage.googleapis.com/gweb-research2023-media/images/Science-One-3-Final.width-1250.png",
+          4.4643
+        ],
+        [
+          24,
+          "https://storage.googleapis.com/gweb-research2023-media/images/Science-One-4-Final.width-1250.png",
+          3.655
+        ]
+      ],
+      "author": "Rui Meng, Research Scientist, and Tomas Pfister, Director, Google Cloud",
+      "report": "https://arxiv.org/abs/2505.04021"
+    },
+    "3cf71528e601f2c6": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/SymptomAI1_Overview.png"
+    },
+    "e6d40de049c53b83": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/RL_for__QEC-2.png"
+    },
+    "0877aa60b576cb39": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Interpolation-effect-1.gif"
+    },
+    "fe4b92f86d70ac26": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/hero_blog_sensorfm.png"
+    },
+    "7133420019ec8821": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/NetworkAwareRouting_HeroStill.png"
+    },
+    "b92dd0b94679a471": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/Heat-Resilience-1.png"
+    },
+    "09003992a429ebe5": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/TabFM1_Hero.png"
+    },
+    "773726e7ec977d1e": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/MTP1_Architecture.png"
+    },
+    "fe65f971944b7e37": {
+      "cover": "https://antigravity.google/assets/image/blog/holiday-virtual-fireplace-wide.png?v=8ae9a33c",
+      "square": "https://antigravity.google/assets/image/blog/holiday-virtual-fireplace-square.png?v=1058d9e6"
+    },
+    "f682d34f781e478a": {
+      "cover": "https://antigravity.google/assets/image/blog/antigravity-mobile-wide.png?v=cd1bda78",
+      "square": "https://antigravity.google/assets/image/blog/antigravity-mobile-square.png?v=dd29cb54"
+    },
+    "7f5da9bdb51d65f6": {
+      "cover": "https://antigravity.google/assets/image/blog/gemini-helium-wide.png?v=483c7447",
+      "square": "https://antigravity.google/assets/image/blog/gemini-helium-square.png?v=105fcf17"
+    },
+    "01ab685ac3b9c111": {
+      "cover": "https://antigravity.google/assets/image/blog/agent-view-in-antigravity-cli-wide.png?v=20b10729",
+      "square": "https://antigravity.google/assets/image/blog/agent-view-in-antigravity-cli-square.png?v=df9c77c8"
+    },
+    "097f8d2f5ca40b5a": {
+      "cover": "https://antigravity.google/assets/image/blog/accelerating-simulation-engines-wide.png?v=8801fd6b",
+      "square": "https://antigravity.google/assets/image/blog/accelerating-simulation-engines-square.png?v=a71ca1e9"
+    },
+    "a18b9ff23bddb289": {
+      "cover": "https://antigravity.google/assets/image/blog/exploring-enzyme-sequence-structure-space-wide.png?v=89b951ae",
+      "square": "https://antigravity.google/assets/image/blog/exploring-enzyme-sequence-structure-space-square.png?v=ff904110"
+    },
+    "240245c2df6c5d89": {
+      "cover": "https://antigravity.google/assets/image/blog/gemini-extends-protein-structure-prediction-wide.png?v=9a40da0f",
+      "square": "https://antigravity.google/assets/image/blog/gemini-extends-protein-structure-prediction-square.png?v=236cdb0a"
+    },
+    "2630f56aaa4dc9ed": {
+      "cover": "https://antigravity.google/assets/image/blog/blog-nano-banana-3-wide.png?v=67d0a0b3",
+      "square": "https://antigravity.google/assets/image/blog/blog-nano-banana-3-square.png?v=c2e2bd44"
+    },
+    "de3107dfcb57268b": {
+      "cover": "https://antigravity.google/assets/image/blog/teamwork-codebase-optimization-wide.png?v=7b677570",
+      "square": "https://antigravity.google/assets/image/blog/teamwork-codebase-optimization-square.png?v=2f05e91f",
+      "figures": [],
+      "author": "The Antigravity & Google Research Team"
+    },
+    "c967f6e8c1d41a2e": {
+      "cover": "https://antigravity.google/assets/image/blog/leveling-up-game-development-wide.png?v=227cc9d0",
+      "square": "https://antigravity.google/assets/image/blog/leveling-up-game-development-square.png?v=67b6ca4b"
+    },
+    "14ac0f25f8f8bd50": {
+      "cover": "https://antigravity.google/assets/image/blog/mcp-apps-in-antigravity-wide.png?v=b900b1a1",
+      "square": "https://antigravity.google/assets/image/blog/mcp-apps-in-antigravity-square.png?v=cb1bdf33"
+    },
+    "e00f9fbc9656008f": {
+      "cover": "https://antigravity.google/assets/image/blog/plugin-ecosystem-momentum-wide.png?v=866d2053",
+      "square": "https://antigravity.google/assets/image/blog/plugin-ecosystem-momentum-square.png?v=38d64751"
+    },
+    "5ca24160586a5219": {
+      "cover": "https://antigravity.google/assets/image/blog/4-Neon---Wide.png?v=ee793fd4",
+      "square": "https://antigravity.google/assets/image/blog/4-Neon---Square.png?v=09e69091"
+    },
+    "d7e80ea809e6c296": {
+      "cover": "https://antigravity.google/assets/image/blog/4-Hydrogen---Wide.png?v=863e598e",
+      "square": "https://antigravity.google/assets/image/blog/4-Hydrogen---Square.png?v=de2d3a38",
+      "figures": [],
+      "author": "The Antigravity Team",
+      "videos": [
+        [
+          1,
+          "https://antigravity.google/assets/video/antigravity-app-orchestrator-walkthrough-v10.mp4",
+          2.2727
+        ],
+        [
+          7,
+          "https://antigravity.google/assets/video/hydrogen-carbon-bug-triage-demo.mp4",
+          1.7778
+        ],
+        [
+          9,
+          "https://antigravity.google/assets/video/hydrogen-code-maintenance-demo.mp4",
+          1.7778
+        ]
+      ]
+    },
+    "fe8935d283297e9a": {
+      "cover": "https://antigravity.google/assets/image/blog/4-Carbon---Wide.png?v=53cd9f33",
+      "square": "https://antigravity.google/assets/image/blog/4-Carbon---Square.png?v=54e2036d",
+      "figures": [],
+      "author": "The Antigravity Team",
+      "videos": [
+        [
+          4,
+          "https://antigravity.google/assets/video/swarm-blog-01-coordinator-board.mp4",
+          1.7778
+        ],
+        [
+          7,
+          "https://antigravity.google/assets/video/swarm-blog-02-sidepane-tabs.mp4",
+          1.7778
+        ],
+        [
+          9,
+          "https://antigravity.google/assets/video/swarm-blog-03-model-pinning.mp4",
+          1.7778
+        ]
+      ]
+    },
+    "040d6b3be0a1a1d1": {
+      "cover": "https://antigravity.google/assets/image/blog/antigravity-for-knowledge-work-wide.png?v=2fc17d55",
+      "square": "https://antigravity.google/assets/image/blog/antigravity-for-knowledge-work-square.png?v=d72c3b51"
+    },
+    "06b642079806f80e": {
+      "cover": "https://antigravity.google/assets/image/blog/voice-mode-in-antigravity-wide.png?v=2e2e5020",
+      "square": "https://antigravity.google/assets/image/blog/voice-mode-in-antigravity-square.png?v=17d85ae3"
+    },
+    "264e23a15862b094": {
+      "cover": "https://antigravity.google/assets/image/blog/translating-fortran-to-rust-wide.png?v=099dbe7b",
+      "square": "https://antigravity.google/assets/image/blog/translating-fortran-to-rust-square.png?v=4345cac5",
+      "figures": [
+        [
+          2,
+          "https://img.youtube.com/vi/biOWEPYyS5c/maxresdefault.jpg",
+          1.7778
+        ]
+      ],
+      "author": "Dan Gruhl, Principal Engineer AI R&D, Google AI & Infrastructure · Prashant Nair, GPM AI R&D, Google AI & Infrastructure",
+      "embeds": [
+        [
+          2,
+          "https://www.youtube.com/embed/biOWEPYyS5c",
+          1.7778
+        ]
+      ]
+    },
+    "4434dd57e3f9d4a6": {
+      "cover": "https://antigravity.google/assets/image/blog/plugin-marketplace-wide.png?v=fcfd8007",
+      "square": "https://antigravity.google/assets/image/blog/plugin-marketplace-square.png?v=138c307c"
+    },
+    "284abca01fb665a0": {
+      "cover": "https://antigravity.google/assets/image/blog/4-Argon---Wide.png?v=7010376b",
+      "square": "https://antigravity.google/assets/image/blog/4-Argon---Square.png?v=d093c86b"
+    },
+    "bf694c30da566160": {
+      "cover": "https://antigravity.google/assets/image/blog/4-Argon---Wide.png?v=7010376b",
+      "square": "https://antigravity.google/assets/image/blog/4-Argon---Square.png?v=d093c86b"
+    },
+    "c9dcdce6c786df94": {
+      "cover": "https://antigravity.google/assets/image/blog/Custom_Agents_in_Plugins.png?v=791b304d",
+      "square": "https://antigravity.google/assets/image/blog/Custom_Agents_in_Plugins_1x1.png?v=4ea2b3d7"
+    },
+    "4bfda8d7a9255152": {
+      "cover": "https://antigravity.google/assets/image/blog/3.8-Flash---Wide.png?v=ca03f6d2",
+      "square": "https://antigravity.google/assets/image/blog/3.8-Flash---Square.png?v=34be39da"
+    },
+    "6b0f99ec695480ad": {
+      "cover": "https://antigravity.google/assets/image/blog/teamwork-wide.png?v=27cb6e30",
+      "square": "https://antigravity.google/assets/image/blog/teamwork-square.png?v=ae15565d",
+      "figures": [
+        [
+          13,
+          "https://antigravity.google/assets/image/blog/teamwork-patterns-grid.svg",
+          3.2432
+        ],
+        [
+          23,
+          "https://antigravity.google/assets/image/blog/teamwork-distributed-coding-flow.svg",
+          3.6063
+        ],
+        [
+          34,
+          "https://antigravity.google/assets/image/blog/teamwork-long-proof-architecture.svg",
+          1.8793
+        ],
+        [
+          54,
+          "https://antigravity.google/assets/image/blog/teamwork-argos-boom-cycle-alignment.svg",
+          1.7647
+        ],
+        [
+          56,
+          "https://antigravity.google/assets/image/blog/teamwork-cpu-stats.svg",
+          4.5714
+        ],
+        [
+          57,
+          "https://antigravity.google/assets/image/blog/teamwork-argos-boot.gif",
+          1.8158
+        ],
+        [
+          63,
+          "https://antigravity.google/assets/image/blog/teamwork-eigen-stats.svg",
+          4.5714
+        ]
+      ],
+      "author": "The Antigravity Team"
+    },
+    "8a15695f2ffbc8a5": {
+      "cover": "https://antigravity.google/assets/image/blog/visualizing-with-antigravity-wide.png?v=58f251d1",
+      "square": "https://antigravity.google/assets/image/blog/visualizing-with-antigravity-square.png?v=839df11e"
+    },
+    "4f53f9286c5f8a76": {
+      "cover": "https://antigravity.google/assets/image/blog/VSC-Blog-Wide.png?v=d3c11963",
+      "square": "https://antigravity.google/assets/image/blog/VSC-Blog-1x1.png?v=774d3263"
+    },
+    "090075e45264ddc5": {
+      "cover": "https://antigravity.google/assets/image/blog/remote-control-wide.png?v=347eaaef",
+      "square": "https://antigravity.google/assets/image/blog/remote-control-square.png?v=767753d4"
+    },
+    "51b6521f4a585c04": {
+      "cover": "https://antigravity.google/assets/image/blog/AGY-Enterprise---Wide.png?v=a8d3a647",
+      "square": "https://antigravity.google/assets/image/blog/AGY-Enterprise---Square.png?v=fa52f622"
+    },
+    "06c16aefee812227": {
+      "cover": "https://antigravity.google/assets/image/blog/IDE-Extensions-Wide.png?v=7f375497",
+      "square": "https://antigravity.google/assets/image/blog/IDE-Extensions-Square.png?v=4563f7ed"
+    },
+    "c19ea215e9d4e010": {
+      "cover": "https://antigravity.google/assets/image/blog/3.7-Flash---Wide.png?v=f03546c7",
+      "square": "https://antigravity.google/assets/image/blog/3.7-Flash---Square.png?v=747496ec"
+    },
+    "250c46fdfeb217a3": {
+      "cover": "https://antigravity.google/assets/image/blog/Custom_Agents_Blog_Wide.png?v=d9c0f144",
+      "square": "https://antigravity.google/assets/image/blog/Custom_Agents_Blog_1x1.png?v=ed9e3185"
+    },
+    "f91d26030a32a634": {
+      "cover": "https://antigravity.google/assets/image/blog/3.6-Flash---Wide.png?v=274ceaa8",
+      "square": "https://antigravity.google/assets/image/blog/3.6-Flash---Square.png?v=0dac6c85"
+    },
+    "bbc9f70e777a5d3f": {
+      "cover": "https://lh3.googleusercontent.com/-q30ArEXJuUgsgVdySV6cphpRb-NeWio48-It-LrqlQTNcZ9mt31WvIuH7Qr6Pg6eHztUhKNMMds1DWWO5fp-LIDzHcAQjSDAEgSL2-UzwVhhAeA=w2464-h2464-n-nu"
+    },
+    "405742c61e44c0a9": {
+      "cover": "https://lh3.googleusercontent.com/7F1b4b8rblmE8Oof5Zl2yGB8shb6sHSv4fjTRuVv53Bnj2RLmFWKBvKrZG6ZETAz6UlpCWQEzBwi_X_p-9KvThkjzZCqb18El16mY7FP7YV0Esv8KpQ=w704-h704-n-nu"
+    },
+    "aca19848d698d837": {
+      "cover": "https://lh3.googleusercontent.com/7aCnjhavtfc5Ay1BDu4fxZ8x_s4M52kJ6f_IKTXmGKzLItIzmTbBuMhSHd4ZvW53Gl22diFCZ2F5mL9bKscPMWhxRkdX0OEjxiDKhAbNrD9mb3mFng=w704-h704-n-nu"
+    },
+    "624afa75f327c5f9": {
+      "cover": "https://lh3.googleusercontent.com/FpsIRBmLy0GGmtCoom7VHHqdP4oJIxt443kJKcG5aB61XwsjGr75ZggzUa75Lk8XHssQe5ZCDOQpAIIw_TerTqWSbUlRdKhm6VSeZxNUi4YK-GBJ=w704-h704-n-nu"
+    },
+    "c876e3b0ceac1fe4": {
+      "cover": "https://lh3.googleusercontent.com/Ivq8Ek-S3485FD76HN280bWgcq6H0ciz1WHUBWsvo-ViMgVAQ0UNn1j50TQxdIOxrUb1B5sMk_LN0hTwe-a6795DLT8FezV3j5N8b6VTcoT7uTpt=w704-h704-n-nu"
+    },
+    "4301242bde4fbe09": {
+      "cover": "https://lh3.googleusercontent.com/xcbQFuwaolnryPDwoBAwrMXaxysA_qoRPdHgiq4Ifx3bYrQEuEdSGucCT03d9_7yLkaFyCHaUyBK7GLMYyzCKsdgRO-IL4fkueA4AsG63l8xpscM=w704-h704-n-nu"
+    },
+    "a97f5886210b8742": {
+      "cover": "https://lh3.googleusercontent.com/e_bsTdK0Io5-sk4-FVF3DhP4DEhazdjx03Riu77Dv28qBfLOMC1fm9j3QoID4v6GH0VzFpe3kNxZTwkfOiOPrwuvHjh-do9hH6HahQqgvTub8Am6-A=w704-h704-n-nu"
+    },
+    "7ca95df875c0ffa1": {
+      "cover": "https://lh3.googleusercontent.com/nB4b3FncWVK9gQpy0oqhNVbyVrP2c-9h2-xuU7S69r__qpSIOwUgM_EDIRYueuqFPskYdCZizZZILIzPhfDeAYTkWMjEIu08A1DyGoAfpvCefnNpPQ=w704-h704-n-nu"
+    },
+    "3ac70b86c0c6f108": {
+      "cover": "https://lh3.googleusercontent.com/hjVJ_DCvG6EK4xzntEFDdUHQLwZzKA010wSbB89bMv4rv8_5uqrgRToV5ZHMZ_pMpqedTm_5cyovi1PSm_QEHu9bufum7LVt8R4k5PrmCnfP1RysYw=w704-h704-n-nu"
+    },
+    "f3b98ebd5cc3efb0": {
+      "cover": "https://lh3.googleusercontent.com/UhaKClhxVJgYe6pWObD0Cp9Pj7zyDKoiFZeFQ4KO71orBchfNJjiRcT0mAD48k7DfRYiqCx_3Drj_nY04vJLfFxfEWwtnJ42w-64l0HlNbT5HivNKzw=w704-h704-n-nu"
+    },
+    "7bf182a7c57873d1": {
+      "cover": "https://lh3.googleusercontent.com/hb_1CSmQJu2tUdZBWLF4Z5cwDv6WjmYWo8AmX8erR8de-t3la2aPJnu5_LUFjEjjXrY5FG9MgZvt-f8NQthnVMr2FnoyzYp9AWqHiPWj9ANwWP4osQ=w704-h704-n-nu"
+    },
+    "8914fd3ef0b5b92c": {
+      "cover": "https://lh3.googleusercontent.com/4CeGh_U5VAfM-1_0atJJmp9DCK4JZQWy7LCrfz1FTqnoNOfZX8Wj4mKDEnX6hh60np8dAfSlGhXv_1UU-bA7Qr-5vahq5VABC1cg00NEbeFuVrpK=w704-h704-n-nu"
+    },
+    "aefb1c9234289f7f": {
+      "cover": "https://lh3.googleusercontent.com/xFUyASv-R744VgvqSAbZVi-r-O02_a2mmM0wcngFeTKqcPo7ndkN-dLqmDDzZRbwmVt7LJS1q9pSN3q1cQVOwB29lA50jgt2pvhaxRC4Cw_hf0qQmTc=w704-h704-n-nu"
+    },
+    "8a3a6b050a30c2cc": {
+      "cover": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw"
+    },
+    "616293296550946f": {
+      "cover": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w1200-h630-n-nu-rw"
+    },
+    "895b540db6a8889e": {
+      "cover": "https://lh3.googleusercontent.com/Yexrg5d1JVn8epZOBbKvnM0ddHAuH3qAHTZMLX5FDetjzTRH-zr5u9bxLAC8zhQ7oru9-l8V6YoaspGeLFyBW0JqQ8aSGXo4b-r4zIR1S6yqYAkFAFg=w704-h704-n-nu"
+    },
+    "be0aed2f51056a6d": {
+      "cover": "https://lh3.googleusercontent.com/2Za-dQQBnlE1tUVsI70tY7WINqgsa_eE0Cq2MPe5G0P9qyyfDG8SZqdICCVw8eN-cTbKLTM4tT8GuHAQkmuWS1VQ01yWU6t3VszeTvVfNEgz2smJ=w704-h704-n-nu"
+    },
+    "a261d2eee241a886": {
+      "cover": "https://lh3.googleusercontent.com/LIXBN0ot27NEk_mTKSHrCuqkBuX3T7bsPZ_dUrbVgfQDWcPnESgEq09WdFFeq3RnKJJkPyvnvSXzBKLT5zcOTOHTOpQih0SZVt-0c5OxUrrykWKqRA=w704-h704-n-nu"
+    },
+    "1972a6107d7cc016": {
+      "cover": "https://lh3.googleusercontent.com/S1l9eg2lKYKHNipoho2vwZerWUOeWvbrjZwqxdNyKc_Iciynfg-jOxmUkkCPyKnEPCwj_G0Y9auKN_N41MY3juGgrAWQT4fK1tJgm7tR3Av4t90vgQ=w704-h704-n-nu"
+    },
+    "d7c21c501eb23f12": {
+      "cover": "https://lh3.googleusercontent.com/0VI_oqs5V2Rqndmavj5yW2hRtDx77PntoqLbTYnM6N3xArATly0zTFuHz9uiw-o0gAr_u-hC_4Kjej6ZXBfFjuJN9covrBOXudEjOthwvMyeXvEq=w704-h704-n-nu"
+    },
+    "ba0fcf4e325b4115": {
+      "cover": "https://lh3.googleusercontent.com/mrUCctvKVf-rsw6uKDt3zYNL4vCXjmcN8CA3iMSW7rFMcbIQaJkfQZMULSMrAF7xEEvljIIzriOsoAJ8L4IMjwX190HRuT43ZWlbQnsGKtxsXM2fUA=w704-h704-n-nu"
+    },
+    "5b4c18faabadfb38": {
+      "cover": "https://lh3.googleusercontent.com/HyFmD_pBxwQfRWbzB8-ujWBXIyK5Rfw80wj7dNrS9mPJ7jSujWuaiEOSz92KZhRomh1yGpTYUHiYi3XVyDgrH0QxcwB_PJJUD0Y-PXSPMTNPd9Bw=w704-h704-n-nu"
+    },
+    "6b6709b612e5913e": {
+      "cover": "https://lh3.googleusercontent.com/cZ5L3wcNLzIUFPS_4ZfXs4U_p7V2vBd7s-44XyMZkYJ4_ncAHh_Utzu1neFHdDhbHZU202fS_aXLXUabVF9yyfvIMzy1PWqJcGuc7xOkERHx0iCY=w704-h704-n-nu"
+    },
+    "0e9fb0eb84f13acf": {
+      "cover": "https://lh3.googleusercontent.com/_RM48tZHFT0P26BSAt9qEVu7zL340BcO1-Vh1dXVEyTUAL8eyWFuz1JeFqztDASB7dQNDJPe-62fAieZA0pVS7_TaY-QZo_DfF_D856OJIrWtZ5k3g=w704-h704-n-nu"
+    },
+    "485654c1f98a7cdc": {
+      "cover": "https://lh3.googleusercontent.com/KIpRmnVYpYhw0qTIyqHQmsbmT0jXKOgOUUkAWmGCMxp7-uGv_cKhXwjAwze4dskL6VPT-nWQbtDhpfb5rYOb1JGX6C27kFmgip3WvmW_DzeownbuxA=w704-h704-n-nu"
+    },
+    "23c4f130369cb972": {
+      "cover": "https://lh3.googleusercontent.com/UFTBrp1IrRBrc6_f4ibNgtV35iY8F2iTYaqOb1lzR-qZNy-Mb5726xrLKTozohfdZ_3quHe50uyn8z-Wh_Eril_8CVh7py7gH0188sl_EXkoJknlqg=w1200-h630-n-nu-rw"
+    },
+    "59623d61a7aaaf73": {
+      "cover": "https://lh3.googleusercontent.com/jtR8kCh_ettxIC6e5pBrmFfd70t6nX2catsIpZz1VgXxb5Nei4APCtTyvDa5M-ZZRGDIXx-OW3bsOR_qYCR35VkxVsKJRsDoOc1pVA6JvqSEgRLsUg=w704-h704-n-nu"
+    },
+    "a92d7b7ef0e2da4d": {
+      "cover": "https://lh3.googleusercontent.com/zXzTL4NBkrbcxxrUzCZxpGgeZVBSt8sn8otKzDprdA2M-ADmx4a0I1mhPUaaSxeszCDOjCXv1zUJM7ug6LMevVGjSoBM5MOqWF4cAzv5AAuPmkzYgQ=w704-h704-n-nu"
+    },
+    "e960e8891f7d7ad8": {
+      "cover": "https://lh3.googleusercontent.com/D1_wYYitl6a2m7OL1NQrliSy60Re-xjZnwMa8O8Uxj5vRMsoWQYSW6xLqVVxtvbXRHqbq9WSqKuDPt1GP0jGOuJiW0MWusrdjVvEFmCeUw9qNaxO5hU=w704-h704-n-nu"
+    },
+    "8f93170faf71fda6": {
+      "cover": "https://lh3.googleusercontent.com/70qyvjShYrTE4MtNn1N-jr57PkQTy8RwQy5nob-CCkEU3vm2PP3Pf4piLrkhsH6zk7NrEYlwfdtdWnk_o-C5_kFRcSk6bNSMFFCdJ-5R60Hv4wNrdIY=w704-h704-n-nu"
+    },
+    "3b88e63140868036": {
+      "cover": "https://lh3.googleusercontent.com/Xgnc_DxAUS2Fs9H2rokxsYwPnnM_KOkPyPtKm7V2C_sjZ7YS4N1-D6lD8wjYIRQoKaiSwHUXB7qmw77m6FCfHLZenWdNymO7B_JLChlB6ied6emR=w1200-h630-n-nu-rw"
+    },
+    "b76b11a1199f73b7": {
+      "cover": "https://lh3.googleusercontent.com/3NITjmDEcc7_E-1qJgX3yIODMcWUeg0qwyP6kSKvn5nkxpTHmXRmXf6tjRTg7lYE6kmj5KDhMOaqgbvQZzv7SuVWo1EmoYO6wYOAgSOXEiDE1KGC4w=w704-h704-n-nu"
+    },
+    "0fb6a7bf6fd66852": {
+      "cover": "https://lh3.googleusercontent.com/EvxzqdS2RY3IlXsxx4Z-rLv_viC6pyMyH3L1JuXcra7x6r0fUwa41Jf2iYDpJ5D7KCD69YK3OHqEotk5N2OCnGZe04KO33zlUAyCDSMP6h15YuhXoA=w704-h704-n-nu"
+    },
+    "88bebe9674d46295": {
+      "cover": "https://lh3.googleusercontent.com/eTtL2bGQUl4fPkOc6zzMrFUZ2rQ3GIaagY99_WOByK6_jVcxPQaPi4r-dNXQlvsmc7BybqfadCq8PixKcpQy7KIUwwS9HZWoybeDXTRXzyMonY5L=w704-h704-n-nu"
+    },
+    "ed1be8ea5f53c737": {
+      "cover": "https://lh3.googleusercontent.com/gXnjWbofoHv9JhYGAyp8zgseu9m0ARqpAdgMQZJWNs5N1kbn41DbaDu3vYMadug-oo_DASEITtcd6Wy1HDAManWLnhPDdoSKBLCiMFYNE3s8Y94YCA=w704-h704-n-nu"
+    },
+    "651d5d4131fcec8a": {
+      "cover": "https://lh3.googleusercontent.com/rrKVqC17PUkZpX7brCR_yQc5DhFLA2yVbqAace2ZK7kZc6Zb-vC3JoxSyXHHcUkMOjN92FdgC_v3GIy8KB1amFMXT2mDaSIgpDnzEUuvs-3s5HVpnA=w704-h704-n-nu"
+    },
+    "8a18dee8ca8f941c": {
+      "cover": "https://lh3.googleusercontent.com/lyf3K5yXG-fLUy9nS1v4PdNSKxOFjdjnS4h6jGJE0RhgMbzrgwD0ZN6WZyZqrmTin1VKJ_4toVrWIxqnZxSt3TgKW56MvlsbsbdrMNHKNyn1mnsBO8s=w704-h704-n-nu"
+    },
+    "08aa8115cb5d9c89": {
+      "cover": "https://lh3.googleusercontent.com/kbUU_YDDVRysngg9tut9VyQfrJ2y6Eh9rSgQm3QSCZLQ9YJlo9zdaT7KuLtLA8oTnzDrxp3rAZ3EI1RF1iPkPo1hG7B-RzaWX39t61kMYX11m0e8MaQ=w704-h704-n-nu"
+    },
+    "ca359f02283ba726": {
+      "cover": "https://lh3.googleusercontent.com/WLJdKv7tE4868w1-1Ty8mmYBDJw9jL1i3y0JD-Vbzw0nec285oS15KXv8c123-yD0nyNcCeXZTDWYYKf0DtGB8A5XQAyJncR0-nq0CR0baM2CcYR=w704-h704-n-nu"
+    },
+    "1043d9fe80283e6f": {
+      "cover": "https://lh3.googleusercontent.com/43yEnmbG9LGQLUCqn4b3P_Jizvam4mHkdtRaVJSBxw52OCZwW_yP1jUir6QRhGap5N6CVmAVsuWfALEQNqlX88ZMwO7owl6Ru2gvlmHDhMS5jtEI2g=w704-h704-n-nu"
+    },
+    "c99106a5c97c0f28": {
+      "cover": "https://lh3.googleusercontent.com/cPiHdc90V0kuZSUdsiuG7TI0DM5p6M_QOT04_fL-j-2O2SqfEbVXIDl27EDwOr3ftNr-kOdIcRaA_6XDbN-8ioGu-ZDwgReu7xS4GwmSe20eHQRa=w704-h704-n-nu"
+    },
+    "25823e681aab7b46": {
+      "cover": "https://lh3.googleusercontent.com/WLJdKv7tE4868w1-1Ty8mmYBDJw9jL1i3y0JD-Vbzw0nec285oS15KXv8c123-yD0nyNcCeXZTDWYYKf0DtGB8A5XQAyJncR0-nq0CR0baM2CcYR=w704-h704-n-nu"
+    },
+    "825546b9e9e150a7": {
+      "cover": "https://lh3.googleusercontent.com/r61wQF26A6pZ6DA35aCMf8n4G_4EDe_VJ-YYtRIDIF9ZBJLtQesAUCk9HBY7hsZX0qh73DwaA1ZI2dT_k4rkqT8BBZqrg2uknQ0RM0UxSVxlA6XNtA=w704-h704-n-nu"
+    },
+    "68697d8b4a8e1c15": {
+      "cover": "https://lh3.googleusercontent.com/Q6olj2qyqGOV7qw7rYXpC-t4qnu5_6_fiChHps4ItjwnDZ5oMlJAVyFifBnK8hRIj6DrdEjC9fus4ip2zxkaXYSh0Nkmf2ssnAcNG8NkUiRNwgnArms=w704-h704-n-nu"
+    },
+    "445c9f3e3d31d266": {
+      "cover": "https://lh3.googleusercontent.com/N6ojVrsJsW9ZZo-SlMR-DppO8QkWV46sKSUu5kYG3IllcO9uECcnZj_YZ4uP58hEq_um9JPpVLGMr1B7-Od-8KIteexhZEgo-kV75cXS2rRdh3yZHmY=w704-h704-n-nu"
+    },
+    "ef239918f16e1482": {
+      "cover": "https://lh3.googleusercontent.com/keaZAZ2Y2ae9bUpBxKNlVo6wgyYFHvLv8jsi40tOJAcizgPoN1h7L3J8z_hDr5NWR2AI7HehioDAZVP62nVzCgiuJZMMowjCfV9BogBfcCoZiS2l=w704-h704-n-nu"
+    },
+    "5cd085900610be52": {
+      "cover": "https://lh3.googleusercontent.com/6M3Icp_yHwf9ynxQTJOrR4igQahQLmLHUI4O6z-vzfqLGE9snLkCnVFQ4fOn2jR5ApUG3RD8bwnGZDQdXYENh0LE06fN3HPInE1zwkqyH-gcQ9AO=w704-h704-n-nu"
+    },
+    "6ea4b2dafda1ebb5": {
+      "cover": "https://lh3.googleusercontent.com/xfwgJekPTaG8z1XX-yeReIoMaEo3DQuemQ2GZMwmL3cr4qx9L34GHhhnDYHd497diNtXx2CY2nwV6Dvlak2ftJIeYwqcyGwcarkm9QtRk368Dnfahw=w704-h704-n-nu"
+    },
+    "f0dc85dcc6d3444f": {
+      "cover": "https://lh3.googleusercontent.com/FzmosgmmTRGnSxbVB4Uub9VHNWGtqTq5rHOQ-VOFRgAaehrn6_AzEYqdD5vFhP57ZpSuOvG7Yrbst-HSp-y_mzNRpiNFC5iq7_Up30g7eGUfT1o2=w1440-h810-n-nu",
+      "figures": [
+        [
+          7,
+          "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/QIliP0rsPdITCeVJ/Double_blind_evals_diagram.svg",
+          1.778
+        ]
+      ],
+      "author": "William Isaac, Sol Messing and Kristian Lum",
+      "sources": [
+        [
+          2,
+          "https://mlcommons.org/2026/08/double-blind-reliability-evaluation/"
+        ],
+        [
+          2,
+          "https://cloud.google.com/blog/products/identity-security/verifiable-trust-in-the-ai-era-whats-new-in-confidential-computing"
+        ],
+        [
+          8,
+          "https://cloud.google.com/security/products/confidential-computing"
+        ],
+        [
+          11,
+          "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf"
+        ]
+      ],
+      "report": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf"
+    },
+    "7c81afa81614f7d1": {
+      "cover": "https://lh3.googleusercontent.com/Xj0KjI12CemvPjyD8jXuWmXc9cr21g1lPGYke6u5Hj-l3G-MZTi_Gj_Ppd_PeQ4MJp4IVrLNqw__cUAkPs27B2KcrRLqsWt6rkyc0kPFFdRvCCE=w704-h704-n-nu"
+    },
+    "76900827bd8bbfff": {
+      "cover": "https://lh3.googleusercontent.com/OUICHt7DFQ6V9d86vTbgboDaq0rMBz4hzJC1INcSS7m_q7UHGf6xJ8SVNOiZHGd4bUg2ZX0nPIbdq_gBesT5N_VlY_Q5z0K6CqD79PmPdRREEMBDEyw=w704-h704-n-nu"
+    },
+    "48a389c50c9bee68": {
+      "cover": "https://lh3.googleusercontent.com/tBI6-ZZLxYH6s9UCPq2btrZlBozjwqcAu9MIJ6HFetPdO423ciDaEAyd_hyk2bYJgQHWsNTxRVCpZsSfC7pbR6l02pUtvT5CYOSnHDN9OmC84fwI=w704-h704-n-nu"
+    },
+    "c26c8d5a4e90c678": {
+      "cover": "https://lh3.googleusercontent.com/YEc-qhU3etb2bA0KedExi_WGgygp26pyKr5lnjEoeNx-ZHrucb-tzYIt-8BJ74BzXyhffhRJhnB8hAP_LYv_LM3rsMQMWuoFrEaPXLIqa-veEb3vJQ=w704-h704-n-nu"
+    },
+    "ebc5821a44c45c7a": {
+      "cover": "https://lh3.googleusercontent.com/58rJh7GdB5KPekQcHXlhOY2LOz_w8U5nDvBwWxbHwfygYcNHqjaAdR-79c0xD_eavluhKEyCnV7ABiMDqcrgLJlku1u_qRGz0RbTpPA1znWGjuI56g=w704-h704-n-nu"
+    },
+    "a27bdeca48290216": {
+      "cover": "https://lh3.googleusercontent.com/rqQt2pJ2zKizyUuFJo7xLJt0-7UPpiefAtFVnTflDRmF0HbqTFZUhVqmyQ_kgZPlJZVRy6xoItAULvSKzHOcdUmrhzq8RiCzzWAnxWflo9XeStIM6w=w704-h704-n-nu"
+    },
+    "bba16244a7af23a2": {
+      "cover": "https://lh3.googleusercontent.com/4CxjUkuiQGzGGUcfq1B4p4UlrkvWudJYnlSiOy1sMK2DaSh2hsNP8eY8wB4CvTaJyKmGVdkWt_LCNDZVdeKm0St80zK7Gdjb8fx5I2LVMhrCC9KuNA=w704-h704-n-nu"
+    },
+    "d0cb889714247604": {
+      "cover": "https://lh3.googleusercontent.com/_g7qU7yU3Hi8LESp1J4rL2_KrGRKQvSiKYK6vFk1Lc2iHyfrvJIomsFUVnpmCY2kiTVOV2oXrFBO95ZZ72e9g1c_i7Vzh-Q47QKxI0XTUEvsEDgolWk=w704-h704-n-nu"
+    },
+    "a14760275368889e": {
+      "cover": "https://lh3.googleusercontent.com/zMVCaOJRYtXewrjWCQk_CpryzvT_pDW3e4qVb34EYX6mvmG9zsq5sdLJ-JpPnrF4_ugxXEtYVfiZ8x7U1RLZg9gcRMDRXfiIfJqDUUdvWEL3XKBD=w704-h704-n-nu"
+    },
+    "969044f63ea6bfa4": {
+      "cover": "https://lh3.googleusercontent.com/gnU2ZQXzz_YZh2XOencntTFapbweJ1xqKxE4cA-6H1wD44IITkuHq4TJ8Ya6DC36koSCHz4XeNuzBCVpGGF-ujaBg1i9jqWA41yANpI6tPf63QFxRg=w704-h704-n-nu"
+    },
+    "268e6f2a79ee0b9b": {
+      "cover": "https://lh3.googleusercontent.com/714xJAXeA-c0aVSNbumxTycJ6qcsQwH2ueWUwNHHVuFoTeY7qJa88Eu5R7DTRqvk5vSO5VLdGgqnE1CKyOYqhx-V6uAjpfh234S9yPUHRwK-xmsL7qQ=w704-h704-n-nu"
+    },
+    "16e13c52f7cd02d4": {
+      "cover": "https://lh3.googleusercontent.com/ka3EetvoXUZT51_ccXEYJzDAgOT--neAk5b6tRdoNkMxMl0bcbhzxMlwzDTGffLjerEXw6-HKEiq1nfvOiLxGX6-gWwtOVWDYM3mo8xXzXrotbv-=w704-h704-n-nu"
+    },
+    "13a6d9819972b9b7": {
+      "cover": "https://lh3.googleusercontent.com/GgZKtB6hmnwfQ2qzJ28Rh-O4zc1q6EJLp-dp1EkFEcGOPif9-76KWeb0ey-ua7w4HAgOZEGHrDIAYZ4rRfOMyLcOJ0KKO65MfqDYP2s0DQ87pz2e=w704-h704-n-nu"
+    },
+    "45eaa6368fea0f09": {
+      "cover": "https://lh3.googleusercontent.com/qt3HngHZSSqX3cX9YkydW3VgbgsnvStMmqhVfMazYd3oCJlkhdMl1a9cVtxGWBVPk8xdAEFhH8kvwVA1l-txe6yfq1zW4GnGjCSOMqiiBahVi4OQ=w704-h704-n-nu"
+    },
+    "f854e02452e197ae": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgentScaling3_TaskPerformanceHERO.png",
+      "figures": [
+        [
+          15,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AgentScaling1_Summary.width-1250.png",
+          2.3277
+        ],
+        [
+          18,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AgentScaling2_Comparison.width-1250.png",
+          2.8217
+        ],
+        [
+          20,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AgentScaling3_TaskPerformanceHERO.width-1250.png",
+          1.3554
+        ],
+        [
+          29,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AgentScaling4_Reliability.width-1250.png",
+          2.0556
+        ]
+      ],
+      "author": "Yubin Kim, Research Intern, and Xin Liu, Senior Research Scientist, Google Research",
+      "report": "https://arxiv.org/abs/2512.08296v3"
+    },
+    "682aca50f98353f5": {
+      "cover": "https://lh3.googleusercontent.com/T74nmrfjiYn3BSi9kER7e_aUUiCEbXJv-ADL2NxWUW8tVJScn-sexAu0m5sXe8tLguMOhsvGeueaqmpByjaNB1xf3fAbFY7EdG96qUAVflkt-uxL=w1440-h810-n-nu",
+      "figures": [
+        [
+          7,
+          "https://lh3.googleusercontent.com/mUd0dQneyWkX6ohzKGk0dE4-vJaSgvgYGPFjWC2krhVWILtIiMFkSxz8OWA3ug17ZzUd61rKPuHFWafiuVJ2j9IVFzHSlklrd5ykNk3t_AZno9gXBfU=w1440",
+          1.6
+        ],
+        [
+          11,
+          "https://lh3.googleusercontent.com/1JID6zu5b-zdhv7d9QFqMQa-i6iODWRIc7oBEuRshiQV3T6lZK9NIL0CjpAbvz7NfMBBazNeG0iFCTJA2ZLFY9rZGiciQC__ebpo3DJQhUAUmaODGg=w1440",
+          2.219
+        ]
+      ],
+      "author": "AlphaEvolve team",
+      "videos": [
+        [
+          21,
+          "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/media/Code-Evolution-Illustration_compressed_iUJETbv.mp4#t=0.1"
+        ]
+      ],
+      "sources": [
+        [
+          29,
+          "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf"
+        ],
+        [
+          30,
+          "https://forms.gle/WyqAoh1ixdfq6tgN8"
+        ],
+        [
+          31,
+          "https://colab.research.google.com/github/google-deepmind/alphaevolve_results/blob/master/mathematical_results.ipynb"
+        ]
+      ],
+      "report": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf"
+    },
+    "04549386e189060e": {
+      "cover": "https://lh3.googleusercontent.com/YXkcHuU4mdiaNBTDA903NK3UxDJbpvrqoc9SyASM1mgfn_A7opb76TLpqr1GfUUlEu2Vy3kvJIMAbDC4Wb6HMurA8_e3WeJN5_KTBijzllMZzZnU2w=w1440-h810-n-nu",
+      "figures": [
+        [
+          5,
+          "https://lh3.googleusercontent.com/AQO4-KC1y4l_eOV0jS66QbkoodWyfeeje-4HnoAnFFRgAuBz40WpwS2fbv6cPSnHrudBVPLHVboq4f6u_ZPejTGWJ_9vW1tmrpCSYHyjgLFiryaZtg=w1440-h810-n-nu",
+          1.778
+        ],
+        [
+          7,
+          "https://lh3.googleusercontent.com/xT26k7Gu_Lt0iDD2j_ZOQx2VmaZGH2U4j9vGCzo7cmla2UBefMcw-sQ6-12Dvb1SxDUG1Az4epE1bJg71z5KiYMxkMWdCL5eH9Rg6JiFIloZeWRBev8=w1440-h810-n-nu",
+          1.778
+        ],
+        [
+          11,
+          "https://lh3.googleusercontent.com/bhd0zRY8D-OCMR2gmX8bWQWa2auM6YuqTs1uj_UQKGFBwnqm8V6kkRj99dLZ8iVZjusyM8SS-FnlLRBP_W24nqvOM8aIeEabb6Y-St4I_DeQMtm9eQ=w1440-h810-n-nu",
+          1.778
+        ],
+        [
+          12,
+          "https://lh3.googleusercontent.com/0PyMvA2pLEg69CeZUEWPy4U9D_VU9urOibCixZhsim2RoeC0cbmOMjEjCat0zRj0iN4eS0RSTWJRMjJi70qIxidYDeqjtiKpNWIW2ZWPke3Tr-5i1FM=w1440-h810-n-nu",
+          1.778
+        ]
+      ],
+      "author": "AlphaEvolve team",
+      "videos": [
+        [
+          16,
+          "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/NNmL1hUvjZQiOHC-/alphaevolve_demo_video.webm#t=0.1"
+        ]
+      ]
+    },
+    "a9c2163b7544aa77": {
+      "cover": "",
+      "figures": [],
+      "author": "Tim Genewein, Matija Franklin, Alexander Lerchner, Laurent Orseau, Samuel Albanie, Adam Bales, Cole Wyeth, Stephanie Chan, Iason Gabriel, Joel Z. Leibo, Allan Dafoe, Marcus Hutter, Thore Graepel, Shane Legg",
+      "sources": [
+        [
+          6,
+          "https://arxiv.org/abs/2606.12683"
+        ],
+        [
+          7,
+          "https://arxiv.org/pdf/2606.12683"
+        ]
+      ],
+      "report": "https://arxiv.org/abs/2606.12683"
+    },
+    "f53734a64b2a26c1": {
+      "cover": "",
+      "figures": [],
+      "author": "Stoyan Nikolov, Senior Staff Software Engineer, Google Core, and Siddharth Taneja, Senior Engineering Manager, Google Ads",
+      "videos": [
+        [
+          17,
+          "https://storage.googleapis.com/gweb-research2023-media/media/AI_code_migrations-MP4-1.mp4",
+          1.0
+        ],
+        [
+          23,
+          "https://storage.googleapis.com/gweb-research2023-media/media/AI_code_migrations-MP4-2.mp4",
+          1.7778
+        ]
+      ],
+      "cover_video": "https://storage.googleapis.com/gweb-research2023-media/media/AI_code_migrations-MP4-1.mp4"
+    },
+    "4122cdd5b152f431": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforSE-Hero1.png",
+      "figures": [
+        [
+          13,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AIforSE-Hero1.width-1250.png",
+          1.5723
+        ],
+        [
+          14,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AIforSE-LineGraph2.width-1250.png",
+          1.1944
+        ],
+        [
+          26,
+          "https://storage.googleapis.com/gweb-research2023-media/images/AIforSE-FunnelFinal4.width-1250.png",
+          2.2361
+        ]
+      ],
+      "author": "Satish Chandra, Principal Engineer, and Maxim Tabachnyk, Senior Staff Software Engineer, Core Systems and Experiences",
+      "videos": [
+        [
+          18,
+          "https://storage.googleapis.com/gweb-research2023-media/media/AIforSE-ExampleIDE3.mp4",
+          1.7778
+        ]
+      ]
+    },
+    "32ee4486e4401201": {
+      "cover": "https://storage.googleapis.com/gweb-research2023-media/original_images/104917c04f8a63f89c999f862970a284-comments2code.png",
+      "figures": [
+        [
+          4,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRR4C9paw916JEuwW9jTXjFBTt9ii4KEnnXBw2HgxY5MR9muFW3IdJLloAlRV-7AP3Nd8Jg1q633KQS6zfXDlPZlIV8c7KIp9iXgsM2GHJV_iv4e5mCrUhRrT2LFNBpuSFGTLzKDk6w56Km_jOOkWMMdEZlMadlwBDYVGnztFOPk1mo828sWEpUF1O-g/s16000/figure1.gif",
+          2.1757
+        ],
+        [
+          11,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5csoDiwO-5vBxy3C4hFSW1urE791VDmpjuM2XyuVQvgMzjwrfqdwIKyJaOffDGEI4X3Y1cjTwP0kiRudNVHB6IKbkzo7znabCW16vsmhyOYyeXFOC24RYXIr406expAnjSRiid883LWa1hRiEXjMa2j5SqvTWFUeucRZ4Bjw9moOo7D_zg1pmGE02-g/s16000/figure%202c.gif",
+          2.6882
+        ],
+        [
+          13,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgceQpRBQ0ooZGNUvGgc1j1qnF8YwJaVGmhUF2KUD8F_KlLJVgzoo-VGcJsIRykGR-flujvuXB83a61cVz88tZHKsJPb8h9tLmoI4LDizmHvaSzRhwcQpxmQZtLI12ckyWJmxl9yhqiFYmHF7oKoBEYSJhqiyhVRtYp-nFBB5RH2VLH3Jtauls4ti1Tmw/s16000/figure%203%20(25%25).gif",
+          2.1972
+        ],
+        [
+          17,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyN4DWxW8l5pkxQs0zvbrINGkJSUWnLizahvVbmanqdh0KlnxH4mTHVtKDjNn29fq8oJ35BQNYeeF8p_YURKz2qwS7LwAVoBZflochjmcTVJlag1UrSsaY-DLTDB9H0tJTi1emA6nWstqomACKOeVS4DSANGDl-UWpgXfu-PgliUIMFtUOgi7OyUNg2A/s16000/figure%204%20(50%25).gif",
+          2.1858
+        ],
+        [
+          19,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbb5VXmcCaqT7-jtdVBB57Jzb41KhulYqquTk1OAG35-hM-ztMZvQAzh69E-IA-fJMJCkPJ9v7altTmAU9IzkfJrhxqtZdYT7sF-swZ9ThsiOpK5sD2B1bMfxaQlwFKy7dEqEEgDxnF2FOnnMteUgilDPQcvxciDGpaqh4bRfkds5XIQq9-qaZEZkZyw/s16000/figure%207.png",
+          2.1646
+        ],
+        [
+          21,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8d6n1irF1I8_8vkOGByJYA_S5K1kxMguPNr9Z212V0yJvTX46rfj7HZT0ggOfcpJPHobT7UQttP_86gxRsPCbBbiuwMKfrzktVCccBTQXWe8l5a_ezmZJMQQ0yl8tXPThkxQR_yV2JejcpFXwhZ0U_ssbKyVcfaLKk_KErzWJ1Dszu0gasvsuTS0gVQ/s16000/figure%205c.gif",
+          2.2719
+        ],
+        [
+          23,
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJQaVUZNW7KVuLtF1n_Gxhe1wg8QcElAABAp4AQH-B6mnt5N2-xZqEnK5VnEoy5eqXrdwR__xICAHDUYxb3wC25M_XA7gdJCN0l4mavhLNSxzC4lUqXL-7x3FD4M9SNEvgdmLzN5jcX727V4QEgAxn36BN_R7l4HQmjzwG6e9v6Vq1HzFKy1s8H01SA/s16000/figure%206c.gif",
+          2.3102
+        ]
+      ],
+      "author": "Posted by Alexander Frömmgen, Staff Software Engineer, and Lera Kharatyan, Senior Software Engineer, Core Systems & Experiences"
     }
   }
 }

@@ -1,0 +1,55 @@
+{
+  "id": "d7e80ea809e6c296",
+  "method": "direct",
+  "count": 12,
+  "rows": [
+    [
+      "p",
+      "今天，我们开始在 Google Antigravity 中推出 Gemini 4 Hydrogen，同时在模型下拉菜单中加入了一个名为 Orchestrator（编排器）的新选项。它把 Hydrogen 与我们在长程任务上表现最强的模型（包括 Gemini 4 Carbon）搭配起来，让质量、效率和延迟达到更好的平衡。"
+    ],
+    [
+      "caption",
+      "在 Google Antigravity 的模型选择器中选择 Orchestrator。"
+    ],
+    [
+      "h",
+      "用 Orchestrator 调度 Gemini 4 Carbon 和 Gemini 4 Hydrogen"
+    ],
+    [
+      "p",
+      "本周早些时候，我们推出了 Gemini 4 Carbon 和 /swarm，让并行工作的智能体团队能够承担跨多个工作树的大型工程任务。短短几天，Antigravity 上就已启动了数以万计的智能体群，让前沿模型在最棘手的问题上挑战能力极限。"
+    ],
+    [
+      "p",
+      "在单个会话里做日常功能开发和调试时，如果每项常规任务的每一步都要动用前沿推理模型和多个并行智能体，就会拖慢迭代速度，耗掉前沿模型的配额。业界一种常见做法是使用固定的“模型路由器”，从你的第一条提示词猜测任务难度，再把整个任务交给有能力完成它的模型中最便宜的那一个。遗憾的是，随着智能体运行时间越来越长，这种做法开始失灵。任务各阶段的复杂程度不同，而且往往要等到任务不断推进，这些差别才会显现。"
+    ],
+    [
+      "p",
+      "在同一条执行轨迹逐步展开的过程中，Orchestrator 会在 Carbon 与 Gemini 4 Hydrogen 之间动态地双向切换。例如，Carbon 可以先在只读阶段探索依赖关系、消除歧义，制订一份具体计划，并写清楚在什么条件下要重新规划。然后由 Hydrogen 接手，修改代码、更新软件包和运行测试。如果 Hydrogen 遇到阻碍，就会把任务交回 Carbon，让它检查当前状态、修正计划，再恢复执行。这样，Orchestrator 能以更快的速度和更少的配额达到接近 Carbon 的任务成功率。在 Terminal-Bench 4.1 上，Orchestrator 的任务成功率接近 Carbon，平均配额消耗减少了 24%，任务完成速度提高了 19%。"
+    ],
+    [
+      "li",
+      "使用 Antigravity SDK 明确指定多模型工作流程。如果你想通过程序控制每个角色由哪个模型担任，可以直接用 Antigravity SDK 把 Hydrogen 和 Carbon 连接起来。下方演示的是用 Antigravity SDK 构建的开源项目问题分流系统，由多个智能体协同工作。为了跟上新提交问题的速度，Hydrogen 智能体负责分流和编码，搜索代码库，提出澄清问题，并根据拉取请求（PR）中的评论快速迭代用户界面。Carbon 智能体则负责较大规模的重构、新功能和安全检查。"
+    ],
+    [
+      "caption",
+      "用 Antigravity SDK 将 Gemini 4 Hydrogen 与 Gemini 4 Carbon 搭配起来，自动为开源项目中的问题分流并生成代码。"
+    ],
+    [
+      "li",
+      "用 Gemini 4 Hydrogen 快速、可靠地执行任务。Hydrogen 也可以作为独立模型，用于日常编程和智能体工作。它在 Artificial Analysis 智能指数上得了 51 分（超过 Argon 的 50 分，调至最高档位时达到 54 分），在 Terminal-Bench 4.1 上取得了 57% 的成绩（超过 3.8 Flash 所得 18.2% 的三倍）。直接选择 Hydrogen 时，可以用四个思考档位调节推理深度，分别是 low（低）、medium（中，默认）、high（高）和新增的 xhigh（超高）。"
+    ],
+    [
+      "caption",
+      "在 Google Antigravity 中使用 Gemini 4 Hydrogen 升级依赖项、重构共用工具代码，并为图片生成便于无障碍访问的替代文本。"
+    ],
+    [
+      "h",
+      "如何开始"
+    ],
+    [
+      "p",
+      "Gemini 4 Hydrogen 为日常编程和智能体工作流程带来了前沿的智能水平。如果你既想要前沿模型的规划能力，又想要速度，还不想自己管理模型切换，通过 Orchestrator 就能用一条提示词调动 Gemini 4 Carbon 和 Gemini 4 Hydrogen。从今天起，Gemini 4 Hydrogen 将逐步向 Google AI Pro 和 Ultra 的付费订阅用户开放。Google AI Ultra 和 Google AI Pro 订阅用户可以在模型选择器中使用 Orchestrator，让 Gemini 4 Hydrogen 负责执行，搭配前沿模型负责规划。企业可以通过商用版 Gemini 使用这两项新功能。"
+    ]
+  ]
+}

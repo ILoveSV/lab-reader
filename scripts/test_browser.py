@@ -1,10 +1,11 @@
 """Exercise offline behavior in fresh Chrome, without visiting a third-party page."""
 from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
-import os
+import os, tempfile, threading, sys
+from pathlib import Path
 
 site=os.getenv('LAB_URL','http://127.0.0.1:8765/').rstrip('/')+'/'
-hosts={'assets.claude.com','images.ctfassets.net','cdn.openai.com','alignment.anthropic.com','www.anthropic.com','institute.anthropic.com','cdn.sanity.io','openai.com','deploymentsafety.openai.com'}
+hosts={'assets.claude.com','images.ctfassets.net','cdn.openai.com','alignment.anthropic.com','www.anthropic.com','institute.anthropic.com','cdn.sanity.io','openai.com','deploymentsafety.openai.com','img.youtube.com','storage.googleapis.com','blogger.googleusercontent.com','lh3.googleusercontent.com','antigravity.google'}
 def test(browser):
     p=browser.new_page(viewport={'width':1440,'height':1000})
     p.set_default_timeout(5000)
@@ -56,16 +57,15 @@ def test(browser):
     click('[data-font="1"]')
     assert p.locator('#copy').evaluate('el=>el.style.fontSize')=='19px'
     click('.readingtools .save')
-    click('.sitehead .hamb summary')
-    click('.navSave')
-    p.wait_for_selector('.table .row')
+    p.wait_for_selector('.saveText.marked')
+    click('#savedOpen')
+    p.wait_for_selector('.savedList .row')
     assert p.locator('.row').count()==1
     p.reload(wait_until='domcontentloaded')
-    click('.row .dots summary')
-    click('.row [data-save]')
+    click('.savedItem [data-save]')
     p.wait_for_selector('.empty')
     click('.sitehead .hamb summary')
-    click('.swap')
+    click('.swap[href="#openai"]')
     p.wait_for_selector('.openhome')
     card=p.locator('.tile .photo').first.bounding_box()
     assert card['x']==32 and round(card['y'])==328 and int(card['width'])==442
@@ -87,7 +87,7 @@ def test(browser):
     p.wait_for_selector('.readerHead')
     for width in [320,390,768,1024,1080,1280,1440]:
         p.set_viewport_size({'width':width,'height':844})
-        for path in ['#anthropic','#anthropic?section=research','#anthropic?section=engineering','#openai','#openai?cat=engineering','#read/f0247d2be6d23fda','#read/062ab09e0119b326','#read/0bd92d5ec1998d78','#about','#classics','#classics?topic=dev','#read/9e5e9682128d06c8','#read/37ee7c598376f45a','#read/67bcc7f0597adb97']:
+        for path in ['#anthropic','#anthropic?section=research','#anthropic?section=engineering','#openai','#openai?cat=engineering','#read/f0247d2be6d23fda','#read/062ab09e0119b326','#read/0bd92d5ec1998d78','#about','#google','#google?channel=research','#google?channel=deepmind','#google?channel=antigravity','#google?view=listing','#read/f854e02452e197ae','#read/6b0f99ec695480ad','#read/682aca50f98353f5','#saved','#classics','#classics?topic=dev','#read/9e5e9682128d06c8','#read/37ee7c598376f45a','#read/67bcc7f0597adb97']:
             p.goto(site+path,wait_until='commit')
             p.wait_for_timeout(135)
             width_check(path)
@@ -104,12 +104,12 @@ def test(browser):
         click('#guideOpen')
         click('.gPast')
         p.wait_for_selector('.classics')
-        assert p.locator('.cStory').count()==27
-        assert p.locator('.cStory .translation.done').count()==27
+        assert p.locator('.cStory').count()==34
+        assert p.locator('.cStory .translation.done').count()==34
         click('.classics nav a[href$="topic=new"]')
         p.wait_for_selector('.classics nav [aria-current=page][href$="topic=new"]')
-        assert p.locator('.cStory').count()==9
-        for topic,count in [('agents',6),('rsi',7),('dev',11),('eval',3)]:
+        assert p.locator('.cStory').count()==7
+        for topic,count in [('agents',7),('rsi',10),('dev',14),('eval',3)]:
             click('.classics nav a[href$="topic='+topic+'"]')
             p.wait_for_selector('.classics nav [aria-current=page][href$="topic='+topic+'"]')
             assert p.locator('.cJump').count()==count
@@ -195,7 +195,7 @@ def test(browser):
         p.wait_for_selector('.row')
         assert p.locator('.row .translation:not(.done)').count()==0
         click('#guideOpen')
-        p.locator('.gList').last.click()
+        p.locator('.gList[href^="#openai"]').click()
         p.wait_for_selector('.openhome .tile')
         click('#guideOpen')
         click('[data-guide-action="find"]')
@@ -245,10 +245,19 @@ def test(browser):
         assert p.locator('html').get_attribute('data-theme')=='light'
     assert not errors,errors
     assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
-    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 27 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 34 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
     p.close()
 if __name__=='__main__':
-    with sync_playwright() as pw:
-        browser=pw.chromium.launch(channel='chrome',headless=True)
-        test(browser)
-        browser.close()
+    # Exercise real writes without ever touching the reader's own collection.
+    with tempfile.TemporaryDirectory() as folder, sync_playwright() as pw:
+        os.environ['LAB_PRIVATE_DIR']=folder
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+        from app import ReadingServer,Reader
+        with ReadingServer(('127.0.0.1',0),Reader) as server:
+            site=f'http://127.0.0.1:{server.server_port}/'
+            threading.Thread(target=server.serve_forever,daemon=True).start()
+            browser=pw.chromium.launch(channel='chrome',headless=True)
+            try:test(browser)
+            finally:
+                browser.close()
+                server.shutdown()

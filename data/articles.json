@@ -1,5 +1,25 @@
 [
   {
+    "id": "fe65f971944b7e37",
+    "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+    "en": "Build a holiday virtual fireplace with Antigravity Apps",
+    "site": "google",
+    "slug": "holiday-virtual-fireplace-with-antigravity-apps",
+    "title": "用 Antigravity Apps 打造一座节日虚拟壁炉",
+    "date": "2026-12-24",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "3469fb61857b62c2",
     "site": "anthropic",
     "slug": "tools-for-a-golden-library",
@@ -46,6 +66,26 @@
     "short": false,
     "mins": 116,
     "count": 1221
+  },
+  {
+    "id": "52cf3ca1129d8ab5",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "en": "Transforming raw NMR spectra into precise molecular structures",
+    "site": "google",
+    "slug": "transforming-raw-nmr-spectra-into-precise-molecular-structures",
+    "title": "从原始核磁共振谱图精确推断分子结构",
+    "date": "2026-12-23",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "6502fab165bc9cf8",
@@ -126,6 +166,26 @@
     "short": false,
     "mins": 2,
     "count": 14
+  },
+  {
+    "id": "dfb12c3f85ead756",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "en": "Embedding-free topic discovery in Google Shopping",
+    "site": "google",
+    "slug": "embedding-free-topic-discovery-in-google-shopping",
+    "title": "Google 购物如何在不使用嵌入向量的情况下发现主题",
+    "date": "2026-12-22",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "dddb47cfb9befdde",
@@ -312,6 +372,46 @@
     "count": 785
   },
   {
+    "id": "f682d34f781e478a",
+    "url": "https://antigravity.google/blog/antigravity-mobile/",
+    "en": "Introducing Google Antigravity on Android and iOS",
+    "site": "google",
+    "slug": "antigravity-mobile",
+    "title": "Google Antigravity 登陆安卓和 iOS",
+    "date": "2026-12-21",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "405742c61e44c0a9",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "en": "Bringing real-time security oversight to AI agents",
+    "site": "google",
+    "slug": "bringing-real-time-security-oversight-to-ai-agents",
+    "title": "为 AI 智能体引入实时安全监督",
+    "date": "2026-12-21",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "d6aa18c5f02ff355",
     "site": "anthropic",
     "slug": "expanding-safeguards-ai-research",
@@ -451,6 +551,106 @@
     "count": 21
   },
   {
+    "id": "908cfff2df0caa01",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "en": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "site": "google",
+    "slug": "why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+    "title": "为什么欧洲强制共享搜索数据的规定会给用户隐私带来风险",
+    "date": "2026-12-18",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "907da1cd29727012",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "en": "Mathematical proof discovery with Gemini",
+    "site": "google",
+    "slug": "mathematical-proof-discovery-with-gemini",
+    "title": "用 Gemini 发现数学证明",
+    "date": "2026-12-18",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "ea2f6250042c9b36",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "en": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "site": "google",
+    "slug": "beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+    "title": "突破瓶颈——用 Model Specializer 快速构建 AI 原型",
+    "date": "2026-12-18",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "7f5da9bdb51d65f6",
+    "url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity/",
+    "en": "Gemini Helium in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-helium-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini Helium",
+    "date": "2026-12-18",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "bbc9f70e777a5d3f",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "en": "Introducing Gemini Helium",
+    "site": "google",
+    "slug": "introducing-gemini-helium",
+    "title": "推出 Gemini Helium",
+    "date": "2026-12-18",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "ff99b5a74103e413",
     "site": "anthropic",
     "slug": "progress-on-flashprove",
@@ -515,6 +715,26 @@
     "count": 88
   },
   {
+    "id": "01ab685ac3b9c111",
+    "url": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
+    "en": "Introducing Agent View in Antigravity CLI",
+    "site": "google",
+    "slug": "agent-view-in-antigravity-cli",
+    "title": "Antigravity CLI 推出智能体视图",
+    "date": "2026-12-17",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "cf141fdc12f8c7b1",
     "site": "anthropic",
     "slug": "model-hardware-standard-arm",
@@ -561,6 +781,66 @@
     "short": false,
     "mins": 1,
     "count": 12
+  },
+  {
+    "id": "97468ff51b265be9",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "en": "Building planetary resilience against disease outbreaks",
+    "site": "google",
+    "slug": "building-planetary-resilience-against-disease-outbreaks",
+    "title": "增强全球应对疾病暴发的韧性",
+    "date": "2026-12-16",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "aca19848d698d837",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "site": "google",
+    "slug": "gemini-live-duplex-1",
+    "title": "用 Gemini Live 1 和 Gemini Live Duplex 1 让对话更加自然",
+    "date": "2026-12-16",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "624afa75f327c5f9",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "en": "Advancing frontier cyber defense with Gemini Titanium",
+    "site": "google",
+    "slug": "gemini-titanium-frontier-cyber-defense",
+    "title": "用 Gemini Titanium 推进前沿网络防御",
+    "date": "2026-12-16",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "8613b98d30c20058",
@@ -708,6 +988,146 @@
     "short": false,
     "count": 128,
     "mins": 23
+  },
+  {
+    "id": "eb18a02d6be740e2",
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "en": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+    "site": "google",
+    "slug": "asking-bold-questions-accelerating-breakthroughs",
+    "title": "Google Research 的 2026 年——大胆提问，加速突破",
+    "date": "2026-12-15",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "097f8d2f5ca40b5a",
+    "url": "https://antigravity.google/blog/accelerating-simulation-engines-with-gemini/",
+    "en": "Accelerating science's simulation engines with Gemini 4",
+    "site": "google",
+    "slug": "accelerating-simulation-engines-with-gemini",
+    "title": "用 Gemini 4 加速科学仿真引擎",
+    "date": "2026-12-15",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "a18b9ff23bddb289",
+    "url": "https://antigravity.google/blog/exploring-enzyme-sequence-structure-space-with-gemini/",
+    "en": "Exploring enzyme sequence-structure space with Gemini 4",
+    "site": "google",
+    "slug": "exploring-enzyme-sequence-structure-space-with-gemini",
+    "title": "用 Gemini 4 探索酶的序列与结构空间",
+    "date": "2026-12-15",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "240245c2df6c5d89",
+    "url": "https://antigravity.google/blog/gemini-extends-protein-structure-prediction/",
+    "en": "Gemini extends the reach of protein structure prediction",
+    "site": "google",
+    "slug": "gemini-extends-protein-structure-prediction",
+    "title": "Gemini 拓展蛋白质结构预测的适用范围",
+    "date": "2026-12-15",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "c876e3b0ceac1fe4",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "en": "Gemini Decision 2: A frontier decision model",
+    "site": "google",
+    "slug": "gemini-decision-2",
+    "title": "Gemini Decision 2：一款前沿决策模型",
+    "date": "2026-12-15",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "4301242bde4fbe09",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "en": "Lyria 4: Evolving music generation into co-production",
+    "site": "google",
+    "slug": "lyria-4",
+    "title": "Lyria 4：从生成音乐到共同制作音乐",
+    "date": "2026-12-15",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "a97f5886210b8742",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "en": "How Gemini 4 is helping scientists accelerate their research",
+    "site": "google",
+    "slug": "gemini-4-accelerating-science",
+    "title": "Gemini 4 如何帮助科学家加快研究进度",
+    "date": "2026-12-15",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "974ad9b2839a5e5f",
@@ -881,6 +1301,46 @@
     "count": 719
   },
   {
+    "id": "5333c8c95fdbd25e",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "en": "10 years: From a landmark paper to one million AI eye screenings",
+    "site": "google",
+    "slug": "10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+    "title": "十年历程——从一篇里程碑式的论文到一百万次 AI 眼病筛查",
+    "date": "2026-12-11",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "7ca95df875c0ffa1",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "en": "Easing power grid congestion",
+    "site": "google",
+    "slug": "canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "title": "缓解电网阻塞",
+    "date": "2026-12-11",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "88ab0d834e140996",
     "site": "anthropic",
     "slug": "risk-report-updates",
@@ -1011,6 +1471,46 @@
     "short": false,
     "count": 19,
     "mins": 2
+  },
+  {
+    "id": "3ac70b86c0c6f108",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "en": "Accurate, robust transcription for real-world audio",
+    "site": "google",
+    "slug": "gemini-transcribe-1",
+    "title": "为真实场景中的音频提供准确、稳健的转写",
+    "date": "2026-12-10",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "f3b98ebd5cc3efb0",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "site": "google",
+    "slug": "alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "title": "AlphaFold Kinome：绘制细胞内部的信号传导网络图",
+    "date": "2026-12-10",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "42e3253ec9e531e3",
@@ -1161,6 +1661,66 @@
     "count": 6
   },
   {
+    "id": "c3b59dc5a5a6dfe3",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "en": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "site": "google",
+    "slug": "global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
+    "title": "全球模型与当地河流——我们与世界气象组织开展的洪水预报试点",
+    "date": "2026-12-08",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "2630f56aaa4dc9ed",
+    "url": "https://antigravity.google/blog/nano-banana-3/",
+    "en": "Nano Banana 3 in Google Antigravity",
+    "site": "google",
+    "slug": "nano-banana-3",
+    "title": "Google Antigravity 接入 Nano Banana 3",
+    "date": "2026-12-08",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "7bf182a7c57873d1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "en": "Nano Banana 3 brings precise creative control to your images",
+    "site": "google",
+    "slug": "nano-banana-3",
+    "title": "Nano Banana 3 让你在图像创作中实现精准控制",
+    "date": "2026-12-08",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "a394222af432e9a5",
     "site": "anthropic",
     "slug": "social-science-rct",
@@ -1261,6 +1821,26 @@
     "count": 33
   },
   {
+    "id": "056234a9e40888ec",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "en": "Commitment tuning: Training reasoning models without annotated rationales",
+    "site": "google",
+    "slug": "commitment-tuning-training-reasoning-models-without-annotated-rationales",
+    "title": "承诺调优——无需标注推理依据即可训练推理模型",
+    "date": "2026-12-04",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "e54294d7c674b628",
     "site": "anthropic",
     "slug": "2026-midterms",
@@ -1341,6 +1921,51 @@
     "short": false,
     "mins": 2,
     "count": 24
+  },
+  {
+    "id": "852ae66f47e66952",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "en": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "site": "google",
+    "slug": "introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+    "title": "推出 MedGemma 2——我们为医疗健康 AI 开发者提供的最强开放模型",
+    "date": "2026-12-03",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "de3107dfcb57268b",
+    "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/",
+    "en": "Autonomous codebase optimization with Antigravity and Gemini",
+    "site": "google",
+    "slug": "autonomous-codebase-optimization-with-teamwork",
+    "title": "用 Antigravity 和 Gemini 自主优化代码库",
+    "date": "2026-12-03",
+    "group": "Google Antigravity",
+    "topic": "日常开发",
+    "channel": "antigravity",
+    "tags": [
+      "开发",
+      "Google Antigravity",
+      "智能体"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 27,
+    "count": 106,
+    "reason": "同一批智能体既找性能瓶颈，又设计能快速试错的局部测试。",
+    "jump": 41,
+    "gRank": 3,
+    "companion": "264e23a15862b094"
   },
   {
     "id": "f059aa0bec0fcff5",
@@ -1503,6 +2128,26 @@
     "count": 49
   },
   {
+    "id": "8914fd3ef0b5b92c",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "en": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "site": "google",
+    "slug": "gemini-4-live-gemini-4-live-translate",
+    "title": "推出 Gemini 4 Live 和 Gemini 4 Live Translate",
+    "date": "2026-12-02",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "0578a492dd719d53",
     "site": "openai",
     "slug": "openai-aws-reinvent-2026",
@@ -1517,6 +2162,46 @@
     "short": false,
     "mins": 3,
     "count": 15
+  },
+  {
+    "id": "aefb1c9234289f7f",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "site": "google",
+    "slug": "cellgemma",
+    "title": "CellGemma：预测细胞反应，助力加快癌症研究",
+    "date": "2026-12-01",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "8a3a6b050a30c2cc",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "en": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "site": "google",
+    "slug": "scientific-data-curation-citation-verification-with-google-antigravity",
+    "title": "使用 Google Antigravity 准确整理科学数据、核验引文",
+    "date": "2026-12-01",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "21894885e9a508e5",
@@ -1585,6 +2270,26 @@
     "count": 23
   },
   {
+    "id": "e8ade8d5cf9c3da9",
+    "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "en": "Bringing climate risk into focus with GenFocal",
+    "site": "google",
+    "slug": "bringing-climate-risk-into-focus-with-genfocal",
+    "title": "用 GenFocal 更清晰地呈现气候风险",
+    "date": "2026-11-30",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "69fbec9981f84b43",
     "site": "anthropic",
     "slug": "migrating-api-to-rust",
@@ -1601,6 +2306,46 @@
     "short": false,
     "mins": 18,
     "count": 78
+  },
+  {
+    "id": "5b91da256f36ad75",
+    "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+    "en": "Verifiable Social Reasoning for LLM Assistants",
+    "site": "google",
+    "slug": "verifiable-social-reasoning-for-llm-assistants",
+    "title": "让大语言模型助手进行可验证的社会推理",
+    "date": "2026-11-25",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "616293296550946f",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "en": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "site": "google",
+    "slug": "interpreting-mass-spectra-with-google-antigravity",
+    "title": "从谱图到结构：借助 Google Antigravity 的 Mass Spec Skills 鉴定分子",
+    "date": "2026-11-25",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "ac2f786b30f6d457",
@@ -1688,6 +2433,46 @@
     "count": 27
   },
   {
+    "id": "c967f6e8c1d41a2e",
+    "url": "https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause/",
+    "en": "Leveling up game development for a good cause",
+    "site": "google",
+    "slug": "leveling-up-game-development-for-a-good-cause",
+    "title": "为公益事业提升游戏开发水平",
+    "date": "2026-11-24",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "14ac0f25f8f8bd50",
+    "url": "https://antigravity.google/blog/mcp-apps-in-antigravity/",
+    "en": "Bringing MCP Apps to Antigravity",
+    "site": "google",
+    "slug": "mcp-apps-in-antigravity",
+    "title": "将 MCP Apps 引入 Antigravity",
+    "date": "2026-11-24",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "36fb5b1c7a9ff4c8",
     "site": "anthropic",
     "slug": "working-with-ai",
@@ -1750,6 +2535,66 @@
     "short": false,
     "mins": 2,
     "count": 20
+  },
+  {
+    "id": "8a952e6dea4cd375",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "en": "Supercharging transformer residual connections",
+    "site": "google",
+    "slug": "supercharging-transformer-residual-connections",
+    "title": "增强 Transformer 的残差连接",
+    "date": "2026-11-23",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "e00f9fbc9656008f",
+    "url": "https://antigravity.google/blog/plugin-ecosystem-momentum/",
+    "en": "Expanding the Antigravity plugin ecosystem",
+    "site": "google",
+    "slug": "plugin-ecosystem-momentum",
+    "title": "拓展 Antigravity 插件生态",
+    "date": "2026-11-23",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "895b540db6a8889e",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "en": "Finding faster quantum algorithms with agents and formal verification",
+    "site": "google",
+    "slug": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+    "title": "借助智能体和形式化验证寻找更快的量子算法",
+    "date": "2026-11-23",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "1a10f1676d46fc01",
@@ -1830,6 +2675,26 @@
     "short": false,
     "mins": 4,
     "count": 34
+  },
+  {
+    "id": "84a578f05a50fce6",
+    "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+    "en": "How Google Duplex evolved to also call businesses for you in Gemini",
+    "site": "google",
+    "slug": "how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
+    "title": "Google Duplex 如何演进到也能在 Gemini 中替你打电话给商家",
+    "date": "2026-11-20",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "9342dbf934e428aa",
@@ -1914,6 +2779,26 @@
     "short": true,
     "mins": 1,
     "count": 4
+  },
+  {
+    "id": "42a47f4c360b7d6e",
+    "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+    "en": "A game you cannot win unless you have a quantum computer",
+    "site": "google",
+    "slug": "a-game-you-cannot-win-unless-you-have-a-quantum-computer",
+    "title": "只有拥有量子计算机才能赢的游戏",
+    "date": "2026-11-19",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "e308a84a77ae00d8",
@@ -2046,6 +2931,66 @@
     "short": false,
     "mins": 1,
     "count": 10
+  },
+  {
+    "id": "5ca24160586a5219",
+    "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/",
+    "en": "Gemini 4 Neon in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-4-neon-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini 4 Neon",
+    "date": "2026-11-18",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "be0aed2f51056a6d",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "en": "Introducing Gemini 4 Neon",
+    "site": "google",
+    "slug": "introducing-gemini-4-neon",
+    "title": "推出 Gemini 4 Neon",
+    "date": "2026-11-18",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "a261d2eee241a886",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+    "en": "Genie 4 is now available",
+    "site": "google",
+    "slug": "genie-4-now-available-project-genie",
+    "title": "Genie 4 现已开放使用",
+    "date": "2026-11-18",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "5fe21d2b4ecab0b0",
@@ -2404,6 +3349,50 @@
     "count": 23
   },
   {
+    "id": "e2307d7e10d03920",
+    "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+    "en": "Advancing science & engineering with Antigravity’s /teamwork",
+    "site": "google",
+    "slug": "advancing-science-engineering-with-antigravitys-teamwork-feature",
+    "title": "用 Antigravity 的 /teamwork 推动科学与工程进步",
+    "date": "2026-11-13",
+    "group": "Google Research",
+    "topic": "多智能体",
+    "channel": "research",
+    "tags": [
+      "智能体",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 24,
+    "count": 48,
+    "reason": "读协调者怎样交班，审查者如何从空白上下文开始检查。",
+    "jump": 3,
+    "gRank": 2,
+    "companion": "6b0f99ec695480ad"
+  },
+  {
+    "id": "1972a6107d7cc016",
+    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+    "en": "Opening the datasets behind our AI weather models",
+    "site": "google",
+    "slug": "opening-the-datasets-behind-our-ai-weather-models",
+    "title": "开放支撑我们 AI 天气模型的数据集",
+    "date": "2026-11-13",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "67672a694e389b29",
     "site": "openai",
     "slug": "amplitude",
@@ -2504,6 +3493,51 @@
     "count": 28
   },
   {
+    "id": "d7e80ea809e6c296",
+    "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+    "en": "Gemini 4 Hydrogen and Orchestrator",
+    "site": "google",
+    "slug": "gemini-4-hydrogen-in-google-antigravity",
+    "title": "Gemini 4 Hydrogen 与 Orchestrator 编排器",
+    "date": "2026-11-12",
+    "group": "Google Antigravity",
+    "topic": "多智能体",
+    "channel": "antigravity",
+    "tags": [
+      "智能体",
+      "Google Antigravity",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 5,
+    "count": 12,
+    "reason": "编排器怎样安排不同模型协作？",
+    "jump": 2,
+    "gRank": 14,
+    "companion": "fe8935d283297e9a"
+  },
+  {
+    "id": "d7c21c501eb23f12",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "en": "Introducing Gemini 4 Hydrogen",
+    "site": "google",
+    "slug": "introducing-gemini-4-hydrogen",
+    "title": "推出 Gemini 4 Hydrogen",
+    "date": "2026-11-12",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "ac94b61a25ade5ed",
     "site": "openai",
     "slug": "chatgpt-plus-for-veterans",
@@ -2534,6 +3568,46 @@
     "short": false,
     "mins": 4,
     "count": 40
+  },
+  {
+    "id": "c608eba2d1b2d865",
+    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+    "en": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+    "site": "google",
+    "slug": "using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching",
+    "title": "利用可穿戴设备评估心血管、肾脏与代谢（CKM）风险，为个性化指导提供依据",
+    "date": "2026-11-11",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "ba0fcf4e325b4115",
+    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "en": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "site": "google",
+    "slug": "alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+    "title": "AlphaGenome 2：解读细胞如何读取 DNA，更深入地理解疾病",
+    "date": "2026-11-11",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "84757a8b6e04ab0d",
@@ -2646,6 +3720,91 @@
     "short": false,
     "mins": 4,
     "count": 31
+  },
+  {
+    "id": "fe8935d283297e9a",
+    "url": "https://antigravity.google/blog/gemini-4-carbon-in-google-antigravity/",
+    "en": "Gemini 4 Carbon and /swarm",
+    "site": "google",
+    "slug": "gemini-4-carbon-in-google-antigravity",
+    "title": "Gemini 4 Carbon 与 /swarm",
+    "date": "2026-11-10",
+    "group": "Google Antigravity",
+    "topic": "多智能体",
+    "channel": "antigravity",
+    "tags": [
+      "智能体",
+      "Google Antigravity",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 4,
+    "count": 13,
+    "reason": "看同一个任务如何分配给一组并行工作的智能体。",
+    "jump": 1,
+    "gRank": 13,
+    "companion": "d7e80ea809e6c296"
+  },
+  {
+    "id": "5b4c18faabadfb38",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "en": "Gemini 4 Carbon is now available",
+    "site": "google",
+    "slug": "gemini-4-carbon-now-available",
+    "title": "Gemini 4 Carbon 现已开放使用",
+    "date": "2026-11-10",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "6b6709b612e5913e",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "en": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "site": "google",
+    "slug": "gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+    "title": "Gemini Robotics 2.5 加快提升机器人在真实世界中的通用灵巧操作能力",
+    "date": "2026-11-10",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "0e9fb0eb84f13acf",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "en": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "site": "google",
+    "slug": "introducing-alphaproof-code",
+    "title": "推出 AlphaProof Code：复杂软件深度验证取得突破",
+    "date": "2026-11-10",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "1f23fe23a180f18b",
@@ -2763,6 +3922,46 @@
     "count": 33
   },
   {
+    "id": "009b316662ff4c3f",
+    "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+    "en": "Exploring the world's languages with Language Explorer",
+    "site": "google",
+    "slug": "exploring-the-worlds-languages-with-language-explorer",
+    "title": "用 Language Explorer 探索世界各地的语言",
+    "date": "2026-11-09",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "040d6b3be0a1a1d1",
+    "url": "https://antigravity.google/blog/antigravity-for-knowledge-work/",
+    "en": "Google Antigravity for Knowledge Work",
+    "site": "google",
+    "slug": "antigravity-for-knowledge-work",
+    "title": "用 Google Antigravity 开展知识工作",
+    "date": "2026-11-09",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "8a424d75a52656da",
     "site": "anthropic",
     "slug": "teaching-ai-to-build-scientific-models",
@@ -2846,6 +4045,26 @@
     "short": false,
     "mins": 9,
     "count": 104
+  },
+  {
+    "id": "06b642079806f80e",
+    "url": "https://antigravity.google/blog/antigravity-voice-mode/",
+    "en": "Voice mode in Antigravity",
+    "site": "google",
+    "slug": "antigravity-voice-mode",
+    "title": "Antigravity 的语音模式",
+    "date": "2026-11-06",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "7951c5b8003d194f",
@@ -2982,6 +4201,46 @@
     "count": 23
   },
   {
+    "id": "f65775ad44370722",
+    "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+    "en": "Detecting signs of hypertension using wearable sensors",
+    "site": "google",
+    "slug": "detecting-signs-of-hypertension-using-wearable-sensors",
+    "title": "用可穿戴传感器检测高血压迹象",
+    "date": "2026-11-05",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "485654c1f98a7cdc",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "site": "google",
+    "slug": "introducing-gemini-omni-1-2-flash",
+    "title": "Gemini Omni 1.2 Flash：生成速度快、成本低，支持更长的视频片段",
+    "date": "2026-11-05",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "49b5a8702a50f62b",
     "site": "anthropic",
     "slug": "investigating-vault-particles-with-claude",
@@ -3078,6 +4337,26 @@
     "count": 21
   },
   {
+    "id": "18868753b53dd265",
+    "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+    "en": "Agile Deliberation: How AI helps humans define the gray areas",
+    "site": "google",
+    "slug": "agile-deliberation-how-ai-helps-humans-define-the-gray-areas",
+    "title": "敏捷审议——AI 如何帮助人类界定灰色地带",
+    "date": "2026-11-04",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "25493a43cba550c7",
     "site": "openai",
     "slug": "accelerating-engineering-for-the-physical-world",
@@ -3142,6 +4421,51 @@
     "short": false,
     "mins": 2,
     "count": 13
+  },
+  {
+    "id": "264e23a15862b094",
+    "url": "https://antigravity.google/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon/",
+    "en": "Modernizing 40-year-old scientific code with Gemini 4 Argon",
+    "site": "google",
+    "slug": "modernizing-40-year-old-scientific-code-with-gemini-4-argon",
+    "title": "用 Gemini 4 Argon 改造已有 40 年历史的科研代码",
+    "date": "2026-11-03",
+    "group": "Google Antigravity",
+    "topic": "日常开发",
+    "channel": "antigravity",
+    "tags": [
+      "开发",
+      "Google Antigravity",
+      "智能体"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 13,
+    "count": 50,
+    "reason": "一次 59 分钟的迁移中，团队怎样检查新旧实现的数值误差？",
+    "jump": 22,
+    "gRank": 12,
+    "companion": "f53734a64b2a26c1"
+  },
+  {
+    "id": "23c4f130369cb972",
+    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+    "en": "Agentic cheminformatics with Google Antigravity",
+    "site": "google",
+    "slug": "agentic-cheminformatics-with-google-antigravity",
+    "title": "借助 Google Antigravity 智能体开展化学信息学研究",
+    "date": "2026-11-03",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "43862ef771dfba65",
@@ -3274,6 +4598,26 @@
     "short": false,
     "mins": 2,
     "count": 11
+  },
+  {
+    "id": "59623d61a7aaaf73",
+    "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+    "en": "Speeding up planning decisions with AI",
+    "site": "google",
+    "slug": "speeding-up-planning-decisions-with-ai",
+    "title": "用 AI 加快规划审批决策",
+    "date": "2026-10-31",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "f3c86b7c7d650db1",
@@ -3422,6 +4766,26 @@
     "count": 46
   },
   {
+    "id": "4434dd57e3f9d4a6",
+    "url": "https://antigravity.google/blog/plugin-marketplace-in-antigravity/",
+    "en": "Plugin Marketplace in Antigravity",
+    "site": "google",
+    "slug": "plugin-marketplace-in-antigravity",
+    "title": "Antigravity 的插件市场",
+    "date": "2026-10-29",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "e63c44ee253751eb",
     "site": "anthropic",
     "slug": "ai-for-science-expands-foundations-research-institutions",
@@ -3502,6 +4866,26 @@
     "short": false,
     "mins": 6,
     "count": 58
+  },
+  {
+    "id": "a92d7b7ef0e2da4d",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "en": "Gemini 4 Carbon: Our next frontier model",
+    "site": "google",
+    "slug": "introducing-gemini-4-carbon",
+    "title": "Gemini 4 Carbon：我们的下一款前沿模型",
+    "date": "2026-10-28",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "dcad83d827337ce8",
@@ -3618,6 +5002,46 @@
     "short": false,
     "mins": 2,
     "count": 19
+  },
+  {
+    "id": "e97319d8730a2e80",
+    "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+    "en": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+    "site": "google",
+    "slug": "the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning",
+    "title": "睡眠框架——让大语言模型在持续学习中保留知识的新方法",
+    "date": "2026-10-27",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "e960e8891f7d7ad8",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+    "en": "Genie 4: A new generation of world simulation",
+    "site": "google",
+    "slug": "genie-4-a-new-generation-of-world-simulation",
+    "title": "Genie 4：新一代世界模拟技术",
+    "date": "2026-10-27",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "9a064d95901e645e",
@@ -3754,6 +5178,26 @@
     "count": 18
   },
   {
+    "id": "284abca01fb665a0",
+    "url": "https://antigravity.google/blog/gemini-4-argon-trillion-edge-graphs-and-tpu-kernels/",
+    "en": "How Gemini 4 Argon upleveled agents on Antigravity: Trillion-edge graphs and custom TPU kernels",
+    "site": "google",
+    "slug": "gemini-4-argon-trillion-edge-graphs-and-tpu-kernels",
+    "title": "从万亿条边的图到定制 TPU 内核，Gemini 4 Argon 如何增强 Antigravity 智能体的能力",
+    "date": "2026-10-26",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "e16222d83dd92652",
     "site": "anthropic",
     "slug": "alignment-assessment-ukaisi",
@@ -3834,6 +5278,26 @@
     "short": false,
     "mins": 2,
     "count": 11
+  },
+  {
+    "id": "30a34d758ba63be2",
+    "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+    "en": "Bringing foundational models to the front lines of TB screening",
+    "site": "google",
+    "slug": "bringing-foundational-models-to-the-front-lines-of-tb-screening",
+    "title": "把基础模型带到结核病筛查一线",
+    "date": "2026-10-23",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "bdc7b775ab8d2106",
@@ -3934,6 +5398,26 @@
     "short": false,
     "mins": 2,
     "count": 12
+  },
+  {
+    "id": "8f93170faf71fda6",
+    "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+    "en": "Beyond tree cover: mapping the world’s forest types",
+    "site": "google",
+    "slug": "beyond-tree-cover-mapping-the-worlds-forest-types",
+    "title": "不只看树木覆盖率：绘制全球森林类型地图",
+    "date": "2026-10-22",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "252684366be4bd9d",
@@ -4101,6 +5585,26 @@
     "short": false,
     "mins": 1,
     "count": 8
+  },
+  {
+    "id": "27c0a5d3fc255134",
+    "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+    "en": "Empowering frontline maternal care with AI-assisted ultrasound",
+    "site": "google",
+    "slug": "empowering-frontline-maternal-care-with-ai-assisted-ultrasound",
+    "title": "用 AI 辅助超声检查支持一线孕产妇保健工作",
+    "date": "2026-10-21",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "483ab5238e88e578",
@@ -4386,6 +5890,26 @@
     "count": 25
   },
   {
+    "id": "9394bb5d588b9fd8",
+    "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+    "en": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+    "site": "google",
+    "slug": "grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
+    "title": "让 AI 智能体立足生物学现实——自主湿实验室的基本构件",
+    "date": "2026-10-16",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "c3f9aa1e97f35f24",
     "site": "anthropic",
     "slug": "an-update-on-independent-evaluators",
@@ -4448,6 +5972,26 @@
     "short": false,
     "mins": 2,
     "count": 16
+  },
+  {
+    "id": "3b88e63140868036",
+    "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+    "en": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+    "site": "google",
+    "slug": "accelerating-antimicrobial-discovery",
+    "title": "借助 Google Antigravity 加快寻找抗菌肽",
+    "date": "2026-10-15",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "ad577cc4d385593c",
@@ -4568,6 +6112,86 @@
     "count": 11
   },
   {
+    "id": "6e6aab638b2a9ab0",
+    "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+    "en": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+    "site": "google",
+    "slug": "research-2026-10-ways-were-amplifying-human-ingenuity",
+    "title": "Research@ 2026——我们激发人类创造力的十种方式",
+    "date": "2026-10-14",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "b5f10d8395692173",
+    "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+    "en": "Analyzing technical documents with Deep Review",
+    "site": "google",
+    "slug": "analyzing-technical-documents-with-deep-review",
+    "title": "用 Deep Review 分析技术文档",
+    "date": "2026-10-14",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "f4c3b9d58e154e81",
+    "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+    "en": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+    "site": "google",
+    "slug": "putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges",
+    "title": "让 Earth AI 发挥作用——用地理空间智能体应对地球面临的重大挑战",
+    "date": "2026-10-14",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "b76b11a1199f73b7",
+    "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+    "en": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+    "site": "google",
+    "slug": "on-device-ai-scam-detection-mddi",
+    "title": "Google DeepMind 与新加坡政府合作，微调 AI 模型以识别诈骗",
+    "date": "2026-10-14",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "ff44501d216cdf26",
     "site": "anthropic",
     "slug": "redesigning-source-control",
@@ -4600,6 +6224,86 @@
     "short": false,
     "mins": 3,
     "count": 21
+  },
+  {
+    "id": "bf694c30da566160",
+    "url": "https://antigravity.google/blog/gemini-4-argon-in-google-antigravity/",
+    "en": "Gemini 4 Argon in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-4-argon-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini 4 Argon",
+    "date": "2026-10-13",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "0fb6a7bf6fd66852",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
+    "en": "Developing Gemini 4 Argon responsibly and safely",
+    "site": "google",
+    "slug": "gemini-4-model-safety-security",
+    "title": "以安全、负责任的方式开发 Gemini 4 Argon",
+    "date": "2026-10-13",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "88bebe9674d46295",
+    "url": "https://developers.googleblog.com/gemini-4-argon-for-robotics",
+    "en": "Gemini 4 Argon for Robotics",
+    "site": "google",
+    "slug": "gemini-4-argon-for-robotics",
+    "title": "面向机器人应用的 Gemini 4 Argon",
+    "date": "2026-10-13",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "ed1be8ea5f53c737",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+    "en": "Gemini 4 Argon: Built to solve your hardest problems",
+    "site": "google",
+    "slug": "introducing-gemini-4-argon",
+    "title": "Gemini 4 Argon：为解决你最棘手的问题而生",
+    "date": "2026-10-13",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "e258fe41ba82a747",
@@ -4894,6 +6598,26 @@
     "count": 41
   },
   {
+    "id": "5c27d8596f5d5deb",
+    "url": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+    "en": "Does better work always mean better workers?",
+    "site": "google",
+    "slug": "does-better-work-always-mean-better-workers",
+    "title": "工作成果更好，就一定意味着工作者更出色吗？",
+    "date": "2026-10-07",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "2bd8707fdab8226a",
     "site": "anthropic",
     "slug": "cyber-verification-program",
@@ -4974,6 +6698,46 @@
     "count": 17
   },
   {
+    "id": "d100e7052f5d6239",
+    "url": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+    "en": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+    "site": "google",
+    "slug": "earth-ais-planetary-geospatial-foundation-models-for-global-public-health",
+    "title": "将 Earth AI 的行星尺度地理空间基础模型用于全球公共卫生",
+    "date": "2026-10-06",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "651d5d4131fcec8a",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
+    "en": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+    "site": "google",
+    "slug": "embeddinggemma-2",
+    "title": "EmbeddingGemma 2：开放、轻量的多模态嵌入模型",
+    "date": "2026-10-06",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "d2b5b29b4c815525",
     "site": "openai",
     "slug": "eu-text-provenance",
@@ -5004,6 +6768,26 @@
     "short": false,
     "mins": 4,
     "count": 27
+  },
+  {
+    "id": "93854539beed00db",
+    "url": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+    "en": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+    "site": "google",
+    "slug": "open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle",
+    "title": "从情境视角看智能体隐私与安全中的未解问题和新兴问题",
+    "date": "2026-10-05",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "bfc4355d370530a8",
@@ -5054,6 +6838,26 @@
     "short": false,
     "mins": 3,
     "count": 26
+  },
+  {
+    "id": "13a08db808bbe118",
+    "url": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+    "en": "Toward provably private learning from federated data",
+    "site": "google",
+    "slug": "toward-provably-private-learning-from-federated-data",
+    "title": "迈向具有可证明隐私保障的联邦数据学习",
+    "date": "2026-10-02",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "0a1a9915f1bf1a41",
@@ -5184,6 +6988,46 @@
     "count": 40
   },
   {
+    "id": "8a18dee8ca8f941c",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+    "en": "Gemini 4 Argon: our next era of frontier intelligence",
+    "site": "google",
+    "slug": "gemini-4-argon",
+    "title": "Gemini 4 Argon：开启前沿智能的新阶段",
+    "date": "2026-09-30",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "08aa8115cb5d9c89",
+    "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+    "en": "Introducing SynthID Bio",
+    "site": "google",
+    "slug": "introducing-synthid-bio",
+    "title": "推出 SynthID Bio",
+    "date": "2026-09-30",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "853629b69b653c9d",
     "site": "anthropic",
     "slug": "your-thoughts-on-ai",
@@ -5262,6 +7106,26 @@
     "short": false,
     "mins": 8,
     "count": 57
+  },
+  {
+    "id": "b05df22ee8988874",
+    "url": "https://research.google/blog/how-diffusion-controller-unifies-and-simplifies-ai-image-generation/",
+    "en": "How Diffusion Controller unifies and simplifies AI image generation",
+    "site": "google",
+    "slug": "how-diffusion-controller-unifies-and-simplifies-ai-image-generation",
+    "title": "Diffusion Controller 如何统一并简化 AI 图像生成",
+    "date": "2026-09-29",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "96828b99e24f336d",
@@ -5360,6 +7224,26 @@
     "count": 20
   },
   {
+    "id": "c9dcdce6c786df94",
+    "url": "https://antigravity.google/blog/custom-agents-in-google-plugins/",
+    "en": "Custom agents in Google plugins",
+    "site": "google",
+    "slug": "custom-agents-in-google-plugins",
+    "title": "Google 插件中的自定义智能体",
+    "date": "2026-09-28",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "e49faaf95243e182",
     "site": "anthropic",
     "slug": "yes-claude-can-do-nine-loops",
@@ -5442,6 +7326,46 @@
     "short": false,
     "mins": 32,
     "count": 138
+  },
+  {
+    "id": "813cd9f4296a9ed0",
+    "url": "https://research.google/blog/coherent-long-form-video-generation/",
+    "en": "Automating coherent long-form video generation",
+    "site": "google",
+    "slug": "coherent-long-form-video-generation",
+    "title": "自动生成前后连贯的长视频",
+    "date": "2026-09-24",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "ca359f02283ba726",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/",
+    "en": "Introducing Gemini 3.8 Live with Live Avatar",
+    "site": "google",
+    "slug": "gemini-3-8-live-with-live-avatar",
+    "title": "推出配备 Live Avatar 的 Gemini 3.8 Live",
+    "date": "2026-09-24",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "73e86071f981e7f0",
@@ -5620,6 +7544,46 @@
     "short": false,
     "mins": 4,
     "count": 21
+  },
+  {
+    "id": "1043d9fe80283e6f",
+    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+    "en": "Advancing Private AI Compute with secure, server-side memory",
+    "site": "google",
+    "slug": "advancing-private-ai-compute-with-secure-server-side-memory",
+    "title": "用安全的服务端记忆功能推进 Private AI Compute",
+    "date": "2026-09-23",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "c99106a5c97c0f28",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
+    "en": "Gemini 3.8 text-to-speech says hello",
+    "site": "google",
+    "slug": "gemini-3-8-text-to-speech",
+    "title": "Gemini 3.8 文本转语音功能与大家见面了",
+    "date": "2026-09-23",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "ec3fa700ebba74f4",
@@ -5830,6 +7794,26 @@
     "count": 4
   },
   {
+    "id": "8bc15d2d1c9f7dbc",
+    "url": "https://research.google/blog/millemiglia-a-realistic-instance-generator-for-middle-mile-logistics/",
+    "en": "MilleMiglia: A realistic instance generator for middle-mile logistics",
+    "site": "google",
+    "slug": "millemiglia-a-realistic-instance-generator-for-middle-mile-logistics",
+    "title": "MilleMiglia——为中段物流生成贴近现实的问题实例",
+    "date": "2026-09-18",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "b44c829b27028fd7",
     "site": "anthropic",
     "slug": "claude-uplifts-biomolecular-modeling",
@@ -5911,6 +7895,26 @@
     "short": false,
     "count": 79,
     "mins": 18
+  },
+  {
+    "id": "9a68e948c26f7b48",
+    "url": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui/",
+    "en": "The future of practice: Enabling teachers to create learning interactives with generative UI",
+    "site": "google",
+    "slug": "the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui",
+    "title": "练习的未来——让教师用生成式用户界面制作互动学习材料",
+    "date": "2026-09-17",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "b0366f9850a9d166",
@@ -6023,6 +8027,46 @@
     "short": false,
     "mins": 21,
     "count": 150
+  },
+  {
+    "id": "acfc7f548a899d3e",
+    "url": "https://research.google/blog/bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train/",
+    "en": "Bypassing inference bottlenecks: Accelerating complex AI search with Retrieve-for-Train",
+    "site": "google",
+    "slug": "bypassing-inference-bottlenecks-accelerating-complex-ai-search-with-retrieve-for-train",
+    "title": "绕过推理瓶颈——用 Retrieve-for-Train 加速复杂的 AI 搜索",
+    "date": "2026-09-15",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "25823e681aab7b46",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
+    "en": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+    "site": "google",
+    "slug": "gemini-3-8-live-gemini-3-8-live-extended-thinking",
+    "title": "推出 Gemini 3.8 Live 和 3.8 Live Extended Thinking",
+    "date": "2026-09-15",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "7f82d995c515e5ba",
@@ -6205,6 +8249,26 @@
     "short": false,
     "mins": 4,
     "count": 46
+  },
+  {
+    "id": "08a3d9b2900ccf7d",
+    "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/",
+    "en": "ToolGrad: Efficient tool-use dataset generation with textual \"gradients\"",
+    "site": "google",
+    "slug": "toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients",
+    "title": "ToolGrad——借助文本“梯度”高效生成工具使用数据集",
+    "date": "2026-09-10",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "415f8f1af13b2f4b",
@@ -6401,6 +8465,26 @@
     "count": 40
   },
   {
+    "id": "825546b9e9e150a7",
+    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+    "en": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+    "site": "google",
+    "slug": "alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "title": "AlphaGenome Atlas：绘制预测图谱，覆盖人类基因组中所有可能的 DNA 单碱基变化",
+    "date": "2026-09-08",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "073b13b14ae0138b",
     "site": "openai",
     "slug": "supporting-independent-journalism-in-ukraine",
@@ -6547,6 +8631,66 @@
     "count": 15
   },
   {
+    "id": "9864db7c0affa455",
+    "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
+    "en": "Transfer learning for genomic prediction in underrepresented populations",
+    "site": "google",
+    "slug": "transfer-learning-for-genomic-prediction-in-underrepresented-populations",
+    "title": "用迁移学习为样本代表性不足的人群开展基因组预测",
+    "date": "2026-09-03",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "7fd820e1b998b43e",
+    "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+    "en": "A connectomics milestone: Mapping the complete male fruit fly brain",
+    "site": "google",
+    "slug": "a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain",
+    "title": "连接组学的里程碑——绘制雄性果蝇完整的脑连接图谱",
+    "date": "2026-09-03",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "68697d8b4a8e1c15",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/",
+    "en": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+    "site": "google",
+    "slug": "introducing-weathernext-3",
+    "title": "推出 WeatherNext 3，我们迄今最先进、最准确的全球天气 AI 模型",
+    "date": "2026-09-03",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "3bda12e16fd31e0e",
     "site": "openai",
     "slug": "atv-big-air-tour",
@@ -6561,6 +8705,46 @@
     "short": false,
     "mins": 4,
     "count": 35
+  },
+  {
+    "id": "445c9f3e3d31d266",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/fairwind-program/",
+    "en": "Proactive cyber defense for governments and enterprises",
+    "site": "google",
+    "slug": "fairwind-program",
+    "title": "为政府和企业提供主动网络防御",
+    "date": "2026-09-02",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "ef239918f16e1482",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+    "en": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+    "site": "google",
+    "slug": "3-8-flash-and-3-8-flash-cyber",
+    "title": "推出 Gemini 3.8 Flash 和 3.8 Flash Cyber",
+    "date": "2026-09-02",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "b085c7f1762bfee8",
@@ -6645,6 +8829,66 @@
     "count": 37
   },
   {
+    "id": "9d08610d0aa41c2f",
+    "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/",
+    "en": "Mapping global methane emissions from space with deep learning",
+    "site": "google",
+    "slug": "mapping-global-methane-emissions-from-space-with-deep-learning",
+    "title": "借助深度学习从太空绘制全球甲烷排放分布图",
+    "date": "2026-09-01",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "4bfda8d7a9255152",
+    "url": "https://antigravity.google/blog/gemini-3-8-flash-in-google-antigravity/",
+    "en": "Gemini 3.8 Flash in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-3-8-flash-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini 3.8 Flash",
+    "date": "2026-09-01",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "5cd085900610be52",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/",
+    "en": "Introducing agentic video understanding with Gemini",
+    "site": "google",
+    "slug": "introducing-agentic-video-in-gemini",
+    "title": "推出借助 Gemini 智能体理解视频的新能力",
+    "date": "2026-09-01",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "8ed1599eb95bc766",
     "site": "anthropic",
     "slug": "improving-alignment-security-efforts",
@@ -6723,6 +8967,26 @@
     "short": false,
     "mins": 3,
     "count": 25
+  },
+  {
+    "id": "dea1017d6754b207",
+    "url": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+    "en": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+    "site": "google",
+    "slug": "timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting",
+    "title": "TimesFM-3——用于多变量预测的零样本基础模型",
+    "date": "2026-08-31",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "a9acbff7bd542e61",
@@ -6839,6 +9103,95 @@
     "count": 38
   },
   {
+    "id": "c5b24f7b84897b1a",
+    "url": "https://research.google/blog/planetary-prediction-engine-automating-global-models-via-earth-ai/",
+    "en": "Planetary prediction engine: Automating global models via Earth AI",
+    "site": "google",
+    "slug": "planetary-prediction-engine-automating-global-models-via-earth-ai",
+    "title": "行星预测引擎——借助 Earth AI 实现全球建模自动化",
+    "date": "2026-08-27",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "6b0f99ec695480ad",
+    "url": "https://antigravity.google/blog/teamwork-when-ai-becomes-a-research-partner/",
+    "en": "Teamwork: when AI becomes a research partner",
+    "site": "google",
+    "slug": "teamwork-when-ai-becomes-a-research-partner",
+    "title": "Teamwork 如何让 AI 成为研究伙伴",
+    "date": "2026-08-27",
+    "group": "Google Antigravity",
+    "topic": "多智能体",
+    "channel": "antigravity",
+    "tags": [
+      "智能体",
+      "Google Antigravity",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 15,
+    "count": 73,
+    "reason": "一份长证明要怎样拆，哪些工作留给独立的审查者？",
+    "jump": 28,
+    "gRank": 1,
+    "companion": "e2307d7e10d03920"
+  },
+  {
+    "id": "6ea4b2dafda1ebb5",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/",
+    "en": "Gemini Omni 1.1 Flash lets you build with more control",
+    "site": "google",
+    "slug": "build-with-gemini-omni-1-1-flash",
+    "title": "Gemini Omni 1.1 Flash 让你在创作时拥有更多控制权",
+    "date": "2026-08-27",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "f0dc85dcc6d3444f",
+    "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+    "en": "Piloting the world's first double-blind AI evaluations",
+    "site": "google",
+    "slug": "piloting-the-worlds-first-double-blind-ai-evaluations",
+    "title": "试行全球首批双盲 AI 评估",
+    "date": "2026-08-27",
+    "group": "Google DeepMind",
+    "topic": "评测方法",
+    "channel": "deepmind",
+    "tags": [
+      "评测",
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 3,
+    "count": 12,
+    "reason": "评测组织和模型开发者各自保护什么，谁能接触测试题？",
+    "jump": 6,
+    "gRank": 10,
+    "companion": "10b59b402b80208a"
+  },
+  {
     "id": "f4efc55098543f59",
     "site": "anthropic",
     "slug": "enabling-independent-research",
@@ -6919,6 +9272,66 @@
     "short": false,
     "mins": 5,
     "count": 52
+  },
+  {
+    "id": "05cc66113318e80d",
+    "url": "https://research.google/blog/glucofm-foundation-model-for-continuous-glucose-monitoring/",
+    "en": "GlucoFM: Foundation model for continuous glucose monitoring",
+    "site": "google",
+    "slug": "glucofm-foundation-model-for-continuous-glucose-monitoring",
+    "title": "GlucoFM——用于连续血糖监测的基础模型",
+    "date": "2026-08-26",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "8a15695f2ffbc8a5",
+    "url": "https://antigravity.google/blog/visualizing-with-the-help-of-antigravity/",
+    "en": "Visualizing with the help of Antigravity",
+    "site": "google",
+    "slug": "visualizing-with-the-help-of-antigravity",
+    "title": "借助 Antigravity 制作可视化图表",
+    "date": "2026-08-26",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "7c81afa81614f7d1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+    "en": "Intelligent transcription with Gemini 3.5 Transcribe",
+    "site": "google",
+    "slug": "gemini-3-5-transcribe",
+    "title": "使用 Gemini 3.5 Transcribe 进行智能转写",
+    "date": "2026-08-26",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "1e032b3767d6bbcd",
@@ -7005,6 +9418,26 @@
     "count": 25
   },
   {
+    "id": "b10425dbb6909dfa",
+    "url": "https://research.google/blog/agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr/",
+    "en": "AgentHands: Generating interactive hand gestures for spatially grounded agent conversations in XR",
+    "site": "google",
+    "slug": "agenthands-generating-interactive-hand-gestures-for-spatially-grounded-agent-conversations-in-xr",
+    "title": "AgentHands——在扩展现实中为结合空间情境的智能体对话生成交互手势",
+    "date": "2026-08-25",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "abd52c9f1dde403e",
     "site": "openai",
     "slug": "gpt-5-6-in-kiro",
@@ -7021,6 +9454,106 @@
     "short": false,
     "mins": 2,
     "count": 19
+  },
+  {
+    "id": "4f53f9286c5f8a76",
+    "url": "https://antigravity.google/blog/vcs-and-terminal/",
+    "en": "Improving the version control experience",
+    "site": "google",
+    "slug": "vcs-and-terminal",
+    "title": "改善版本控制体验",
+    "date": "2026-08-24",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "6307133702148d12",
+    "url": "https://research.google/blog/an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data/",
+    "en": "An AI tool for prioritizing candidate biomarkers from wearable sensor data",
+    "site": "google",
+    "slug": "an-ai-tool-for-prioritizing-candidate-biomarkers-from-wearable-sensor-data",
+    "title": "一种根据可穿戴传感器数据为候选生物标志物排定优先级的 AI 工具",
+    "date": "2026-08-21",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "e1b962a17419559b",
+    "url": "https://research.google/blog/how-mobility-gives-language-models-a-deeper-understanding-of-place/",
+    "en": "How mobility gives language models a deeper understanding of place",
+    "site": "google",
+    "slug": "how-mobility-gives-language-models-a-deeper-understanding-of-place",
+    "title": "出行信息如何让语言模型更深入地理解地点",
+    "date": "2026-08-21",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "090075e45264ddc5",
+    "url": "https://antigravity.google/blog/remote-control-for-antigravity/",
+    "en": "Antigravity anywhere with Remote Control",
+    "site": "google",
+    "slug": "remote-control-for-antigravity",
+    "title": "借助远程控制，随时随地使用 Antigravity",
+    "date": "2026-08-21",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "76900827bd8bbfff",
+    "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+    "en": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+    "site": "google",
+    "slug": "from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+    "title": "从 Atari 到 EVE Online：在 15 年游戏 AI 研究的基础上继续探索",
+    "date": "2026-08-21",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "68bd2e32c09542cb",
@@ -7053,6 +9586,46 @@
     "short": false,
     "mins": 4,
     "count": 29
+  },
+  {
+    "id": "51b6521f4a585c04",
+    "url": "https://antigravity.google/blog/antigravity-enterprise/",
+    "en": "Bringing Antigravity to Gemini Enterprise: Agentic workflows for every developer",
+    "site": "google",
+    "slug": "antigravity-enterprise",
+    "title": "Antigravity 入驻 Gemini Enterprise，让每位开发者都能用上智能体工作流",
+    "date": "2026-08-20",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "06c16aefee812227",
+    "url": "https://antigravity.google/blog/antigravity-ide-extensions/",
+    "en": "Introducing IDE extensions",
+    "site": "google",
+    "slug": "antigravity-ide-extensions",
+    "title": "推出 IDE 扩展",
+    "date": "2026-08-20",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "df8f12302a5b421a",
@@ -7269,6 +9842,26 @@
     "count": 28
   },
   {
+    "id": "f987f977374481b4",
+    "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
+    "en": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
+    "site": "google",
+    "slug": "seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery",
+    "title": "把目光投向 BMI 之外——用智能手机拍摄的图像估计心血管代谢风险",
+    "date": "2026-08-17",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "e68246067eeddf6e",
     "site": "anthropic",
     "slug": "claude-text-watermark",
@@ -7353,6 +9946,46 @@
     "count": 11
   },
   {
+    "id": "c19ea215e9d4e010",
+    "url": "https://antigravity.google/blog/gemini-3-7-flash-in-google-antigravity/",
+    "en": "Gemini 3.7 Flash in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-3-7-flash-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini 3.7 Flash",
+    "date": "2026-08-13",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "48a389c50c9bee68",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+    "en": "Introducing Gemini 3.7 Flash",
+    "site": "google",
+    "slug": "introducing-gemini-3-7-flash",
+    "title": "推出 Gemini 3.7 Flash",
+    "date": "2026-08-13",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "f2323421e5e51bb8",
     "site": "anthropic",
     "slug": "reviewing-the-evidence-on-worker-retraining-programs",
@@ -7419,6 +10052,66 @@
     "count": 16
   },
   {
+    "id": "503d2ff076e3c25f",
+    "url": "https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality/",
+    "en": "Empty shelves or lost keys? Recall is the bottleneck for parametric factuality",
+    "site": "google",
+    "slug": "empty-shelves-or-lost-keys-recall-is-the-bottleneck-for-parametric-factuality",
+    "title": "是货架空了，还是钥匙丢了？提取记忆是模型准确复述参数所存事实的瓶颈",
+    "date": "2026-08-12",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "250c46fdfeb217a3",
+    "url": "https://antigravity.google/blog/introducing-custom-agents/",
+    "en": "Introducing custom agents",
+    "site": "google",
+    "slug": "introducing-custom-agents",
+    "title": "推出自定义智能体",
+    "date": "2026-08-12",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "c26c8d5a4e90c678",
+    "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+    "en": "Putting sign language AI into users’ hands",
+    "site": "google",
+    "slug": "putting-sign-language-ai-into-users-hands",
+    "title": "让用户用上手语 AI",
+    "date": "2026-08-12",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "8837967659e1bfad",
     "site": "anthropic",
     "slug": "tx-data-center-support",
@@ -7465,6 +10158,26 @@
     "short": false,
     "mins": 1,
     "count": 14
+  },
+  {
+    "id": "695b538e38b8d190",
+    "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
+    "en": "Advancing AMIE towards expert-level audio-visual clinical consultations",
+    "site": "google",
+    "slug": "advancing-amie-towards-expert-level-audio-visual-clinical-consultations",
+    "title": "推动 AMIE 的视听临床问诊能力迈向专家水平",
+    "date": "2026-08-11",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "ad55208f067fb11b",
@@ -7707,6 +10420,26 @@
     "count": 35
   },
   {
+    "id": "ebc5821a44c45c7a",
+    "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+    "en": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+    "site": "google",
+    "slug": "weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+    "title": "WeatherNext：AI 模型在气旋预报上取得突破",
+    "date": "2026-08-06",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "cde859f5c947a2b8",
     "site": "anthropic",
     "slug": "tino-cuellar",
@@ -7937,6 +10670,71 @@
     "count": 43
   },
   {
+    "id": "b718c754e1fc2a84",
+    "url": "https://research.google/blog/science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence/",
+    "en": "Science One Framework: A verifiable autonomous research framework via Chain-of-Evidence",
+    "site": "google",
+    "slug": "science-one-framework-a-verifiable-autonomous-research-framework-via-chain-of-evidence",
+    "title": "Science One 框架——借助证据链实现可验证的自主研究",
+    "date": "2026-07-30",
+    "group": "Google Research",
+    "topic": "科研方法",
+    "channel": "research",
+    "tags": [
+      "智能体",
+      "评测",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "count": 34,
+    "reason": "逐项追踪研究中的论断怎样对应到证据。",
+    "jump": 3,
+    "gRank": 11,
+    "companion": "f0dc85dcc6d3444f"
+  },
+  {
+    "id": "a27bdeca48290216",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/",
+    "en": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+    "site": "google",
+    "slug": "gemini-robotics-er-2",
+    "title": "Gemini Robotics ER 2：用视频理解、任务编排和多机器人协作推动机器人技术发展",
+    "date": "2026-07-30",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "bba16244a7af23a2",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+    "en": "Gemini Robotics 2 brings whole body intelligence to robots",
+    "site": "google",
+    "slug": "gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+    "title": "Gemini Robotics 2 为机器人带来全身智能",
+    "date": "2026-07-30",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "265c6a0134aba9b6",
     "site": "openai",
     "slug": "how-two-settings-tripled-our-arc-agi-3-scores",
@@ -7985,6 +10783,26 @@
     "short": false,
     "mins": 7,
     "count": 25
+  },
+  {
+    "id": "d0cb889714247604",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/",
+    "en": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+    "site": "google",
+    "slug": "lyria-3-5",
+    "title": "在 Google Flow Music 中推出 Lyria 3.5，提升音乐表现力、作词、演唱和创作控制能力",
+    "date": "2026-07-29",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "5f83f5347c32a35f",
@@ -8232,6 +11050,66 @@
     "count": 46
   },
   {
+    "id": "3cf71528e601f2c6",
+    "url": "https://research.google/blog/symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment/",
+    "en": "SymptomAI: Towards a conversational AI agent for everyday symptom assessment",
+    "site": "google",
+    "slug": "symptomai-towards-a-conversational-ai-agent-for-everyday-symptom-assessment",
+    "title": "SymptomAI——探索用于日常症状评估的对话式 AI 智能体",
+    "date": "2026-07-22",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "e6d40de049c53b83",
+    "url": "https://research.google/blog/towards-a-quantum-computer-that-learns-from-its-errors/",
+    "en": "Towards a quantum computer that learns from its errors",
+    "site": "google",
+    "slug": "towards-a-quantum-computer-that-learns-from-its-errors",
+    "title": "迈向能够从自身错误中学习的量子计算机",
+    "date": "2026-07-22",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "a14760275368889e",
+    "url": "https://cloud.google.com/blog/topics/public-sector/accelerating-frontiers-of-scientific-discovery-40-million-dollar-commitment-genesis-mission",
+    "en": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+    "site": "google",
+    "slug": "accelerating-frontiers-of-scientific-discovery-40-million-dollar-commitment-genesis-mission",
+    "title": "加快前沿科学发现：Google 承诺为 Genesis Mission 投入 4000 万美元",
+    "date": "2026-07-22",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "9d9e4fbe80b29906",
     "site": "anthropic",
     "slug": "donation-public-first-action",
@@ -8294,6 +11172,66 @@
     "short": false,
     "mins": 3,
     "count": 11
+  },
+  {
+    "id": "f91d26030a32a634",
+    "url": "https://antigravity.google/blog/gemini-3-6-flash-in-google-antigravity/",
+    "en": "Gemini 3.6 Flash in Google Antigravity",
+    "site": "google",
+    "slug": "gemini-3-6-flash-in-google-antigravity",
+    "title": "Google Antigravity 接入 Gemini 3.6 Flash",
+    "date": "2026-07-21",
+    "group": "Google Antigravity",
+    "topic": "Google Antigravity",
+    "channel": "antigravity",
+    "tags": [
+      "Google Antigravity"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "969044f63ea6bfa4",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber/",
+    "en": "Introducing Gemini 3.5 Flash Cyber",
+    "site": "google",
+    "slug": "introducing-gemini-3-5-flash-cyber",
+    "title": "推出 Gemini 3.5 Flash Cyber",
+    "date": "2026-07-21",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "268e6f2a79ee0b9b",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+    "en": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+    "site": "google",
+    "slug": "gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
+    "title": "推出 Gemini 3.6 Flash、3.5 Flash-Lite 和 3.5 Flash Cyber",
+    "date": "2026-07-21",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "413ef8ab41769726",
@@ -8396,6 +11334,26 @@
     "count": 34
   },
   {
+    "id": "16e13c52f7cd02d4",
+    "url": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+    "en": "Our approach to bioresilience",
+    "site": "google",
+    "slug": "our-approach-to-bioresilience",
+    "title": "我们如何增强生物安全韧性",
+    "date": "2026-07-16",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "23b1197c74335456",
     "site": "openai",
     "slug": "advancing-ai-safety-through-state-and-federal-action",
@@ -8428,6 +11386,26 @@
     "short": false,
     "mins": 7,
     "count": 47
+  },
+  {
+    "id": "0877aa60b576cb39",
+    "url": "https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/",
+    "en": "Towards demystifying the creativity of diffusion models",
+    "site": "google",
+    "slug": "towards-demystifying-the-creativity-of-diffusion-models",
+    "title": "探寻扩散模型创造力的奥秘",
+    "date": "2026-07-15",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "0221b1d0649ec5f2",
@@ -8528,6 +11506,26 @@
     "short": false,
     "mins": 1,
     "count": 9
+  },
+  {
+    "id": "13a6d9819972b9b7",
+    "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi/",
+    "en": "Empowering India’s next generation of innovators with ATL Saathi",
+    "site": "google",
+    "slug": "empowering-indias-next-generation-of-innovators-with-atl-saathi",
+    "title": "用 ATL Saathi 支持印度新一代创新者",
+    "date": "2026-07-14",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "dbe42569b9cac6f1",
@@ -8722,6 +11720,26 @@
     "count": 127
   },
   {
+    "id": "fe4b92f86d70ac26",
+    "url": "https://research.google/blog/sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data/",
+    "en": "SensorFM: Towards a general intelligence and interface for wearable health data",
+    "site": "google",
+    "slug": "sensorfm-towards-a-general-intelligence-and-interface-for-wearable-health-data",
+    "title": "SensorFM——面向可穿戴设备健康数据的通用智能与接口探索",
+    "date": "2026-07-09",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "ae0ec71fdcb44d65",
     "site": "anthropic",
     "slug": "off-switch-dual-use",
@@ -8850,6 +11868,26 @@
     "short": false,
     "mins": 5,
     "count": 37
+  },
+  {
+    "id": "7133420019ec8821",
+    "url": "https://research.google/blog/the-power-of-collaboration-how-we-can-reduce-traffic-congestion/",
+    "en": "The power of collaboration: How we can reduce traffic congestion",
+    "site": "google",
+    "slug": "the-power-of-collaboration-how-we-can-reduce-traffic-congestion",
+    "title": "协作的力量——我们怎样才能缓解交通拥堵",
+    "date": "2026-07-07",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
   },
   {
     "id": "b36169a44d2ecc6a",
@@ -9014,6 +12052,66 @@
     "count": 144
   },
   {
+    "id": "b92dd0b94679a471",
+    "url": "https://research.google/blog/expanding-our-heat-resilience-data-to-50-global-cities/",
+    "en": "Expanding our Heat Resilience data to 50+ global cities",
+    "site": "google",
+    "slug": "expanding-our-heat-resilience-data-to-50-global-cities",
+    "title": "将我们的高温韧性数据覆盖范围扩大到全球 50 多座城市",
+    "date": "2026-06-30",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "09003992a429ebe5",
+    "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
+    "en": "Introducing TabFM: A zero-shot foundation model for tabular data",
+    "site": "google",
+    "slug": "introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data",
+    "title": "推出 TabFM——面向表格数据的零样本基础模型",
+    "date": "2026-06-30",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
+    "id": "45eaa6368fea0f09",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/",
+    "en": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+    "site": "google",
+    "slug": "gemini-omni-flash-nano-banana-2-lite",
+    "title": "开始使用 Nano Banana 2 Lite 和 Gemini Omni Flash 创作",
+    "date": "2026-06-30",
+    "group": "Google DeepMind",
+    "topic": "Google DeepMind",
+    "channel": "deepmind",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "247324a6d137edef",
     "site": "openai",
     "slug": "mapping-ai-jobs-transition-eu",
@@ -9078,6 +12176,26 @@
     "count": 38
   },
   {
+    "id": "773726e7ec977d1e",
+    "url": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction/",
+    "en": "Accelerating Gemini Nano models on Pixel with frozen Multi-Token Prediction",
+    "site": "google",
+    "slug": "accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction",
+    "title": "用冻结的多词元预测机制加速 Pixel 上的 Gemini Nano 模型",
+    "date": "2026-06-26",
+    "group": "Google Research",
+    "topic": "Google Research",
+    "channel": "research",
+    "tags": [
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 0,
+    "count": 0,
+    "listing": true
+  },
+  {
     "id": "3d99cf87d464b7af",
     "site": "openai",
     "url": "https://openai.com/index/how-agents-are-transforming-work",
@@ -9098,6 +12216,34 @@
     "reason": "从 Codex 的使用数据看哪些人开始委派工作，任务变长时又能据此推断什么。",
     "rank": 15,
     "jump": 8
+  },
+  {
+    "id": "a9c2163b7544aa77",
+    "url": "https://deepmind.google/research/publications/239142/",
+    "en": "From AGI to ASI",
+    "site": "google",
+    "slug": "239142",
+    "title": "从通用人工智能（AGI）到超级人工智能（ASI）｜报告摘要",
+    "date": "2026-06-12",
+    "group": "Google DeepMind",
+    "topic": "递归自我改进",
+    "channel": "deepmind",
+    "tags": [
+      "递归自我改进",
+      "Google DeepMind"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 2,
+    "count": 8,
+    "reason": "报告把递归改进和大规模智能体协作列为两条潜在路径。此处收录官网摘要。",
+    "jump": 0,
+    "gRank": 6,
+    "companion": "10538c022345675d",
+    "abstract": true,
+    "classic": "递归自我改进",
+    "rank": 30,
+    "collection": 3
   },
   {
     "id": "9e5e9682128d06c8",
@@ -9167,6 +12313,34 @@
     "rank": 20,
     "jump": 42,
     "collection": 2
+  },
+  {
+    "id": "04549386e189060e",
+    "url": "https://deepmind.google/blog/alphaevolve-impact/",
+    "en": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+    "site": "google",
+    "slug": "alphaevolve-impact",
+    "title": "AlphaEvolve：由 Gemini 驱动的编程智能体如何将影响扩展到各个领域",
+    "date": "2026-05-07",
+    "group": "Google DeepMind",
+    "topic": "递归自我改进",
+    "channel": "deepmind",
+    "tags": [
+      "递归自我改进",
+      "Google DeepMind",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 12,
+    "count": 37,
+    "reason": "把这篇周年回顾和首篇放在一起，区分算法改进和模型训练改进。",
+    "jump": 17,
+    "gRank": 5,
+    "companion": "682aca50f98353f5",
+    "classic": "递归自我改进",
+    "rank": 29,
+    "collection": 3
   },
   {
     "id": "67bcc7f0597adb97",
@@ -9429,6 +12603,33 @@
     "collection": 2
   },
   {
+    "id": "f854e02452e197ae",
+    "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+    "en": "Towards a science of scaling agent systems: When and why agent systems work",
+    "site": "google",
+    "slug": "towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
+    "title": "探索智能体系统的规模扩展规律——智能体系统何时有效，为什么有效？",
+    "date": "2026-01-28",
+    "group": "Google Research",
+    "topic": "多智能体",
+    "channel": "research",
+    "tags": [
+      "智能体",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 7,
+    "count": 38,
+    "reason": "看同一组智能体在财务分析和顺序规划中怎样得出相反的结果。",
+    "jump": 16,
+    "gRank": 0,
+    "companion": "ea7cfd31aaf21dbe",
+    "classic": "多智能体",
+    "rank": 27,
+    "collection": 3
+  },
+  {
     "id": "ae10eb4597fe2dea",
     "site": "openai",
     "url": "https://openai.com/index/unrolling-the-codex-agent-loop",
@@ -9616,6 +12817,34 @@
     "jump": 11
   },
   {
+    "id": "682aca50f98353f5",
+    "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+    "en": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+    "site": "google",
+    "slug": "alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+    "title": "AlphaEvolve：由 Gemini 驱动、用于设计先进算法的编程智能体",
+    "date": "2025-05-14",
+    "group": "Google DeepMind",
+    "topic": "递归自我改进",
+    "channel": "deepmind",
+    "tags": [
+      "递归自我改进",
+      "Google DeepMind",
+      "开发"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 12,
+    "count": 36,
+    "reason": "一个内核提速 23%，为什么换算到 Gemini 整体训练时间只缩短了 1%？",
+    "jump": 4,
+    "gRank": 4,
+    "companion": "04549386e189060e",
+    "classic": "递归自我改进",
+    "rank": 28,
+    "collection": 3
+  },
+  {
     "id": "bd68567228d606f3",
     "site": "openai",
     "url": "https://openai.com/index/new-tools-for-building-agents",
@@ -9686,6 +12915,87 @@
     "jump": 28,
     "collection": 2,
     "companion": "33e5e5bcd68981ac"
+  },
+  {
+    "id": "f53734a64b2a26c1",
+    "url": "https://research.google/blog/accelerating-code-migrations-with-ai/",
+    "en": "Accelerating code migrations with AI",
+    "site": "google",
+    "slug": "accelerating-code-migrations-with-ai",
+    "title": "用 AI 加快代码迁移",
+    "date": "2024-07-18",
+    "group": "Google Research",
+    "topic": "日常开发",
+    "channel": "research",
+    "tags": [
+      "开发",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "count": 50,
+    "reason": "从发现需要迁移的位置，到验证和审查，逐步看工程师在哪些环节介入。",
+    "jump": 5,
+    "gRank": 7,
+    "companion": "69fbec9981f84b43",
+    "classic": "日常开发",
+    "rank": 31,
+    "collection": 3
+  },
+  {
+    "id": "4122cdd5b152f431",
+    "url": "https://research.google/blog/ai-in-software-engineering-at-google-progress-and-the-path-ahead/",
+    "en": "AI in software engineering at Google: Progress and the path ahead",
+    "site": "google",
+    "slug": "ai-in-software-engineering-at-google-progress-and-the-path-ahead",
+    "title": "Google 软件工程中的 AI——进展与未来方向",
+    "date": "2024-06-06",
+    "group": "Google Research",
+    "topic": "日常开发",
+    "channel": "research",
+    "tags": [
+      "开发",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 11,
+    "count": 38,
+    "reason": "对照代码补全、代码审查和大规模迁移，看看 Google 选择了哪些效果指标。",
+    "jump": 9,
+    "gRank": 8,
+    "companion": "f53734a64b2a26c1",
+    "classic": "日常开发",
+    "rank": 32,
+    "collection": 3
+  },
+  {
+    "id": "32ee4486e4401201",
+    "url": "https://research.google/blog/resolving-code-review-comments-with-ml/",
+    "en": "Resolving code review comments with ML",
+    "site": "google",
+    "slug": "resolving-code-review-comments-with-ml",
+    "title": "用机器学习处理代码审查意见",
+    "date": "2023-05-23",
+    "group": "Google Research",
+    "topic": "日常开发",
+    "channel": "research",
+    "tags": [
+      "开发",
+      "Google Research"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "count": 29,
+    "reason": "建议按钮换了位置之后，有多少人愿意先看看建议？留意预览和采纳的区别。",
+    "jump": 2,
+    "gRank": 9,
+    "companion": "4122cdd5b152f431",
+    "classic": "日常开发",
+    "rank": 33,
+    "collection": 3
   },
   {
     "id": "d7f602cae828f90d",

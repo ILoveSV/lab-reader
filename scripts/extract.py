@@ -72,7 +72,13 @@ def extract(item,source,folder='inputs'):
     raw=page(loc)
     if not raw.exists():return
     s=BeautifulSoup(raw.read_text(encoding='utf8',errors='replace'),'lxml')
-    if url.rstrip('/').endswith('/features/making-of-claude-code'):
+    if source=='google':
+        from g_deepmind import extract_google as deepmind
+        from g_research import extract_google as research
+        from g_antigravity import extract_google as antigravity
+        reader={'deepmind.google':deepmind,'research.google':research,'antigravity.google':antigravity}[urlsplit(url).hostname]
+        blocks=reader(s,url)['blocks']
+    elif url.rstrip('/').endswith('/features/making-of-claude-code'):
         blocks,_=oral_history(s)
     else:
         blocks=standard_blocks(s,is_a,url,item['title'])

@@ -23,20 +23,28 @@ def check(write=False):
     for entry in items:
         id=entry['id']
         assert key(entry['url'])==id
-        assert entry['site'] in ('openai','anthropic')
-        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com')
+        assert entry['site'] in ('openai','anthropic','google')
+        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com','deepmind.google','research.google','antigravity.google','blog.google','developers.googleblog.com','cloud.google.com')
         released=str(date.fromisoformat(entry['date']))
         if entry.get('classic'):
             assert released<START and entry.get('reason') and isinstance(entry.get('rank'),int)
             stats['classics']+=1
         else:assert START<=released<=END
-        assert entry['title'] and entry['count']>0
+        assert entry['title'] and (entry['count']>0 or entry.get('listing'))
+        if entry['site']=='google':
+            assert entry['channel'] in ('research','deepmind','antigravity')
+            if entry.get('listing'):
+                assert entry['count']==0
+            else:
+                assert 0<=entry['jump']<entry['count']
+                assert urlsplit(entry['url']).netloc==entry['channel']+'.google'
+                assert all(0<=n<=entry['count'] and src.startswith('https://') for n,src,ratio in pages[id]['figures'])
         doc=read(WORK/'inputs'/(id+'.json'))
         stats[entry['site']]+=1
         if not doc:continue
         assert doc['url']==entry['url'] and len(doc['blocks'])==entry['count'],(id,entry['url'])
         assert all(k and t for k,t in doc['blocks'])
-        if entry.get('classic'):assert doc['blocks'][entry['jump']][0]=='h'
+        if 'jump' in entry:assert doc['blocks'][entry['jump']][0]=='h'
         stats['english']+=1
         stats['paragraphs']+=len(doc['blocks'])
         stats['words']+=sum(len(t.split()) for k,t in doc['blocks'] if k!='code')

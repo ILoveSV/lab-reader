@@ -24,7 +24,7 @@ def get(url,dest=None):
     if not dest: dest=page(url)
     if dest.exists(): return dest
     host=urlsplit(url).hostname
-    if urlsplit(url).scheme!='https' or host not in ['www.anthropic.com','openai.com','alignment.anthropic.com','institute.anthropic.com','claude.com','www.claude.com','deploymentsafety.openai.com']:
+    if urlsplit(url).scheme!='https' or host not in ['www.anthropic.com','openai.com','alignment.anthropic.com','institute.anthropic.com','claude.com','www.claude.com','deploymentsafety.openai.com','deepmind.google','research.google','antigravity.google']:
         raise ValueError('Unexpected host')
     tmp=dest.with_suffix('.tmp'+str(os.getpid()))
     try:

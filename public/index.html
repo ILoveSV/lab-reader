@@ -9,6 +9,8 @@
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <script src="/art.js"></script>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/library.css">
+<script defer src="/library.js"></script>
 <script defer src="/reader.js"></script>
 </head>
 <body>
@@ -17,10 +19,11 @@
 <main id="main" tabindex="-1"><p class="loading">正在打开本地文章库…</p></main>
 <footer id="foot"></footer>
 <dialog id="finder" aria-label="搜索文章">
-<form id="searchform"><div id="glass"></div><input id="query" type="search" aria-label="搜索标题或正文" placeholder="搜索两家网站的中文标题或正文" maxlength="100" autocomplete="off"><button id="close" type="button" aria-label="关闭搜索">×</button></form>
+<form id="searchform"><div id="glass"></div><input id="query" type="search" aria-label="搜索标题或正文" placeholder="搜索三家网站的中文标题或正文" maxlength="100" autocomplete="off"><button id="close" type="button" aria-label="关闭搜索">×</button></form>
 <div id="results"></div></dialog>
 <div id="readDock">
 <button id="themeToggle" type="button" data-switch-theme aria-label="切换到夜间模式"></button>
+<a id="savedOpen" href="#saved" aria-label="我的收藏">我的收藏</a>
 <button id="guideOpen" type="button" aria-label="阅读指南" aria-controls="readingGuide" aria-expanded="false" aria-haspopup="dialog">阅读指南</button>
 </div>
 <dialog id="readingGuide" aria-labelledby="guideTitle">

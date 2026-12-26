@@ -1,5 +1,5 @@
 'use strict';
-let pages,library=[],idx=new Map(),active='anthropic',current='',seq=0,doc=null,mode='zh',fontDelta=storage('delta',0),saved=storage('saved',[]),places=storage('places',{}),screen=0,track=0,loadId=0,slideSet=[];
+let pages,library=[],idx=new Map(),active='anthropic',current='',seq=0,doc=null,mode='zh',fontDelta=storage('delta',0),saved=[],places=storage('places',{}),screen=0,track=0,loadId=0,slideSet=[];
 const usingA=()=>active==='anthropic';
 const slug=name=>library.find(r=>r.slug===name&&r.site===active);
 const viewNames={full:'已译 · 无删节',all:'全部文章',saved:'我的收藏',ready:'中文直译',pending:'待翻译'};
@@ -32,7 +32,7 @@ function layoutOptions(grid){
 }
 function filtered(items){
  const {cat,view,group,month,topic,tag,order,kind,keyword,subject}=Object.fromEntries(getMeta());
- let rows=items.filter(r=>(!view||view==='all'||(view==='full'?r.ready&&!r.skipped:view==='ready'?r.ready:view==='pending'?!r.ready:saved.includes(r.id)))&&(!group||r.group===group)&&(!tag||r.tags.includes(tag))&&(!month||r.date.startsWith(month))&&(!topic||r.topic===topic)&&(!subject||info(r).topics?.includes(subject))&&
+ let rows=items.filter(r=>(!view||view==='all'||(view==='full'?r.ready&&!r.skipped:view==='ready'?r.ready:view==='listing'?r.listing:view==='pending'?!r.ready:saved.includes(r.id)))&&(!group||r.group===group)&&(!tag||r.tags.includes(tag))&&(!month||r.date.startsWith(month))&&(!topic||r.topic===topic)&&(!subject||info(r).topics?.includes(subject))&&
  (!kind||(kind==='product'?['模型','产品'].includes(r.topic):!['模型','产品'].includes(r.topic)))&&
  (!keyword||[r.title,r.en,summary(r)].join(' ').toLowerCase().includes(keyword.toLowerCase()))&&
  (!cat||info(r).topics?.includes(cat)||pages.order[cat]?.includes(r.id)||cats[cat]===r.topic||(cat==='security'&&r.topic==='安全')||(cat==='ai-adoption'&&r.topic==='AI 应用')||(cat==='applied-ai'&&r.topic==='应用研究')));
@@ -128,7 +128,7 @@ function openai(all){
 function home(){
  document.title=labels[active]+' · 私人中文阅读';
  const y=scrollY,rows=library.filter(r=>r.site===active);
- $('#main').innerHTML=usingA()?anthropic(rows):openai(rows);
+ $('#main').innerHTML=active==='google'?googleHome(rows):usingA()?anthropic(rows):openai(rows);
  if($('.teamtrack'))$('.teamtrack').scrollLeft=track*296;
  if($('.categories')&&getParam('cat')){
   const rails=$('.categories'),selected=rails.querySelector('[aria-current="page"]');
@@ -253,6 +253,7 @@ function renderText(r){
     (figs[n]??=[]).push(picture(u,'','bodyImage',false,ratio))
   }
  }
+ if(r.site==='google')googleImages(data,figs);
  const figures=n=>figs[n]?`<figure class="gallery ${figs[n].length>1?'multi':''}">${figs[n].join('')}</figure>`:'';
  if($('#subtitle'))$('#subtitle').innerHTML='';
  let table=false,collapsedTo=0;
@@ -329,7 +330,7 @@ function renderText(r){
   const cap=data.captions?.[i];
   const prefix=cap&&!/^(?:图|Figure)/.test(val)?`<b>${en?'Figure ':'图 '}${cap}　</b>`:'';
   const paper=data.papers?.[i-109]||(r.slug==='introducing-swe-bench-verified'&&i===37?'https://cdn.openai.com/introducing-swe-bench-verified/swe-b-annotation-instructions.pdf':'');
-  const download=paper?` <a class="pdfLink" href="${esc(paper)}" rel="noopener noreferrer" target="_blank">PDF ${icon('out',14)}</a>`:'';
+  const download=r.site==='google'?googleSourceLinks(data,i):paper?` <a class="pdfLink" href="${esc(paper)}" rel="noopener noreferrer" target="_blank">PDF ${icon('out',14)}</a>`:'';
   const articleLink=r.slug==='AI-assistance-coding-skills'&&i===40?` <a class="pdfLink" href="https://arxiv.org/abs/2601.20245" target="_blank" rel="noreferrer noopener">arXiv ${icon('out',14)}</a>`:'';
   const links=(data.links?.[i]||[]).map(key=>idx.get(key)).filter(Boolean).map(x=>`<a class="inlineLink" href="${urlOf(x)}" title="${esc(x.title)}" aria-label="${esc(x.title)}">${icon('share',15)}</a>`).join('');
   const label=noteNum&&!/^0?\d+/.test(val)?'<span class="noteNo">'+noteNum+'</span>':'';
@@ -347,7 +348,7 @@ function renderText(r){
  $('#toolbar').innerHTML=controls(r);
  $('#chapters').innerHTML=toc.length>1?'<details><summary>目录 '+icon('arrow',14)+'</summary><div>'+toc.join('')+'</div></details>':'';
  $('#copy').lang=en?'en':'zh-Hans';
- $('#copy').style.fontSize=((usingA()?18:16)+fontDelta)+'px';
+ $('#copy').style.fontSize=((active==='openai'?16:18)+fontDelta)+'px';
  $('#copy').innerHTML=content.join('');
  if(full==='interview'&&innerWidth>1024&&$('#chapters details'))$('#chapters details').open=true;
  if(!full||['mountain','world','self','interview'].includes(full))$('.readerHead h1').textContent=en?r.en:r.title;
@@ -357,6 +358,7 @@ function isSpecial(r){
  return ({'recursive-self-improvement':'self','project-deal':'deal','making-of-claude-code':'interview','claude-opus-5-6-and-sonnet-5-6':'launch','conjectures':'leaf','scaling-agents':'mountain','animating-worlds':'world'})[r.slug]||''
 }
 function articleHeader(r){
+ if(r.site==='google')return googleHeader(r);
  const data=info(r),a=usingA(),special=isSpecial(r);
  const down='<button class="skipper" data-skip aria-label="跳到正文">↓</button>';
  if(special==='self')return `<section class="story readerHead self"><div><time>${stamp(r.date)}</time><h1>${esc(r.title)}</h1><div id="supHeader"></div></div><div class="selfArt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>${down}</section>`;
@@ -389,7 +391,7 @@ async function article(r,version){
  const resume=places[r.id]>0&&places[r.id]<r.done?`<button class="resume" data-jump="${places[r.id]}">接着上次读到的地方 ↓</button>`:'';
  $('#main').innerHTML=`<div class="wrap reader ${r.slug==='making-of-claude-code'?'oral':''}">${articleHeader(r)}
  <article class="paper">
- <div class="sharebar"><details class="dropdown readingpanel"><summary id="toolsToggle" aria-label="阅读设置">${icon('book',16)} 阅读设置</summary><div id="toolbar" class="panel"></div></details>${resume}
+ <div class="sharebar"><details class="dropdown readingpanel"><summary id="toolsToggle" aria-label="阅读设置">${icon('book',16)} 阅读设置</summary><div id="toolbar" class="panel"></div></details>${resume}${saveControl(r.id)}
  <button data-share>${icon('share',17)} 分享</button></div>
  <aside id="chapters"></aside>
  ${r.skipped?'<p class="notice">本篇有 '+r.skipped+' 段涉及删节，文中已逐处标记。</p>':''}
@@ -412,30 +414,30 @@ const pastTopics=[
 function classics(){
  const rows=pastRows(),ready=rows.filter(r=>r.ready),chosen=getParam('topic');
  const group=pastTopics.find(([key])=>chosen===key);
- const latest=rows.filter(r=>r.collection===2),fresh=chosen==='new';
+ const latest=rows.filter(r=>r.collection===3),fresh=chosen==='new';
  const index=fresh?latest:group?rows.filter(r=>r.classic===group[1]):rows;
  const headings=fresh?[pastTopics[3],pastTopics[2],pastTopics[0],pastTopics[1]]:pastTopics;
- const leads={eval:'一套用来检测编程能力的测试，为什么两年后就不够用了？',dev:'同样让 AI 参与开发，交付速度和个人学会了多少，需要分开看。',agents:'从任务交接到执行环境，两家公司各自把哪些工作交给平台？',rsi:'这里改进的是智能体用的工具和研究者的实验方法。两篇文章均未证明模型可以自主迭代。'};
+ const leads={eval:'一套用来检测编程能力的测试，为什么两年后就不够用了？',dev:'对照 Google 的代码审查、编程辅助和代码迁移三个工程案例。',agents:'哪些任务能从并行协作中受益，哪些会被拖慢？',rsi:'从训练内核优化读到超级智能报告，区分已经测出的收益和未来的研究假设。'};
  const tab=(key,t,count)=>`<a href="#classics${key?'?topic='+key:''}" aria-current="${key===(fresh?'new':group?.[0]||'')?'page':'false'}">${t}<small>${count}</small></a>`;
  const row=r=>`<article class="cStory">
- <a class="cPoster" href="${urlOf(r)}" aria-label="${esc(r.title)}">${cover(r,'wide',r.rank<3)}</a>
- <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${!fresh&&r.collection===2?'<span class="justAdded">新增</span>':''}${saveBtn(r)}</div>
+ <a class="cPoster" href="${urlOf(r)}" aria-label="${esc(r.title)}">${r.site==='google'?googleArt(r,'wide'):cover(r,'wide',r.rank<3)}</a>
+ <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${!fresh&&r.collection===3?'<span class="justAdded">新增</span>':''}${saveBtn(r)}</div>
  <h3><a href="${urlOf(r)}">${esc(r.title)}</a></h3><p>${esc(r.reason)}</p>
  ${r.heading?`<a class="cJump" href="${urlOf(r)}?p=${r.jump}">${icon('book',16)}<span>直达「${esc(r.heading)}」</span>${icon('next',16)}</a>`:''}</div></article>`;
  document.title='往期精选 · 私人中文阅读';
  $('#main').innerHTML=`<div class="wrap classics">
- <div class="cHead"><div><div class="cTime">2022 年 8 月 — 2026 年 6 月</div><h1>往期精选</h1></div><p>Anthropic 与 OpenAI 的 ${rows.length} 篇往期文章，${ready.length===rows.length?'均已译成中文':'已译完 '+ready.length+' 篇'}。<br>点标题从头读，点「直达」跳到选定的小节。</p></div>
+ <div class="cHead"><div><div class="cTime">2022 年 8 月 — 2026 年 6 月</div><h1>往期精选</h1></div><p>Anthropic、OpenAI 和 Google 的 ${rows.length} 篇往期文章，${ready.length===rows.length?'均已译成中文':'已译完 '+ready.length+' 篇'}。<br>点标题从头读，点「直达」跳到选定的小节。</p></div>
  <nav aria-label="按主题查看往期文章">${tab('','全部',rows.length)}${latest.length?tab('new','本次新增',latest.length):''}${pastTopics.map(([k,t])=>tab(k,t,rows.filter(r=>r.classic===t).length)).join('')}</nav>
  ${headings.filter(([k,t])=>index.some(r=>r.classic===t)).map(([key,t,lead])=>`<section class="cPart"><div><h2>${t}</h2><p>${fresh?leads[key]:lead}</p></div><div class="cRows">${index.filter(r=>r.classic===t).map(row).join('')}</div></section>`).join('')}
  </div>`;
 }
 function pastLink(){
- const rows=pastRows(),latest=rows.filter(r=>r.collection===2).length,done=rows.filter(r=>r.ready).length;
+ const rows=pastRows(),latest=rows.filter(r=>r.collection===3).length,done=rows.filter(r=>r.ready).length;
  return rows.length?`<a class="gPast" href="#classics"><span><strong>往期精选</strong><small>${done===rows.length?'全部已译':'已译 '+done+' 篇'} · 共 ${rows.length} 篇</small></span><span>按主题阅读 ${icon('next',16)}</span></a>${latest?`<a class="gRecent" href="#classics?topic=new">只看本次新增的 ${latest} 篇 ${icon('next',15)}</a>`:''}`:''
 }
 
 function about(){
- $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。两家来源共收录 ${library.length} 个网址，其中 ${library.length-pastRows().length} 篇按原站发布日期收录于 2026 年 6 月 26 日至 12 月 26 日，另有 <a href="#classics">${pastRows().length} 篇往期精选</a>。往期的选文、推荐理由和小节入口由本站整理。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏与阅读位置只保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
+ $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。三家来源共收录 ${library.length} 个网址，其中 ${library.length-pastRows().length} 篇按原站发布日期收录于 2026 年 6 月 26 日至 12 月 26 日，另有 <a href="#classics">${pastRows().length} 篇往期精选</a>。往期的选文、推荐理由和小节入口由本站整理。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>Google 收录 <a href="https://research.google/blog/">Research</a>、<a href="https://deepmind.google/blog/">DeepMind</a> 和 <a href="https://antigravity.google/blog/">Antigravity</a> 的文章。以官网目录与原页日期为准。DeepMind 目录含跳到其他 Google 官方博客的发布。<a href="#google">精选</a>里可读中文，<a href="#google?view=listing">仅目录</a>只翻译标题。报告摘要在标题单独标明。部分交互图用表格和分步说明呈现。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏保存在本站的本机文件中，阅读位置保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="#google">Google 精选</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
  scrollTo(0,0)
 }
 async function route(){
@@ -453,6 +455,7 @@ async function route(){
    if(target){target.classList.add('arrived');target.scrollIntoView({block:'start'});requestAnimationFrame(()=>{if(seq===version)target.scrollIntoView({block:'start'})})}
   }
  }
+ else if(kind==='saved'){savedPage();scrollTo(0,history.state?.y||0)}
  else if(kind==='about')about();
  else if(kind==='classics'){classics();scrollTo(0,history.state?.y||0)}
  else{home();const y=history.state?.y||0;scrollTo(0,y)}
@@ -500,14 +503,7 @@ document.addEventListener('click',async e=>{
  if(b.closest('.panel')&&!b.closest('#toolbar'))closeAll();
  if(b.matches('a[href^="#read/"]')&&!current)history.replaceState({y:scrollY},'');
  if(d.save){
-  const id=d.save;
-  saved=saved.includes(id)?saved.filter(x=>x!==id):[id,...saved];keep('saved',saved);
-  document.querySelectorAll('[data-save="'+id+'"]').forEach(x=>{
-   if(x.matches('.save'))x.outerHTML=saveBtn(idx.get(id));
-   else x.innerHTML=(saved.includes(id)?'取消收藏':'收藏文章')+' '+icon('save',15)
-  });
-  if(!current&&getParam('view')==='saved')home();
-  tip(saved.includes(id)?'已收藏':'已取消收藏')
+  await syncSaved(d.save)
  }else if('search'in d)showFind();
  else if('share'in d){try{await navigator.clipboard.writeText(location.href);tip('本机阅读链接已复制')}catch{tip('可以复制浏览器地址栏中的本地链接')}}
  else if(d.oral){
@@ -559,13 +555,13 @@ function badge(r){
 }
 const guideThemes=[
  {title:'多智能体',tag:'智能体',id:'0bd92d5ec1998d78',
-  jumps:[['0bd92d5ec1998d78',9,'智能体在 Anthropic 如何工作'],['42e3253ec9e531e3',83,'多个智能体为什么会协调失灵'],['f87e14ef06b6e708',2,'如何衡量协调能力']],
+  jumps:[['0bd92d5ec1998d78',9,'智能体在 Anthropic 如何工作'],['42e3253ec9e531e3',83,'多个智能体为什么会协调失灵'],['f87e14ef06b6e708',2,'如何衡量协调能力'],['f854e02452e197ae',16,'智能体越多，结果就越好吗？'],['6b0f99ec695480ad',28,'Teamwork 如何分工验证长证明']],
   extras:['6f8368ac763b7373','ebb413cc5359756b','e94fc2f0f03f5691','b82b64ef90f76e66','8e6b1c07d0ac437b','4fab33da78714cc2']},
  {title:'RSI · 递归自我改进',tag:'递归自我改进',id:'dddb47cfb9befdde',
-  jumps:[['10538c022345675d',7,'OpenAI 如何定义 RSI'],['dddb47cfb9befdde',29,'Anthropic 限速试点的结果'],['062ab09e0119b326',34,'如何让人类主导递归自我改进']],
+  jumps:[['10538c022345675d',7,'OpenAI 如何定义 RSI'],['dddb47cfb9befdde',29,'Anthropic 限速试点的结果'],['062ab09e0119b326',34,'如何让人类主导递归自我改进'],['04549386e189060e',17,'AlphaEvolve 如何改进训练基础设施']],
   extras:['10538c022345675d','e0f75446731d598c','a7c183de5112de47','347b65ce144a221e','3ff02964da6b7f4f','a01aee818330be8c','18c4d44b746c5f8c']},
  {title:'日常开发',tag:'开发',id:'69fbec9981f84b43',
-  jumps:[['69fbec9981f84b43',13,'迁移到 Rust 后如何验证结果'],['b82b64ef90f76e66',22,'工程师如何分工和审查代码'],['ff44501d216cdf26',12,'智能体时代的版本控制原则']],
+  jumps:[['69fbec9981f84b43',13,'迁移到 Rust 后如何验证结果'],['b82b64ef90f76e66',22,'工程师如何分工和审查代码'],['ff44501d216cdf26',12,'智能体时代的版本控制原则'],['de3107dfcb57268b',41,'如何找到优化目标和可靠的评测指标']],
   extras:['69fbec9981f84b43','b82b64ef90f76e66','ff44501d216cdf26','ebb413cc5359756b']}
 ];
 function guideRows(t){
@@ -575,7 +571,7 @@ function guideIndex(){
  const ready=library.filter(r=>r.ready),cut=ready.filter(r=>r.skipped),r=idx.get(current);
  const siteLine=site=>{
   const rows=ready.filter(x=>x.site===site),full=rows.filter(x=>!x.skipped);
-  return `<div class="gSite"><a class="gList" href="#${site}?view=ready"><span><strong>${labels[site]}</strong><small>${full.length} 篇已译 · ${rows.length-full.length} 篇有删节</small></span><span>已译列表 ${icon('next',16)}</span></a><a href="#${site}?view=full" class="gFull">只看无删节</a></div>`
+  return `<div class="gSite"><a class="gList" href="#${site}?view=ready"><span><strong>${labels[site]}</strong><small>${full.length} 篇已译 · ${site==='google'?'含 1 篇报告摘要':(rows.length-full.length)+' 篇有删节'}</small></span><span>已译列表 ${icon('next',16)}</span></a>${site==='google'?'<a class="gFull" href="#google">看精选</a>':'<a href="#'+site+'?view=full" class="gFull">只看无删节</a>'}</div>`
  };
  const context=r?`<section class="gContext"><small>正在阅读　${labels[r.site]}</small><h3>${esc(r.title)} ${badge(r)}</h3><div class="gActions">
  ${r.done?'<button data-guide-action="body">跳到正文 ↓</button>':''}
@@ -584,20 +580,20 @@ function guideIndex(){
  return `${context}
  <section class="gFirst"><h3>找已经翻译的文章</h3><p>共 ${ready.length} 篇可以读中文，其中 ${cut.length} 篇有删节。</p>
  ${pastLink()}
- <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}</div></section>
+ <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}${siteLine('google')}</div></section>
  <section><h3>按主题找正文</h3><div class="gThemes">${guideThemes.map((t,i)=>{
    const count=guideRows(t).length;
    return `<button data-guide-topic="${i}"><b>${t.title}</b><span>${count} 篇 ${icon('next',15)}</span></button>`
  }).join('')}</div></section>
  <section><h3>从哪里开始读？</h3><ol class="gSteps"><li>点<strong>文章标题或封面</strong>打开文章。绿色「已译」可以直接读，橙色「有删节」会标出省略处。</li><li>进入文章后，点右下角的<strong>阅读指南 → 跳到正文</strong>，可以越过封面。长文可点「打开目录」直接选小节。</li><li>点「阅读指南」旁的月亮或太阳切换夜间与日间模式。</li><li>点<strong>阅读设置</strong>切换中英对照、调字号或收藏。「翻译中」只显示已完成的段落，「仅目录」只保留原始网址。</li></ol></section>
- <nav class="gLinks"><a href="#anthropic">Anthropic 新闻</a><a href="#anthropic?section=research">研究</a><a href="#anthropic?section=engineering">工程</a><a href="#openai">OpenAI 新闻</a><a href="#${active}?view=saved">本站收藏</a></nav>`
+ <nav class="gLinks"><a href="#anthropic">Anthropic 新闻</a><a href="#anthropic?section=research">研究</a><a href="#anthropic?section=engineering">工程</a><a href="#openai">OpenAI 新闻</a>　<a href="#google">Google 精选</a><a href="#saved">我的收藏</a></nav>`
 }
 function guideTopic(num){
  const topic=guideThemes[num];
  if(!topic)return guideIndex();
  const rows=guideRows(topic);
  rows.sort((a,b)=>Number(b.id===topic.id)-Number(a.id===topic.id));
- return `<button class="gReturn" data-guide-action="back">${icon('back',16)} 返回指南</button><h3>${topic.title}</h3><p>两家共 ${rows.length} 篇可读。点标题进入正文。</p>
+ return `<button class="gReturn" data-guide-action="back">${icon('back',16)} 返回指南</button><h3>${topic.title}</h3><p>三家共 ${rows.length} 篇可读。点标题进入正文。</p>
  <div class="gJumps"><h4>直达重点小节</h4>${topic.jumps.map(([id,para,t])=>{
   const item=idx.get(id);if(!item?.ready)return '';
   return `<a href="${urlOf(item)}?p=${para}"><span><b>${esc(t)}</b><small>${labels[item.site]} · ${esc(item.title)}</small></span>${icon('next',17)}</a>`
@@ -693,10 +689,12 @@ async function refresh(){
  if(current&&doc&&idx.get(current)?.done>doc.done&&!$('.reload')){
    const b=document.createElement('button');b.className='reload';b.textContent='新译文已到，点击继续阅读';b.onclick=()=>location.reload();$('.sharebar')?.append(b)
  }
+ if(prev)await syncSaved();
  if(!prev){
+  await syncSaved(null,true);
   pages=await fetch('/pages.json').then(r=>r.json());
   window.addEventListener('hashchange',route);await route();mountGuide()
- }else if(prev!==library.map(r=>r.done).join()&&!current&&!location.hash.startsWith('#about')&&!$('#finder').open&&!$('.dropdown[open]')&&scrollY<80){bar();if(location.hash.startsWith('#classics'))classics();else home()}
+ }else if(prev!==library.map(r=>r.done).join()&&!current&&!location.hash.startsWith('#about')&&!$('#finder').open&&!$('.dropdown[open]')&&scrollY<80){bar();if(location.hash.startsWith('#classics'))classics();else if(location.hash==='#saved')savedPage();else home()}
 }
 history.scrollRestoration='manual';
 refresh().catch(e=>{console.error(e);$('#main').innerHTML='<p class="loading">连接本地服务失败，请重新打开启动阅读站。</p>'});
