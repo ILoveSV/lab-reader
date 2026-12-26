@@ -15,7 +15,7 @@ def extract(item,source,folder='inputs'):
     if not raw.exists():return
     s=BeautifulSoup(raw.read_text(encoding='utf8',errors='replace'),'lxml')
     root=s.select_one('d-article') or s.find('article') or s.find('main') or s.body
-    if 'institute.anthropic.com/your-thoughts' in url:
+    if 'institute.anthropic.com/your-thoughts' in url or 'deploymentsafety.openai.com' in url:
         root=s.find('main') or root
     if is_a:
         # The new Anthropic template uses a generated prefix before _body.

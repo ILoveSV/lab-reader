@@ -294,6 +294,24 @@
     "count": 61
   },
   {
+    "id": "9b8db670bd3ef029",
+    "site": "openai",
+    "slug": "gpt-ada",
+    "url": "https://deploymentsafety.openai.com/gpt-ada",
+    "title": "《GPT‑6.3 Astra 系统卡》补遗——GPT‑Ada",
+    "en": "Addendum to GPT‑6.3 Astra System Card: GPT‑Ada",
+    "date": "2026-12-21",
+    "topic": "论文与报告",
+    "group": "安全",
+    "tags": [
+      "递归自我改进"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 129,
+    "count": 785
+  },
+  {
     "id": "d6aa18c5f02ff355",
     "site": "anthropic",
     "slug": "expanding-safeguards-ai-research",
@@ -479,6 +497,22 @@
     "short": false,
     "mins": 4,
     "count": 46
+  },
+  {
+    "id": "699859a80f98f8df",
+    "site": "anthropic",
+    "slug": "conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "title": "推出 Claude Conjectures",
+    "en": "Introducing Claude Conjectures",
+    "date": "2026-12-17",
+    "topic": "科学",
+    "group": "科学",
+    "tags": [],
+    "zh": "",
+    "short": false,
+    "mins": 15,
+    "count": 88
   },
   {
     "id": "cf141fdc12f8c7b1",
@@ -827,6 +861,24 @@
     "short": false,
     "mins": 3,
     "count": 25
+  },
+  {
+    "id": "9ce313f63a874a90",
+    "site": "openai",
+    "slug": "gpt-6-3-astra",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "title": "GPT‑6.3 Astra 系统卡",
+    "en": "GPT‑6.3 Astra System Card",
+    "date": "2026-12-11",
+    "topic": "论文与报告",
+    "group": "安全",
+    "tags": [
+      "递归自我改进"
+    ],
+    "zh": "",
+    "short": false,
+    "mins": 129,
+    "count": 719
   },
   {
     "id": "88ab0d834e140996",
@@ -4244,7 +4296,8 @@
     "zh": "",
     "short": false,
     "mins": 16,
-    "count": 58
+    "count": 58,
+    "listing": true
   },
   {
     "id": "9732b2763df5a67a",

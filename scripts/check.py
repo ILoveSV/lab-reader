@@ -11,7 +11,7 @@ def check(write=False):
         id=entry['id']
         assert key(entry['url'])==id
         assert entry['site'] in ('openai','anthropic')
-        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com')
+        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com')
         assert START<=str(date.fromisoformat(entry['date']))<=END
         assert entry['title'] and entry['count']>0
         doc=read(WORK/'inputs'/(id+'.json'))

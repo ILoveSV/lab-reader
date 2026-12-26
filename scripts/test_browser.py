@@ -1,62 +1,108 @@
-"""Smoke tests for the local server using an ephemeral Chrome profile."""
-import os, sys
+"""Exercise offline behavior in fresh Chrome, without visiting a third-party page."""
+from urllib.parse import urlsplit
 from playwright.sync_api import sync_playwright
-site=os.getenv('LAB_URL','http://127.0.0.1:8765/')
-with sync_playwright() as pw:
-    browser=pw.chromium.launch(channel='chrome',headless=True)
-    page=browser.new_page(viewport={'width':1340,'height':900})
-    page.set_default_timeout(5000)
+import os
+
+site=os.getenv('LAB_URL','http://127.0.0.1:8765/').rstrip('/')+'/'
+hosts={'assets.claude.com','images.ctfassets.net','cdn.openai.com','alignment.anthropic.com','www.anthropic.com','institute.anthropic.com','cdn.sanity.io','openai.com','deploymentsafety.openai.com'}
+def test(browser):
+    p=browser.new_page(viewport={'width':1440,'height':1000})
+    p.set_default_timeout(5000)
     errors=[];external=[]
-    page.on('pageerror',lambda exc:errors.append(str(exc)))
-    page.on('request',lambda r:external.append(r.url) if not r.url.startswith(site) else None)
-    page.goto(site+'#anthropic')
-    page.locator('.lead h2').wait_for()
-    start=page.locator('.lead h2').inner_text()
-    page.locator('[data-rotate="1"]').click()
-    assert start!=page.locator('.lead h2').inner_text()
-    page.locator('[data-rotate="-1"]').click()
-    page.locator('.leadName').click()
-    page.wait_for_selector('#copy h2')
-    assert page.locator('.piece').count()==49
-    if page.locator('[data-mode="both"]').count():
-        page.locator('[data-mode="both"]').click()
-        assert page.locator('.parallel').count()>35
-        page.locator('[data-mode="en"]').click()
-        assert page.locator('.parallel').count()==0
-        page.locator('[data-mode="zh"]').click()
-    page.locator('[data-font="1"]').click()
-    assert page.locator('#copy').evaluate('el=>el.style.fontSize')=='20px'
-    page.locator('.readingtools .save').click()
-    page.locator('.navSave').click()
-    page.wait_for_selector('.table .row')
-    assert page.locator('.row .marked').count()==1
-    page.reload()
-    page.wait_for_selector('.row .marked')
-    page.locator('.row .save').click()
-    page.wait_for_selector('.empty')
-    page.locator('.swap').click()
-    page.locator('.openfeatured').wait_for()
-    page.locator('[data-group="工程"]').click()
-    page.wait_for_selector('[data-group="工程"].selected')
-    page.locator('[data-layout]').click()
-    page.wait_for_selector('.row')
-    page.locator('select[data-param=month]').select_option('2026-12')
-    page.wait_for_url('**/*month=2026-12')
-    page.wait_for_timeout(300)
-    assert '12月' in page.locator('.row time').first.inner_text()
-    page.locator('[data-search]').click()
-    page.locator('#query').fill('递归自我改进')
-    page.wait_for_selector('#results a')
-    page.locator('#results p').filter(has_text='找到').wait_for()
-    page.locator('#results a').first.click()
-    page.wait_for_selector('.readerHead')
-    for width in [375,768,1080,1440]:
-        page.set_viewport_size({'width':width,'height':844})
-        for path in ['#anthropic','#openai','#read/dddb47cfb9befdde','#read/062ab09e0119b326','#about']:
-            page.goto(site+path)
-            page.wait_for_timeout(160)
-            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width,path)
+    p.on('pageerror',lambda exc:errors.append(str(exc)))
+    def restrict(route):
+        request=route.request
+        if request.url.startswith(site):
+            route.continue_()
+        else:
+            external.append((request.resource_type,request.url,request.headers.get('referer')))
+            route.abort()
+    p.route('**/*',restrict)
+    def goto(path,selector):
+        p.goto(site+path,wait_until='domcontentloaded')
+        p.locator(selector).first.wait_for()
+    def click(selector):
+        p.locator(selector).first.click()
+    def width_check(name):
+        assert p.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (name,p.viewport_size)
+    goto('#anthropic','.lead h2')
+    assert p.locator('.feature').count()==5
+    assert round(p.locator('.lead .photo').bounding_box()['x'])==404
+    assert round(p.locator('.lead .photo').bounding_box()['y'])==238
+    start=p.locator('.slideText h2').inner_text()
+    click('[data-rotate="1"]')
+    assert start!=p.locator('.slideText h2').inner_text()
+    click('[data-rotate="-1"]')
+    p.locator('#localq').fill('自我改进')
+    assert '自我改进' in p.locator('.row b').first.inner_text()
+    p.locator('#localq').fill('')
+    goto('#anthropic?section=engineering','.engineering')
+    click('.slider>a')
+    p.locator('#copy h2').first.wait_for()
+    assert 'Rust' in p.locator('.readerHead').inner_text()
+    goto('#read/dddb47cfb9befdde','.readerHead')
+    p.locator('.readerHead h1').filter(has_text='限速').wait_for()
+    assert p.locator('.piece').count()==49
+    click('#toolsToggle')
+    if p.locator('[data-mode="both"]').count():
+        click('[data-mode="both"]')
+        assert p.locator('.parallel').count()>35
+        click('#toolsToggle')
+        click('[data-mode="en"]')
+        assert p.locator('.parallel').count()==0
+        click('#toolsToggle')
+        click('[data-mode="zh"]')
+        click('#toolsToggle')
+    click('[data-font="1"]')
+    assert p.locator('#copy').evaluate('el=>el.style.fontSize')=='19px'
+    click('.readingtools .save')
+    click('.sitehead .hamb summary')
+    click('.navSave')
+    p.wait_for_selector('.table .row')
+    assert p.locator('.row').count()==1
+    p.reload(wait_until='domcontentloaded')
+    click('.row .dots summary')
+    click('.row [data-save]')
+    p.wait_for_selector('.empty')
+    click('.sitehead .hamb summary')
+    click('.swap')
+    p.wait_for_selector('.openhome')
+    card=p.locator('.tile .photo').first.bounding_box()
+    assert card['x']==32 and round(card['y'])==328 and int(card['width'])==442
+    assert p.locator('.tile').count()==9
+    click('.more')
+    assert p.locator('.tile').count()==18
+    click('.categories a[href$="cat=engineering"]')
+    p.wait_for_selector('.categories [aria-current="page"][href$="cat=engineering"]')
+    click('[data-layout="list"]')
+    p.wait_for_selector('.row')
+    click('.filter summary')
+    p.locator('select[data-param=month]').select_option('2026-12')
+    p.wait_for_url('**/*month=2026-12*',wait_until='commit')
+    assert '12月' in p.locator('.row time').first.inner_text()
+    p.keyboard.press('Control+k')
+    p.locator('#query').fill('递归自我改进')
+    p.locator('#results p').filter(has_text='找到').wait_for()
+    click('#results a')
+    p.wait_for_selector('.readerHead')
+    for width in [320,390,768,1024,1080,1280,1440]:
+        p.set_viewport_size({'width':width,'height':844})
+        for path in ['#anthropic','#anthropic?section=research','#anthropic?section=engineering','#openai','#openai?cat=engineering','#read/f0247d2be6d23fda','#read/062ab09e0119b326','#read/0bd92d5ec1998d78','#about']:
+            p.goto(site+path,wait_until='commit')
+            p.wait_for_timeout(135)
+            width_check(path)
+        p.goto(site+'#openai',wait_until='commit')
+        p.locator('.openhome').wait_for()
+        click('.filter summary')
+        rect=p.locator('.filter .panel').bounding_box()
+        assert rect['x']>=0 and rect['x']+rect['width']<=width+1,(width,rect)
+        p.keyboard.press('Escape')
     assert not errors,errors
-    assert not external,external
-    print('Browser checks passed: local-only, mobile, desktop, filters, navigation, search, bookmark, bilingual view, text size')
-    browser.close()
+    assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes')
+    p.close()
+if __name__=='__main__':
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(channel='chrome',headless=True)
+        test(browser)
+        browser.close()

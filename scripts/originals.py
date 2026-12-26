@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 def prepare(entry):
     url=entry['url']
     dest=WORK/'inputs'/(entry['id']+'.json')
-    if dest.exists(): return
+    if entry.get('listing') or dest.exists(): return
     try:
         get(url)
         item=dict(url=url,title=entry['en'],cat=entry['topic'],date=entry['date'])
