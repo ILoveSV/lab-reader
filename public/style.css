@@ -81,7 +81,7 @@ article{min-width:0}
 .piece{scroll-margin-top:72px;margin:1.21em 0}.piece.li{position:relative;margin:.58em 0;padding-left:1.4em}.piece.li:before{position:absolute;left:.2em;content:"•"}
 .piece.h{margin-top:2.35em;margin-bottom:.8em}.piece.h:first-child{margin-top:0}
 .piece h2,.related h2{font:600 1.52em/1.48 var(--serif);letter-spacing:-.016em}
-.piece pre{padding:18px;background:var(--chip);font:13px/1.65 ui-monospace,monospace;overflow:auto;border-radius:8px}
+.piece pre{padding:18px;background:var(--chip);font:13px/1.65 ui-monospace,monospace;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px}
 .piece blockquote{border-left:2px solid var(--strong);margin:0;padding-left:20px;color:var(--muted)}
 .piece.tr{border-bottom:1px solid var(--rule);margin:0;padding:12px 0;font-size:.85em}
 .piece.caption,.parallel{color:var(--muted);line-height:1.65}.parallel{font-size:.87em;margin-top:.7em}

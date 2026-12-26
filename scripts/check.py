@@ -36,7 +36,7 @@ def check(write=False):
                 # Save only locally authored Chinese text, never raw pages, code or original English transcripts.
                 pack={'id':id,'method':'direct','count':len(v['blocks']),'rows':[]}
                 for line,(kind,original) in zip(v['blocks'],doc['blocks']):
-                    if kind=='code' or (line==original and not re.search('[一-龥]',line) and len(line)>70):
+                    if line==original and (kind=='code' or (not re.search('[一-龥]',line) and len(line)>70)):
                         line='〔原文内容请在对应英文页查看〕'
                     pack['rows'].append([kind,line])
                 (ROOT/'translations').mkdir(exist_ok=True)
