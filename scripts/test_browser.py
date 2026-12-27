@@ -5,7 +5,7 @@ import os, tempfile, threading, sys
 from pathlib import Path
 
 site=os.getenv('LAB_URL','http://127.0.0.1:8765/').rstrip('/')+'/'
-hosts={'assets.claude.com','images.ctfassets.net','cdn.openai.com','alignment.anthropic.com','www.anthropic.com','institute.anthropic.com','cdn.sanity.io','openai.com','deploymentsafety.openai.com','img.youtube.com','storage.googleapis.com','blogger.googleusercontent.com','lh3.googleusercontent.com','antigravity.google'}
+hosts={'assets.claude.com','images.ctfassets.net','cdn.openai.com','alignment.anthropic.com','www.anthropic.com','institute.anthropic.com','cdn.sanity.io','openai.com','deploymentsafety.openai.com','img.youtube.com','storage.googleapis.com','blogger.googleusercontent.com','lh3.googleusercontent.com','antigravity.google','www.janelia.org','www.imec-int.com','www.cos.io','assets.aboutamazon.com','prod-assets.cosmic.aws.dev'}
 def test(browser):
     p=browser.new_page(viewport={'width':1440,'height':1000})
     p.set_default_timeout(5000)
@@ -243,9 +243,39 @@ def test(browser):
         p.reload(wait_until='domcontentloaded')
         p.wait_for_selector('.matrix')
         assert p.locator('html').get_attribute('data-theme')=='light'
+    for width in [320,390,768,1440]:
+        p.set_viewport_size({'width':width,'height':860})
+        goto('#fields','.fieldIndex')
+        assert p.locator('.fieldGroup').count()==8
+        assert p.locator('.fieldRow .excerpt').count()==4
+        width_check('fields')
+        click('.fieldNav a[href$="channel=cos"]')
+        p.wait_for_selector('.fieldHead h1:text("科研方法")')
+        assert p.locator('.fieldGroup').count()==1
+        goto('#read/25425796587ca0fa','.blockGrid')
+        assert p.locator('.blockGrid .piece').count()==24
+        width_check('table')
+        goto('#read/884cf74fc5b1d3a0','.fieldExcerpt')
+        width_check('excerpt')
+        assert p.locator('a[href$="#page=4"]').count()==1
+    click('.saveText')
+    p.wait_for_selector('.saveText.marked')
+    click('#savedOpen')
+    p.wait_for_selector('.savedStory')
+    p.reload(wait_until='domcontentloaded')
+    click('.savedStory')
+    p.wait_for_selector('.fieldExcerpt')
+    click('.saveText.marked')
+    p.wait_for_selector('.saveText:not(.marked)')
+    click('#guideOpen')
+    click('.fieldEntry')
+    p.wait_for_selector('.fieldIndex')
+    click('.fieldFilter a[href$="view=ready"]')
+    p.wait_for_selector('.fieldFilter .chosen[href$="view=ready"]')
+    assert not p.locator('.fieldRow .excerpt').count()
     assert not errors,errors
     assert external and all(kind=='image' and urlsplit(url).hostname in hosts and not ref for kind,url,ref in external),external[:4]
-    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and nine deep links, 34 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
+    print('Passed: original grid positions, controls, language modes, size, bookmarks, search, filters, offline fallback, no third-party scripts or referrers, seven responsive sizes, guide and section links, eight publications, excerpt bookmarks and 24 research-table cells, 34 older articles and jumps, oral history, 22 footnotes, 89 table values, theme persistence and scroll position')
     p.close()
 if __name__=='__main__':
     # Exercise real writes without ever touching the reader's own collection.

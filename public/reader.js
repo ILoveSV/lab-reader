@@ -128,7 +128,7 @@ function openai(all){
 function home(){
  document.title=labels[active]+' · 私人中文阅读';
  const y=scrollY,rows=library.filter(r=>r.site===active);
- $('#main').innerHTML=active==='google'?googleHome(rows):usingA()?anthropic(rows):openai(rows);
+ $('#main').innerHTML=active==='fields'?fieldHome(rows):active==='google'?googleHome(rows):usingA()?anthropic(rows):openai(rows);
  if($('.teamtrack'))$('.teamtrack').scrollLeft=track*296;
  if($('.categories')&&getParam('cat')){
   const rails=$('.categories'),selected=rails.querySelector('[aria-current="page"]');
@@ -253,7 +253,7 @@ function renderText(r){
     (figs[n]??=[]).push(picture(u,'','bodyImage',false,ratio))
   }
  }
- if(r.site==='google')googleImages(data,figs);
+ if(r.site==='google'||r.site==='fields')googleImages(data,figs);
  const figures=n=>figs[n]?`<figure class="gallery ${figs[n].length>1?'multi':''}">${figs[n].join('')}</figure>`:'';
  if($('#subtitle'))$('#subtitle').innerHTML='';
  let table=false,collapsedTo=0;
@@ -358,6 +358,7 @@ function isSpecial(r){
  return ({'recursive-self-improvement':'self','project-deal':'deal','making-of-claude-code':'interview','claude-opus-5-6-and-sonnet-5-6':'launch','conjectures':'leaf','scaling-agents':'mountain','animating-worlds':'world'})[r.slug]||''
 }
 function articleHeader(r){
+ if(r.site==='fields')return fieldHeader(r);
  if(r.site==='google')return googleHeader(r);
  const data=info(r),a=usingA(),special=isSpecial(r);
  const down='<button class="skipper" data-skip aria-label="跳到正文">↓</button>';
@@ -384,7 +385,7 @@ async function article(r,version){
   if(resp.ok){const loaded=await resp.json();if(version!==seq)return;doc=loaded;Object.assign(r,{ready:doc.ready,done:doc.done,count:doc.count,skipped:doc.skipped})}
  }
  if(version!==seq)return;
- document.title=r.title+' · '+labels[r.site]+' 私人中文阅读';
+ document.title=r.title+' · '+publisher(r)+' 私人中文阅读';
  const next=[...new Set([r.companion,...(info(r).related||[]),...library.filter(x=>x.ready&&x.site===r.site&&x.group===r.group).map(x=>x.id)])].map(id=>idx.get(id)).filter(x=>x&&x.id!==r.id&&!x.listing).slice(0,3);
  mode='zh';
  const companion=idx.get(r.companion);
@@ -395,13 +396,13 @@ async function article(r,version){
  <button data-share>${icon('share',17)} 分享</button></div>
  <aside id="chapters"></aside>
  ${r.skipped?'<p class="notice">本篇有 '+r.skipped+' 段涉及删节，文中已逐处标记。</p>':''}
- <div id="introText"></div><div id="copy"></div><div class="end"><span>${labels[r.site]} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div>
+ <div id="introText"></div><div id="copy"></div>${r.site==='fields'?fieldAnnotation(r)+fieldReferences(r):''}<div class="end"><span>${esc(publisher(r))} · ${good(r)}</span>${orig(r)}${saveBtn(r)}</div>
  ${r.dateSource?`<p class="dateNote"><a href="${esc(r.dateSource)}" target="_blank" rel="noopener noreferrer">Anthropic 新闻页</a>标注日期为 ${stamp(r.date)}。${r.slug==='making-of-claude-code'?'文末注明访谈录制于 2026 年 2 月至 5 月。':'篇首先展示一则 4 月 24 日的商品帖。'}</p>`:''}
  ${companion?`<aside class="paired"><small>对照阅读 · ${stamp(companion.date)}</small><a href="${urlOf(companion)}">${esc(companion.title)} ${icon('next',17)}</a></aside>`:''}
  ${r.classic?'<a class="backPast" href="#classics?topic='+pastTopics.find(t=>t[1]===r.classic)[0]+'">'+icon('back',17)+' 往期精选 · '+esc(r.classic)+'</a>':''}</article>
  ${next.length?'<section class="related"><h2>继续阅读</h2><div class="tiles">'+next.map(tile).join('')+'</div></section>':''}</div>`;
  if(doc)renderText(r);
- else{$('#toolbar').innerHTML=controls(r);$('#copy').innerHTML='<p class="notice">'+(r.listing?'本页只收录标题和原始网址。':'本机尚未导入这篇的正文。')+'</p>'}
+ else{$('#toolbar').innerHTML=controls(r);$('#copy').innerHTML=r.excerpt?fieldExcerpt(r):'<p class="notice">'+(r.listing?'本页只收录标题和原始网址。':'本机尚未导入这篇的正文。')+'</p>'}
  scrollTo(0,0)
 }
 const pastRows=()=>library.filter(r=>r.classic).sort((a,b)=>a.rank-b.rank);
@@ -421,7 +422,7 @@ function classics(){
  const tab=(key,t,count)=>`<a href="#classics${key?'?topic='+key:''}" aria-current="${key===(fresh?'new':group?.[0]||'')?'page':'false'}">${t}<small>${count}</small></a>`;
  const row=r=>`<article class="cStory">
  <a class="cPoster" href="${urlOf(r)}" aria-label="${esc(r.title)}">${r.site==='google'?googleArt(r,'wide'):cover(r,'wide',r.rank<3)}</a>
- <div class="cText"><div class="cBy"><strong>${labels[r.site]}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${!fresh&&r.collection===3?'<span class="justAdded">新增</span>':''}${saveBtn(r)}</div>
+ <div class="cText"><div class="cBy"><strong>${esc(publisher(r))}</strong><time>${r.dateLabel?esc(r.dateLabel)+' · ':''}${stamp(r.date)}</time>${badge(r)}${!fresh&&r.collection===3?'<span class="justAdded">新增</span>':''}${saveBtn(r)}</div>
  <h3><a href="${urlOf(r)}">${esc(r.title)}</a></h3><p>${esc(r.reason)}</p>
  ${r.heading?`<a class="cJump" href="${urlOf(r)}?p=${r.jump}">${icon('book',16)}<span>直达「${esc(r.heading)}」</span>${icon('next',16)}</a>`:''}</div></article>`;
  document.title='往期精选 · 私人中文阅读';
@@ -437,14 +438,14 @@ function pastLink(){
 }
 
 function about(){
- $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。三家来源共收录 ${library.length} 个网址，其中 ${library.length-pastRows().length} 篇按原站发布日期收录于 2026 年 6 月 26 日至 12 月 26 日，另有 <a href="#classics">${pastRows().length} 篇往期精选</a>。往期的选文、推荐理由和小节入口由本站整理。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>Google 收录 <a href="https://research.google/blog/">Research</a>、<a href="https://deepmind.google/blog/">DeepMind</a> 和 <a href="https://antigravity.google/blog/">Antigravity</a> 的文章。以官网目录与原页日期为准。DeepMind 目录含跳到其他 Google 官方博客的发布。<a href="#google">精选</a>里可读中文，<a href="#google?view=listing">仅目录</a>只翻译标题。报告摘要在标题单独标明。部分交互图用表格和分步说明呈现。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏保存在本站的本机文件中，阅读位置保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="#google">Google 精选</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
+ $('#main').innerHTML=`<div class="wrap about"><h1>收录说明</h1><p>这是个人自用的非官方中文阅读站。全站共收录 ${library.length} 个网址。Anthropic、OpenAI 和 Google 的 ${library.filter(x=>x.site!=='fields').length-pastRows().length} 篇按原站发布日期收录于 2026 年 6 月 26 日至 12 月 26 日，另有 <a href="#classics">${pastRows().length} 篇往期精选</a>。往期的选文、推荐理由和小节入口由本站整理。</p><p>OpenAI 依据<a href="https://openai.com/news/rss.xml">新闻订阅</a>及<a href="https://openai.com/news/">新闻页</a>，包括新闻链接中的两份部署安全系统卡，剔除报名表。Anthropic 对照<a href="https://www.anthropic.com/news">新闻</a>、<a href="https://www.anthropic.com/research">研究</a>、<a href="https://www.anthropic.com/engineering">工程</a>、<a href="https://www.anthropic.com/institute">研究院</a>和<a href="https://alignment.anthropic.com/">对齐博客</a>，并用站点地图检查。</p><p>Google 收录 <a href="https://research.google/blog/">Research</a>、<a href="https://deepmind.google/blog/">DeepMind</a> 和 <a href="https://antigravity.google/blog/">Antigravity</a> 的文章。以官网目录与原页日期为准。DeepMind 目录含跳到其他 Google 官方博客的发布。<a href="#google">精选</a>里可读中文，<a href="#google?view=listing">仅目录</a>只翻译标题。报告摘要在标题单独标明。部分交互图用表格和分步说明呈现。</p><p><a href="#fields">跨领域选读</a>另收八个来源的 ${library.filter(x=>x.site==='fields').length} 篇文章，按主题选取，不限六个月。标有「节选与导读」的是中文短引和本站撰写的阅读提示，不计入译完的篇数。日期以原页为准，哲学百科标示实质修订日，期刊按月标记。</p><p>子代理从英文逐段翻译提取出的文字。已译完 ${library.filter(r=>r.ready&&!r.skipped).length} 篇，另有 ${library.filter(r=>r.ready&&r.skipped).length} 篇有删节。仅目录的条目保留标题与原始网址。点击阅读设置可切换中英文、修改字号或收藏。按 ⌘ K 或 Ctrl K 搜索。</p><p>原网页和图像的权益归原作者。图像直接从来源网站加载，不发送本站网址。收藏保存在本站的本机文件中，阅读位置保存在此浏览器。部分图片内的文字、视频、动态演示、参考文献和完整附件请对照原页。登录与产品试用入口仅展示外观。</p><p><a href="#anthropic">Anthropic 新闻</a>　<a href="#openai">OpenAI 新闻</a>　<a href="#google">Google 精选</a>　<a href="/articles.json" download>下载网址目录</a></p></div>`;
  scrollTo(0,0)
 }
 async function route(){
  if($('#readingGuide')?.open)$('#readingGuide').close();
  const version=++seq,[kind,id]=location.hash.slice(1).split('?')[0].split('/');
  current=kind==='read'&&idx.has(id)?id:'';
- active=current?idx.get(id).site:labels[kind]?kind:active;
+ active=current?idx.get(id).site:Object.hasOwn(labels,kind)?kind:active;
  document.documentElement.classList.remove('pastIntro','terminalMode');
  document.documentElement.dataset.scene=current?isSpecial(idx.get(current)):'';
  $('#progress').style.width='0';screen=track=0;bar();
@@ -466,7 +467,7 @@ function showFind(){
 async function lookup(){
  const num=++loadId;const q=$('#query').value.trim();
  let list=q?library.filter(r=>[r.title,r.en,r.topic,...r.tags].join(' ').toLowerCase().includes(q.toLowerCase())):library.filter(r=>r.ready).slice(0,8);
- const show=(caption,items)=>$('#results').innerHTML='<p>'+esc(caption)+'</p>'+items.slice(0,75).map(r=>'<a href="'+urlOf(r)+'"><span>'+labels[r.site]+' · '+stamp(r.date)+' · '+good(r)+'</span><strong>'+esc(r.title)+'</strong></a>').join('');
+ const show=(caption,items)=>$('#results').innerHTML='<p>'+esc(caption)+'</p>'+items.slice(0,75).map(r=>'<a href="'+urlOf(r)+'"><span>'+publisher(r)+' · '+stamp(r.date)+' · '+good(r)+'</span><strong>'+esc(r.title)+'</strong></a>').join('');
  show(q?'搜索全文中…':'可直接阅读',list);
  if(q){const ids=await fetch('/api/search?q='+encodeURIComponent(q)).then(r=>r.json());if(num!==loadId)return;
  const seen=new Set(list.map(r=>r.id));list=list.concat(ids.filter(id=>!seen.has(id)).map(id=>idx.get(id)).filter(Boolean));
@@ -550,6 +551,7 @@ window.addEventListener('scroll',()=>{
 },{passive:true});
 function badge(r){
  if(!r?.id)return '';
+ if(r.excerpt)return '<span class="translation excerpt" title="英文短引、中文翻译与本站导读">节选与导读</span>';
  const k=r.listing?'listing':r.ready?(r.skipped?'cut':'done'):r.done?'part':'waiting';
  return `<span class="translation ${k}" title="${r.listing?'本篇只提供标题和原始网址':r.ready?(r.skipped?'已译，删节处均有标记':'中文可读'):'已译 '+r.done+' / '+r.count+' 段'}">${r.ready&&!r.skipped?'已译':good(r)}</span>`
 }
@@ -573,14 +575,15 @@ function guideIndex(){
   const rows=ready.filter(x=>x.site===site),full=rows.filter(x=>!x.skipped);
   return `<div class="gSite"><a class="gList" href="#${site}?view=ready"><span><strong>${labels[site]}</strong><small>${full.length} 篇已译 · ${site==='google'?'含 1 篇报告摘要':(rows.length-full.length)+' 篇有删节'}</small></span><span>已译列表 ${icon('next',16)}</span></a>${site==='google'?'<a class="gFull" href="#google">看精选</a>':'<a href="#'+site+'?view=full" class="gFull">只看无删节</a>'}</div>`
  };
- const context=r?`<section class="gContext"><small>正在阅读　${labels[r.site]}</small><h3>${esc(r.title)} ${badge(r)}</h3><div class="gActions">
- ${r.done?'<button data-guide-action="body">跳到正文 ↓</button>':''}
+ const context=r?`<section class="gContext"><small>正在阅读　${esc(publisher(r))}</small><h3>${esc(r.title)} ${badge(r)}</h3><div class="gActions">
+ ${r.done||r.excerpt?'<button data-guide-action="body">跳到正文 ↓</button>':''}
  ${$('#chapters details')?'<button data-guide-action="toc">打开目录</button>':''}
  ${doc?'<button data-guide-action="tools">阅读设置</button>':''}${orig(r)}</div></section>`:'';
  return `${context}
  <section class="gFirst"><h3>找已经翻译的文章</h3><p>共 ${ready.length} 篇可以读中文，其中 ${cut.length} 篇有删节。</p>
+ <a class="gRecent fieldEntry" href="#fields">跨领域选读 · 科研、工程与管理等八个方向 ${icon('next',15)}</a>
  ${pastLink()}
- <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}${siteLine('google')}</div></section>
+ <div class="gSites">${siteLine('anthropic')}${siteLine('openai')}${siteLine('google')}${fieldGuide()}</div></section>
  <section><h3>按主题找正文</h3><div class="gThemes">${guideThemes.map((t,i)=>{
    const count=guideRows(t).length;
    return `<button data-guide-topic="${i}"><b>${t.title}</b><span>${count} 篇 ${icon('next',15)}</span></button>`
@@ -593,13 +596,13 @@ function guideTopic(num){
  if(!topic)return guideIndex();
  const rows=guideRows(topic);
  rows.sort((a,b)=>Number(b.id===topic.id)-Number(a.id===topic.id));
- return `<button class="gReturn" data-guide-action="back">${icon('back',16)} 返回指南</button><h3>${topic.title}</h3><p>三家共 ${rows.length} 篇可读。点标题进入正文。</p>
+ return `<button class="gReturn" data-guide-action="back">${icon('back',16)} 返回指南</button><h3>${topic.title}</h3><p>共 ${rows.length} 篇可读。点标题进入正文。</p>
  <div class="gJumps"><h4>直达重点小节</h4>${topic.jumps.map(([id,para,t])=>{
   const item=idx.get(id);if(!item?.ready)return '';
-  return `<a href="${urlOf(item)}?p=${para}"><span><b>${esc(t)}</b><small>${labels[item.site]} · ${esc(item.title)}</small></span>${icon('next',17)}</a>`
+  return `<a href="${urlOf(item)}?p=${para}"><span><b>${esc(t)}</b><small>${esc(publisher(item))} · ${esc(item.title)}</small></span>${icon('next',17)}</a>`
  }).join('')}</div>
  <a class="gReturn" href="#classics?topic=${pastTopics[num][0]}">往期精选 · ${pastTopics[num][1]} ${icon('next',15)}</a>
- <h4>全部相关文章</h4><div class="gStories">${rows.map(r=>`<a href="${urlOf(r)}"><small>${labels[r.site]} · ${stamp(r.date)} ${badge(r)}</small><b>${esc(r.title)}</b></a>`).join('')}</div>`
+ <h4>全部相关文章</h4><div class="gStories">${rows.map(r=>`<a href="${urlOf(r)}"><small>${esc(publisher(r))} · ${stamp(r.date)} ${badge(r)}</small><b>${esc(r.title)}</b></a>`).join('')}</div>`
 }
 function openGuide(num){
  if(!library.length)return;

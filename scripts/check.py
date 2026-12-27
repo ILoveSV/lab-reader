@@ -23,10 +23,22 @@ def check(write=False):
     for entry in items:
         id=entry['id']
         assert key(entry['url'])==id
-        assert entry['site'] in ('openai','anthropic','google')
-        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com','deepmind.google','research.google','antigravity.google','blog.google','developers.googleblog.com','cloud.google.com')
-        released=str(date.fromisoformat(entry['date']))
-        if entry.get('classic'):
+        assert entry['site'] in ('openai','anthropic','google','fields')
+        assert urlsplit(entry['url']).hostname in ('www.anthropic.com','institute.anthropic.com','alignment.anthropic.com','openai.com','deploymentsafety.openai.com','deepmind.google','research.google','antigravity.google','blog.google','developers.googleblog.com','cloud.google.com','www.cia.gov','www.hhmi.org','www.imec-int.com','www.janelia.org','www.aboutamazon.com','aws.amazon.com','go.dev','plato.stanford.edu','www.cos.io')
+        released=entry['date']
+        date.fromisoformat(released+'-01' if entry.get('channel')=='intel' and len(released)==7 else released)
+        if entry['site']=='fields':
+            assert entry['channel'] in ('cos','intel','imec','janelia','amazon','sep','aws','go')
+            assert released<=END and entry['group'] and entry.get('fieldRank') is not None
+            if entry.get('excerpt'):
+                assert entry['listing'] and entry['count']==0 and pages[id]['excerpt']['zh']
+                stats['excerpts']+=1
+            else:
+                assert entry['count']>0
+                assert not entry.get('listing')
+                assert all(src.startswith('https://') and 0<=n<=entry['count'] for n,src,ratio in pages[id]['figures'])
+                assert all(src.startswith('https://') and 0<=n<entry['count'] for n,src in pages[id].get('sources',[]))
+        elif entry.get('classic'):
             assert released<START and entry.get('reason') and isinstance(entry.get('rank'),int)
             stats['classics']+=1
         else:assert START<=released<=END

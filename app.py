@@ -102,6 +102,8 @@ def signature(id):
     return tuple(f.stat().st_mtime_ns if f.is_file() else 0 for f in files)
 @lru_cache(maxsize=650)
 def searchable(id,times):
+    excerpt=published.get(id,{}).get('excerpt')
+    if excerpt:return normalize(json.dumps(excerpt,ensure_ascii=False))
     d=body(id)
     if not d:return ''
     preface=' '.join(t for n,k,t in published.get(id,{}).get('prefaces',[]))
@@ -112,7 +114,7 @@ def find(q):
     if not q:return []
     result=[]
     for item in articles:
-        if q in normalize(item['title']+' '+item['en']+' '+item['topic']+' '+' '.join(item['tags'])):
+        if q in normalize(item['title']+' '+item['en']+' '+item['group']+' '+item['topic']+' '+' '.join(item['tags'])):
             result.append(item['id']); continue
         if q in searchable(item['id'],signature(item['id'])):result.append(item['id'])
     return result
@@ -127,7 +129,7 @@ class Reader(BaseHTTPRequestHandler):
         self.send_header('Content-Length',str(len(data)))
         self.send_header('X-Content-Type-Options','nosniff')
         self.send_header('Referrer-Policy','no-referrer')
-        self.send_header('Content-Security-Policy',"default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data: https://assets.claude.com https://images.ctfassets.net https://alignment.anthropic.com https://cdn.openai.com https://cdn.sanity.io https://www.anthropic.com https://institute.anthropic.com https://openai.com https://deploymentsafety.openai.com https://antigravity.google https://lh3.googleusercontent.com https://storage.googleapis.com https://research.google https://deepmind.google https://img.youtube.com https://blogger.googleusercontent.com; media-src https://storage.googleapis.com https://antigravity.google; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'")
+        self.send_header('Content-Security-Policy',"default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data: https://assets.claude.com https://images.ctfassets.net https://alignment.anthropic.com https://cdn.openai.com https://cdn.sanity.io https://www.anthropic.com https://institute.anthropic.com https://openai.com https://deploymentsafety.openai.com https://antigravity.google https://lh3.googleusercontent.com https://storage.googleapis.com https://research.google https://deepmind.google https://img.youtube.com https://blogger.googleusercontent.com https://assets.aboutamazon.com https://www.imec-int.com https://www.cos.io https://www.janelia.org https://prod-assets.cosmic.aws.dev; media-src https://storage.googleapis.com https://antigravity.google; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'")
         self.end_headers()
         if self.command!='HEAD': self.wfile.write(data)
     def api(self,data,code=200):self.reply(data,'application/json',code)
@@ -161,7 +163,7 @@ class Reader(BaseHTTPRequestHandler):
         path=urlsplit(self.path)
         if self.headers.get('Host','').split(':')[0] not in {'localhost','127.0.0.1'}:return self.api({},403)
         p=path.path
-        assets={'/library.js':('library.js','text/javascript'),'/library.css':('library.css','text/css'),'/pages.json':('../data/pages.json','application/json'),'/':('index.html','text/html'),'/reader.js':('reader.js','text/javascript'),'/art.js':('art.js','text/javascript'),'/style.css':('style.css','text/css'),'/icon.svg':('icon.svg','image/svg+xml'),'/articles.json':('../data/articles.json','application/json')}
+        assets={'/fields.js':('fields.js','text/javascript'),'/fields.css':('fields.css','text/css'),'/library.js':('library.js','text/javascript'),'/library.css':('library.css','text/css'),'/pages.json':('../data/pages.json','application/json'),'/':('index.html','text/html'),'/reader.js':('reader.js','text/javascript'),'/art.js':('art.js','text/javascript'),'/style.css':('style.css','text/css'),'/icon.svg':('icon.svg','image/svg+xml'),'/articles.json':('../data/articles.json','application/json')}
         if p in assets:
             filename,mime=assets[p]
             return self.reply((ROOT/'public'/filename).read_bytes(),mime)

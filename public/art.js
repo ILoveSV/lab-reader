@@ -56,12 +56,12 @@ function tip(message){
  $('#toast').textContent=message;$('#toast').classList.add('on');clearTimeout(tip.timer);
  tip.timer=setTimeout(()=>$('#toast').classList.remove('on'),2200)
 }
-const labels={anthropic:'Anthropic',openai:'OpenAI',google:'Google'};
+const labels={anthropic:'Anthropic',openai:'OpenAI',google:'Google',fields:'跨领域选读'};
 const cats={'company-announcements':'公司',research:'研究','product-releases':'产品','safety-alignment':'安全与对齐',engineering:'工程',science:'科学',security:'信息安全','intelligence-age':'智能时代','global-affairs':'全球事务','ai-adoption':'AI 采用','applied-ai':'应用 AI','':'全部'};
-function stamp(d){const [y,m,day]=d.split('-');return y+'年'+Number(m)+'月'+Number(day)+'日'}
+function stamp(d){if(!d)return '';if(d.length===7)return d.slice(0,4)+'年'+Number(d.slice(5))+'月';const [y,m,day]=d.split('-');return y+'年'+Number(m)+'月'+Number(day)+'日'}
 const urlOf=r=>'#read/'+r.id;
 const getMeta=()=>new URLSearchParams(location.hash.split('?')[1]||'');
-const good=r=>r.listing?'仅目录':r.ready?(r.skipped?'有删节':'已直译'):r.done?'翻译中':'待翻译';
+const good=r=>r.excerpt?'节选与导读':r.listing?'仅目录':r.ready?(r.skipped?'有删节':'已直译'):r.done?'翻译中':'待翻译';
 function orig(r){
  return `<a rel="noopener noreferrer" target="_blank" href="${esc(r.url)}">英文原文 ${icon('out',13)}</a>`+(r.zh?`<a rel="noopener noreferrer" target="_blank" href="${esc(r.zh)}">官方中文页 ${icon('out',13)}</a>`:'')
 }
@@ -74,7 +74,7 @@ function menu(title,html,cls='',label=''){
 }
 function privateMenu(){
  const items=library.filter(r=>r.site===active);
- return `<small>私人中文版 · ${items.filter(r=>r.ready).length} / ${items.length} 篇可读</small>
+ return `<small>本地中文版 · ${items.filter(r=>r.ready).length} / ${items.length} 篇可读</small>
  ${active==='anthropic'?'<a class="smallnav" href="#anthropic">新闻</a><a class="smallnav" href="#anthropic?section=research">研究</a><a class="smallnav" href="#anthropic?section=engineering">工程</a>':''}
  <button data-search>搜索文章 <span>⌘ K</span></button>
  <a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a>
@@ -89,7 +89,8 @@ function switchSites(){
 function bar(){
  const a=active==='anthropic',arrow=icon('arrow',14);
  document.documentElement.dataset.site=active;
- const brand=active==='google'?googleBrand():`<a class="brand" href="#${active}" aria-label="${labels[active]} 文章首页">${logo(active)}${a?logo('small'):''}</a>`;
+ document.documentElement.dataset.field='';
+ const brand=active==='fields'?'<a href="#fields" class="brand">跨领域选读</a>':active==='google'?googleBrand():`<a class="brand" href="#${active}" aria-label="${labels[active]} 文章首页">${logo(active)}${a?logo('small'):''}</a>`;
  const hamb=menu(icon('menu',18),privateMenu(),'hamb right','私人阅读菜单');
  const empty=(label,cls='')=>`<span class="inactive ${cls}" aria-disabled="true">${label}</span>`;
  const sub=(t,p)=>`<a href="#anthropic?section=${p}">${t}</a>`;
@@ -99,7 +100,7 @@ function bar(){
  const left=`<a href="#anthropic" class="newslink">新闻</a>${drop('研究',research)}${drop('政策',topic('政策')+topic('安全'))}${drop('承诺',topic('安全防护')+topic('对齐')+topic('前沿红队'))}`;
  const navA=`<nav class="left">${left}</nav>${brand}<nav class="right">${drop('公司',topic('公告')+topic('合作')+topic('产品'),'company right')}${empty('试用 Claude'+arrow,'trial')}<button aria-label="搜索文章" class="glass" data-search>${icon('search',18)}</button>${hamb}</nav>`;
  const navO=`${brand}<nav class="oleft">${[['研究','research'],['产品','product-releases'],['企业','ai-adoption'],['开发人员','engineering'],['公司','company-announcements']].map(([k,v])=>' <a href="#openai?cat='+v+'">'+k+'</a>').join('')}${empty('基金会')}</nav><nav class="oright">${empty('登录 '+arrow,'login')}${empty('试用 ChatGPT '+icon('out',14),'trial')}${hamb}</nav>`;
- $('#mast').innerHTML=`<header class="wrap sitehead">${active==='google'?googleBar(hamb):a?navA:navO}</header>`;
+ $('#mast').innerHTML=`<header class="wrap sitehead">${active==='fields'?fieldBar(hamb):active==='google'?googleBar(hamb):a?navA:navO}</header>`;
  const tools=`<a href="#classics">往期精选</a><a href="#${active}?view=all">全部文章</a><a href="#${active}?view=ready">中文直译</a><a href="#saved">我的收藏</a>${switchSites()}<a href="/articles.json" download="文章网址.json">下载网址</a><a href="#about">非官方私人阅读版</a>`;
  const footerA=`${!current&&!['#about','#classics','#saved'].includes(location.hash.split('?')[0])?'<div class="press"><div class="wrap"><h2>联系我们或下载媒体资料包</h2><div><span>媒体联络<small>press@anthropic.com</small></span><span>支持<small>如何获得支持</small></span><span>媒体素材<small>下载媒体资料包</small></span></div></div></div>':''}
  <div class="wrap afoot"><div>${brand}</div><div>${[['研究',research],['政策',topic('政策')],['承诺',topic('安全防护')],['公司',topic('公告')+topic('合作')],['产品',topic('产品')],['模型',topic('模型')],['解决方案',topic('合作')],['帮助与安全',topic('安全')],['条款与政策',topic('政策')]].map(([k,v])=>'<details><summary>'+k+arrow+'</summary><div>'+v+'</div></details>').join('')}</div>
@@ -112,5 +113,5 @@ function bar(){
  [['更多','客户案例','Academy','Supply Co.','直播','播客','RSS'],['条款与政策','使用条款','隐私政策','其他政策']]
  ];
  const footerO=`<div class="wrap ofoot">${columns.map(col=>'<div>'+col.map(([title,...links])=>'<section><h3>'+title+'</h3>'+links.map(t=>t==='新闻'?'<a href="#openai">新闻</a>':t.startsWith('研究')?'<a href="#openai?cat=research">'+t+'</a>':'<span>'+t+'</span>').join('')+'</section>').join('')+'</div>').join('')}</div><div class="wrap legal"><span></span><span>OpenAI © 2015–2026　<u>管理 Cookie</u></span><span>${icon('web',15)} 中文　中国</span></div>`;
- $('#foot').innerHTML=(active==='google'?googleFooter():a?footerA:footerO)+'<div class="wrap colophon">'+tools+'</div>';
+ $('#foot').innerHTML=(active==='fields'?'<div class="wrap googleFoot">'+fieldNav()+'</div>':active==='google'?googleFooter():a?footerA:footerO)+'<div class="wrap colophon">'+tools+'</div>';
 }

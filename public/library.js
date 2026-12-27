@@ -46,7 +46,7 @@ function syncSaved(action,first=false){
 function savedPage(){
  document.title='我的收藏 · 私人中文阅读';
  const rows=saved.map(id=>idx.get(id)).filter(Boolean);
- const list=rows.map(r=>`<div class="savedItem row"><a href="${urlOf(r)}" class="savedStory"><small>${esc(r.group&&r.site==='google'?r.group:labels[r.site])} · ${stamp(r.date)}　${badge(r)}</small><b>${esc(r.title)}</b></a>${saveBtn(r)}</div>`).join('');
+ const list=rows.map(r=>`<div class="savedItem row"><a href="${urlOf(r)}" class="savedStory"><small>${esc(['google','fields'].includes(r.site)?r.group:labels[r.site])} · ${stamp(r.date)}　${badge(r)}</small><b>${esc(r.title)}</b></a>${saveBtn(r)}</div>`).join('');
  $('#main').innerHTML=`<section class="wrap savedPage"><h1>我的收藏</h1><p>${favoritesFailed?'暂时无法更新本机收藏。':rows.length+' 篇 · 保存在本机'}</p>${list?'<div class="savedList">'+list+'</div>':favoritesFailed?'':'<div class="empty">还没有收藏。点文章里的「收藏」，就能在这里找到它。<br><a href="#'+active+'">返回文章首页 →</a></div>'}</section>`
 }
 window.addEventListener('focus',()=>{if(library.length)syncSaved()});

@@ -21259,6 +21259,1046 @@
         ]
       ],
       "author": "Posted by Alexander Frömmgen, Staff Software Engineer, and Lera Kharatyan, Senior Software Engineer, Core Systems & Experiences"
+    },
+    "b9791b1153718beb": {
+      "author": "Center for Open Science",
+      "cover": "https://www.cos.io/hubfs/cos%20new%20default.png",
+      "figures": [],
+      "editorNote": "公告开头提到六篇预印本，后文写作五篇并列出五项。两处数字均按原文保留。",
+      "sources": [
+        [
+          2,
+          "https://www.nature.com/collections/idajfifcfg"
+        ],
+        [
+          6,
+          "https://osf.io/preprints/metaarxiv/mqfp4_v1"
+        ],
+        [
+          9,
+          "https://doi.org/10.1038/s41586-026-10203-5"
+        ],
+        [
+          11,
+          "https://doi.org/10.1038/s41586-025-09844-9"
+        ],
+        [
+          13,
+          "https://doi.org/10.1038/s41586-025-10078-y"
+        ],
+        [
+          15,
+          "https://osf.io/preprints/metaarxiv/7u58q_v1"
+        ],
+        [
+          16,
+          "https://osf.io/preprints/metaarxiv/vgyed_v1"
+        ],
+        [
+          17,
+          "https://osf.io/preprints/metaarxiv/bdmte_v1/"
+        ],
+        [
+          18,
+          "https://osf.io/preprints/metaarxiv/abjur_v1/"
+        ],
+        [
+          19,
+          "https://doi.org/10.31222/osf.io/mqfp4_v1"
+        ],
+        [
+          32,
+          "https://cos.io/score/"
+        ],
+        [
+          48,
+          "https://osf.io"
+        ]
+      ]
+    },
+    "25425796587ca0fa": {
+      "author": "Center for Open Science",
+      "cover": "https://www.cos.io/hubfs/Blog%20Post%20%20Use%20Case%20(29).png",
+      "figures": [
+        [
+          33,
+          "https://www.cos.io/hs-fs/hubfs/Brier%20scores%20Round%201%20SCORE.png?width=625&height=349&name=Brier%20scores%20Round%201%20SCORE.png",
+          1.7908309455587392
+        ]
+      ],
+      "grids": {
+        "5": [
+          4,
+          6
+        ]
+      },
+      "sources": [
+        [
+          1,
+          "https://www.cos.io/predicting-replicability-challenge"
+        ],
+        [
+          4,
+          "https://osf.io/8kr7n/files"
+        ],
+        [
+          30,
+          "https://osf.io/tvr38/overview"
+        ],
+        [
+          36,
+          "https://form.asana.com/?k=3cz_kmawnUQfGmZtloCLlw&d=30849970456832"
+        ]
+      ]
+    },
+    "6f067572efc60ad2": {
+      "author": "Andrew Tyner",
+      "cover": "https://www.cos.io/hubfs/predicting%20rep%20thumbnail.png",
+      "figures": [
+        [
+          1,
+          "https://www.cos.io/hs-fs/hubfs/comp%20chart%201.png?width=1600&height=1000&name=comp%20chart%201.png",
+          1.6
+        ],
+        [
+          5,
+          "https://www.cos.io/hs-fs/hubfs/comp%20chart%202.png?width=1600&height=1000&name=comp%20chart%202.png",
+          1.6
+        ],
+        [
+          8,
+          "https://www.cos.io/hs-fs/hubfs/comp%20chart%203.png?width=1600&height=1000&name=comp%20chart%203.png",
+          1.6
+        ],
+        [
+          11,
+          "https://www.cos.io/hs-fs/hubfs/comp%20chart%204.png?width=1600&height=1000&name=comp%20chart%204.png",
+          1.6
+        ]
+      ],
+      "sources": [
+        [
+          0,
+          "https://arxiv.org/abs/2309.15884"
+        ],
+        [
+          0,
+          "https://causalinf.substack.com/p/claude-code-27-research-and-publishing"
+        ],
+        [
+          1,
+          "https://osf.io/preprints/socarxiv/46mnb_v1?hsCtaTracking=2fbf8420-f1c3-4962-9c9f-b9ba9918198e%7C440a1a82-e5d5-4f4b-87d2-8edd0d2eff02"
+        ],
+        [
+          1,
+          "https://www.cos.io/predicting-replicability-challenge"
+        ],
+        [
+          1,
+          "https://osf.io/preprints/metaarxiv/mqfp4_v1"
+        ],
+        [
+          2,
+          "https://www.cos.io/blog/predicting-replicability-challenge-round-1-results-round-2-opportunity"
+        ],
+        [
+          15,
+          "https://www.google.com/url?q=https://form.asana.com/?k%3D3cz_kmawnUQfGmZtloCLlw%26d%3D30849970456832&sa=D&source=editors&ust=1773094459533182&usg=AOvVaw1_7PTcaxXzaU9nU9Q_qnv0"
+        ]
+      ]
+    },
+    "2d0e44032545f21c": {
+      "author": "Andrew Tyner",
+      "cover": "https://www.cos.io/hubfs/RPHB%20Round%203%20Blog%20Header.png",
+      "figures": [
+        [
+          2,
+          "https://www.cos.io/hs-fs/hubfs/RPHB%20Round%203%20Figure-1.png?width=2880&height=1800&name=RPHB%20Round%203%20Figure-1.png",
+          1.6
+        ],
+        [
+          5,
+          "https://www.cos.io/hs-fs/hubfs/RPHB%20Round%203%20Figure%202.png?width=2048&height=1280&name=RPHB%20Round%203%20Figure%202.png",
+          1.6
+        ],
+        [
+          7,
+          "https://www.cos.io/hs-fs/hubfs/RPHB%20Round%203_Figure%203.png?width=2880&height=1800&name=RPHB%20Round%203_Figure%203.png",
+          1.6
+        ]
+      ],
+      "scope": "前两轮的“布里尔评分”在本篇译作“布里尔分数”，均指 Brier score。",
+      "sources": [
+        [
+          0,
+          "https://www.cos.io/predicting-replicability-challenge"
+        ],
+        [
+          0,
+          "https://www.cos.io/blog/predicting-replicability-challenge-round-1-results-round-2-opportunity"
+        ],
+        [
+          0,
+          "https://www.cos.io/blog/predicting-replicability-challenge-round-2-results"
+        ],
+        [
+          1,
+          "https://www.cos.io/rphb"
+        ],
+        [
+          8,
+          "https://osf.io/preprints/metaarxiv/bdmte_v1"
+        ]
+      ]
+    },
+    "884cf74fc5b1d3a0": {
+      "author": "Leon Niemoczynski",
+      "cover": "",
+      "figures": [],
+      "excerpt": {
+        "en": "Better intelligence analysis cannot be derived simply from understanding “mental processes” and “mistakes in thinking” if analysis is about producing knowledge.",
+        "zh": "如果情报分析的任务是产出知识，那么单凭对“心理过程”和“思维错误”的理解，无法改进情报分析。",
+        "position": "第 21 页 · 开篇",
+        "sections": [
+          [
+            1,
+            "第 21 页 · 作者和 Heuer 的分歧",
+            "作者从认知心理学和认识论的不同任务说起。知道一个人如何形成判断，与能否为这个判断给出充分理由，是两件可以分开检验的事。"
+          ],
+          [
+            4,
+            "第 24 页 · 哪些解释值得查下去",
+            "这里讨论皮尔士的溯因推理。一个假设能让原本意外的现象变得可以理解，这给了我们继续调查的理由。下一步还要找独立证据。"
+          ],
+          [
+            6,
+            "第 26 页 · 竞争性假设分析",
+            "对照这一页列出的分析步骤，特别留意第一步的候选假设从哪里来。如果关键解释从未进入候选名单，后续的逐一排除能否发现遗漏？可与斯坦福哲学百科的《溯因推理》对读。"
+          ]
+        ]
+      },
+      "report": "https://www.cia.gov/resources/csi/static/Article-Applying-Epistemology-to-Intelligence-Analysis-Sep-2025.pdf"
+    },
+    "942d984d9abfe15d": {
+      "author": "Ryan Handy",
+      "cover": "",
+      "figures": [],
+      "excerpt": {
+        "en": "Humans have evolved an exceptional cognitive ability to prioritize structural relationships over surface-level features.",
+        "zh": "人类演化出了一种非凡的认知能力，比起表面特征，我们更能优先关注结构关系。",
+        "position": "第 49 页 · 图下说明",
+        "sections": [
+          [
+            2,
+            "先确定比较的时点",
+            "文章讨论怎样选取参照案例。把过去一整场冲突和眼前某个决策瞬间相提并论，会把事后才知道的信息带进判断。可先列出双方当时知道什么、哪些事还存在争议。"
+          ],
+          [
+            4,
+            "第 52 页 · 图 1",
+            "看作者怎样从一份历史备忘录提取可比较的要素。读到每处相似之处时，回头找有没有一项关键差异会使这个相似点失效。"
+          ],
+          [
+            5,
+            "第 53 页 · 图 2",
+            "作者给出比较技术与能力的模板。投入、流程、技能和瓶颈可以逐项比较。两项技术即使最后产出相近，制约它们的条件也可能相差很大。"
+          ],
+          [
+            8,
+            "第 56 页 · 结论",
+            "作者把这个方法当作可继续讨论和改进的工具。文中的演示没有给出它能提高多少预测准确率的对照结果。"
+          ]
+        ]
+      },
+      "report": "https://www.cia.gov/resources/csi/static/6-Analogical_Reasoning_in_Intelligence_Analysis.pdf"
+    },
+    "b8fe9d2fe712e865": {
+      "author": "Marc (@mbrooker)",
+      "cover": "",
+      "figures": [],
+      "sources": [
+        [
+          25,
+          "https://en.wikipedia.org/wiki/Token_bucket"
+        ],
+        [
+          25,
+          "https://aws.amazon.com/blogs/developer/introducing-retry-throttling/"
+        ],
+        [
+          30,
+          "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/"
+        ]
+      ]
+    },
+    "de2155626ca366b2": {
+      "author": "Marc (@mbrooker)",
+      "cover": "",
+      "figures": [],
+      "sources": [
+        [
+          4,
+          "https://aws.amazon.com/step-functions/"
+        ],
+        [
+          21,
+          "https://aws.amazon.com/blogs/aws/keeping-time-with-amazon-time-sync-service/"
+        ],
+        [
+          22,
+          "https://github.com/awslabs/dynamodb-lock-client"
+        ],
+        [
+          24,
+          "https://github.com/awslabs/dynamodb-lock-client"
+        ],
+        [
+          24,
+          "https://zookeeper.apache.org/doc/r3.5.5/recipes.html#sc_leaderElection"
+        ],
+        [
+          42,
+          "https://lamport.azurewebsites.net/tla/tla.html"
+        ],
+        [
+          49,
+          "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html"
+        ],
+        [
+          51,
+          "https://web.eecs.umich.edu/~mosharaf/Readings/Leases.pdf"
+        ]
+      ]
+    },
+    "be4362aa8cfdf3ce": {
+      "author": "Joe Magerramov",
+      "cover": "",
+      "figures": [
+        [
+          12,
+          "https://prod-assets.cosmic.aws.dev/a/3EukeRUINVyuntePrAJEGLMiFwQ/Slid.webp?imgSize=1000x714",
+          1.4006
+        ],
+        [
+          18,
+          "https://prod-assets.cosmic.aws.dev/a/3Eukq3MlOxh7V4aYefz6eO9vSKM/over.webp?imgSize=897x517",
+          1.735
+        ],
+        [
+          21,
+          "https://prod-assets.cosmic.aws.dev/a/3EukurYFapom7NOfB4ohpmwei3s/Slid.webp?imgSize=1000x714",
+          1.4006
+        ],
+        [
+          26,
+          "https://prod-assets.cosmic.aws.dev/a/3EukzVIv4yt9EL2ffQYLlVG3sc3/Slid.webp?imgSize=1000x714",
+          1.4006
+        ],
+        [
+          32,
+          "https://prod-assets.cosmic.aws.dev/a/3Eul6dGIZbdz3y30z2NHr2XLs8i/Slid.webp?imgSize=1000x714",
+          1.4006
+        ]
+      ],
+      "sources": [
+        [
+          18,
+          "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/"
+        ],
+        [
+          18,
+          "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
+        ],
+        [
+          30,
+          "https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/"
+        ]
+      ]
+    },
+    "7052794a002cdb5f": {
+      "author": "Jeffrey P. Bezos",
+      "cover": "https://assets.aboutamazon.com/dims4/default/590caf3/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Feb%2F25%2F9988dabc4241aba36b610459bc4c%2Fshareholders-10.png",
+      "figures": [],
+      "sources": [
+        [
+          36,
+          "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders"
+        ]
+      ]
+    },
+    "bdf1ebaed6e31883": {
+      "author": "Andy Jassy · 附信 Jeffrey P. Bezos",
+      "cover": "https://assets.aboutamazon.com/dims4/default/8c18756/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F5c%2F68%2Fc2d4989842d2966e335a972d0dbe%2Fshareholder-letter-2025-amazon-news-jp-040726.jpeg",
+      "figures": [
+        [
+          68,
+          "https://assets.aboutamazon.com/dims4/default/54ac031/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F04%2Fba%2Fee1dd74747198610bf3117e07552%2Fblack-and-white-amazon.com%2520shareholder%2520letter.jpg",
+          1.7777777777777777
+        ]
+      ],
+      "scope": "本篇附有贝索斯 1997 年致股东的信。可从目录直接打开附信。",
+      "sources": []
+    },
+    "fe385411a8459864": {
+      "author": "Igor Douven",
+      "cover": "",
+      "figures": [],
+      "scope": "引言与正文第 1–4 节全译。皮尔士补篇、书目及外链附录见英文原文。",
+      "sources": [
+        [
+          2,
+          "https://plato.stanford.edu/entries/abduction/peirce.html"
+        ],
+        [
+          3,
+          "https://plato.stanford.edu/entries/scientific-discovery/index.html#DiscAbdu"
+        ]
+      ]
+    },
+    "18927b841cbf36b4": {
+      "author": "Jutta Schickore",
+      "cover": "",
+      "figures": [],
+      "scope": "引言及正文第 1–12 节全译。书目、学术工具、外部资源和相关词条见英文原文。",
+      "sources": []
+    },
+    "328ed5e12c941469": {
+      "author": "HHMI Janelia Research Campus",
+      "cover": "https://www.janelia.org/sites/default/files/News/20240911_TC.jpg",
+      "figures": [
+        [
+          0,
+          "https://www.janelia.org/sites/default/files/News/20240911_TC.jpg",
+          1.478
+        ],
+        [
+          8,
+          "https://www.janelia.org/sites/default/files/News/tweet_1_intro.png",
+          1.762
+        ]
+      ],
+      "sources": [
+        [
+          15,
+          "https://doi.org/10.1038/s41586-024-07939-3"
+        ]
+      ]
+    },
+    "8deb4917d8c19898": {
+      "author": "HHMI Janelia Research Campus",
+      "cover": "https://www.janelia.org/sites/default/files/Project%20Teams/Fly%20EM/20251001_0626.jpg",
+      "figures": [],
+      "sources": [
+        [
+          20,
+          "https://doi.org/10.1101/2025.10.09.680999"
+        ]
+      ],
+      "embeds": [
+        [
+          0,
+          "https://www.youtube.com/embed/NFeNxwjzueg",
+          1.778
+        ],
+        [
+          6,
+          "https://www.youtube.com/embed/mNV_ypFXKwg",
+          1.778
+        ],
+        [
+          12,
+          "https://www.youtube.com/embed/TQ0T4C7noMo",
+          1.778
+        ]
+      ]
+    },
+    "c59a201352892736": {
+      "author": "HHMI · Janelia",
+      "cover": "",
+      "figures": [],
+      "excerpt": {
+        "en": "It will allow scientists to trace the complete neuronal circuits that link sensory perception to behavior.",
+        "zh": "这将使科学家能够追踪连接感官知觉与行为的完整神经元回路。",
+        "position": "报道导语 · 完整图谱可以用来做什么",
+        "sections": [
+          [
+            0,
+            "先看图谱的范围",
+            "研究对象是一只成年雄性果蝇。图谱把脑部和腹神经索连接起来，覆盖超过 16.6 万个神经元。值得留意的是，研究者第一次能沿着这张图，把一条感觉信号从输入端一直追踪到与运动有关的回路。"
+          ],
+          [
+            0,
+            "与 2025 年的报道对读",
+            "下方配对文章记录了团队在较早阶段公布的图谱和数据。先看当时有哪些区域被连接起来，再观察后来的论文用这些连接解释了哪些现象。结构提供了待检验的推断，细胞实际活动还需要观测。"
+          ]
+        ]
+      }
+    },
+    "b0f8094896c46858": {
+      "author": "HHMI · Janelia",
+      "cover": "",
+      "figures": [],
+      "excerpt": {
+        "en": "“We are concentrating Janelia’s distinctive capacity on big bets that no one else can make.”",
+        "zh": "“我们正把 Janelia 独有的能力集中投入那些别处无力押注的重大项目。”",
+        "position": "报道正文 · 研究园区为何集中资源",
+        "sections": [
+          [
+            0,
+            "一项十年计划，两件同等重要的事",
+            "一项任务研究大脑如何产生复杂行为，另一项任务探索生物学家和 AI 怎样共同推进发现。研究园区把改进研究过程本身也当成计划目标。"
+          ],
+          [
+            0,
+            "怎样读这份计划",
+            "把数据解释、提出假设、安排验证分开看。每个环节都要问，谁在做判断，出现反例后谁在改计划？这份公告描绘了目标。下方配对文章提供了一个已经完成的案例，可以看模型的预测怎样接受实验结果的检验。"
+          ]
+        ]
+      }
+    },
+    "65a1d5cd13e8c50e": {
+      "author": "Cassie Sheng, Hiroaki Arimura, Naoto Horiguchi",
+      "cover": "https://www.imec-int.com/sites/default/files/2026-08/Header%20-%20Part%201_0.jpg",
+      "figures": [
+        [
+          11,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%201%20-%20imec%20roadmap.jpg",
+          1.7766798418972332
+        ],
+        [
+          26,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%202%20-%20Two%20different%20backside%20contacting%20modules.jpg",
+          2.2659123055162658
+        ],
+        [
+          28,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%203%20-%20New%20backside%20contacting%20module%20-%20TEM%20and%20I-V%20characteristics.jpg",
+          1.3672172808132148
+        ],
+        [
+          35,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%204%20-%20Principle%20of%20the%20dipole-driven%20multi-Vt%20approach.jpg",
+          1.421875
+        ],
+        [
+          41,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%205%20-%20Dipole-first%20-%20dipole-middle%20-%20dipole-last.jpg",
+          1.21875
+        ],
+        [
+          43,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%206%20-%20Dipole-middle%20-%20test%20vehicle%20and%20Vt%20reduction.jpg",
+          1.6194285714285714
+        ]
+      ],
+      "sources": [
+        [
+          1,
+          "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-2"
+        ],
+        [
+          9,
+          "https://www.imec-int.com/en/articles/cmos-20-revolution"
+        ],
+        [
+          9,
+          "https://www.imec-int.com/en/expertise/cmos-advanced/connect/3d-integration"
+        ],
+        [
+          12,
+          "https://www.imec-int.com/en/articles/towards-process-flow-monolithic-cfet-transistor-architectures"
+        ],
+        [
+          14,
+          "https://www.imec-int.com/en/articles/performance-boosters-scale-monolithic-cfet-across-multiple-logic-technology-nodes"
+        ],
+        [
+          18,
+          "https://www.nanoic-project.eu/en"
+        ],
+        [
+          20,
+          "https://www.imec-int.com/en/press/imec-demonstrates-functional-monolithic-cfet-devices-stacked-bottom-and-top-contacts"
+        ],
+        [
+          25,
+          "https://ieeexplore.ieee.org/abstract/document/11577540"
+        ],
+        [
+          38,
+          "https://ieeexplore.ieee.org/abstract/document/9720527"
+        ],
+        [
+          40,
+          "https://ieeexplore.ieee.org/abstract/document/11577418"
+        ],
+        [
+          47,
+          "https://www.nanoic-project.eu/en"
+        ],
+        [
+          48,
+          "https://semiengineering.com/advancing-the-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-configurations/"
+        ],
+        [
+          50,
+          "https://www.imec-int.com/en/articles/towards-process-flow-monolithic-cfet-transistor-architectures"
+        ],
+        [
+          51,
+          "https://www.imec-int.com/en/articles/performance-boosters-scale-monolithic-cfet-across-multiple-logic-technology-nodes"
+        ],
+        [
+          52,
+          "https://www.imec-int.com/en/press/imec-demonstrates-functional-monolithic-cfet-devices-stacked-bottom-and-top-contacts"
+        ]
+      ]
+    },
+    "41e557219052d5ce": {
+      "author": "Geert Hellings",
+      "cover": "https://www.imec-int.com/sites/default/files/2026-08/Header%20-%20Part%202.jpg",
+      "figures": [
+        [
+          10,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%201%20-%20imec%20roadmap_0.jpg",
+          1.7766798418972332
+        ],
+        [
+          25,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%202%20-%20Various%20CFET%20architectures.jpg",
+          2.0274963820549927
+        ],
+        [
+          27,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%203%20-%20Cell%20area%20breakdown%20of%20CFET%20libraries.jpg",
+          1.9096945551128819
+        ],
+        [
+          34,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%204%20-%20SRAM%20density%20crisis.jpg",
+          1.5458937198067633
+        ],
+        [
+          36,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%205%20-%205T%2B1%20CFET%20SRAM.jpg",
+          1.6951807228915663
+        ],
+        [
+          39,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%206%20-%206T%20CFET%20SRAM.jpg",
+          1.338289962825279
+        ],
+        [
+          46,
+          "https://www.imec-int.com/sites/default/files/2026-08/Figure%207%20-%20BEOL%20routing%20with%20different%20gear%20ratios.jpg",
+          2.06412213740458
+        ]
+      ],
+      "editorNote": "下篇有几处参考链接指向的论文主题与正文描述不完全对应。链接按官网保留，引用前请核对论文题名。",
+      "sources": [
+        [
+          1,
+          "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell"
+        ],
+        [
+          9,
+          "https://www.imec-int.com/en/articles/cmos-20-bringing-heterogeneity-inside-system-chip"
+        ],
+        [
+          9,
+          "https://www.imec-int.com/en/expertise/cmos-advanced/connect/3d-integration"
+        ],
+        [
+          11,
+          "https://www.imec-int.com/en/articles/towards-process-flow-monolithic-cfet-transistor-architectures"
+        ],
+        [
+          13,
+          "https://www.imec-int.com/en/articles/performance-boosters-scale-monolithic-cfet-across-multiple-logic-technology-nodes"
+        ],
+        [
+          15,
+          "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell"
+        ],
+        [
+          17,
+          "https://www.nanoic-project.eu/en"
+        ],
+        [
+          19,
+          "https://www.imec-int.com/en/press/imec-demonstrates-functional-monolithic-cfet-devices-stacked-bottom-and-top-contacts"
+        ],
+        [
+          24,
+          "https://ieeexplore.ieee.org/abstract/document/11577540"
+        ],
+        [
+          38,
+          "https://www.researchgate.net/publication/359124126_Dipole-First_Gate_Stack_as_a_Scalable_and_Thermal_Budget_Flexible_Multi-Vt_Solution_for_NanosheetCFET_Devices"
+        ],
+        [
+          42,
+          "https://ieeexplore.ieee.org/abstract/document/11577418"
+        ],
+        [
+          45,
+          "https://www.imec-int.com/en/articles/high-na-euv-new-generation-euv-lithography-ready-shape-our-future"
+        ],
+        [
+          49,
+          "https://www.nanoic-project.eu/en"
+        ],
+        [
+          50,
+          "https://semiengineering.com/advancing-the-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-configurations-2/"
+        ],
+        [
+          52,
+          "https://www.imec-int.com/en/articles/towards-process-flow-monolithic-cfet-transistor-architectures"
+        ],
+        [
+          53,
+          "https://www.imec-int.com/en/articles/performance-boosters-scale-monolithic-cfet-across-multiple-logic-technology-nodes"
+        ],
+        [
+          54,
+          "https://www.imec-int.com/en/press/imec-proposes-double-row-cfet-a7-technology-node"
+        ]
+      ]
+    },
+    "12b6e203518c4c98": {
+      "author": "imec",
+      "cover": "https://www.imec-int.com/sites/default/files/2026-06/Header.jpg",
+      "figures": [
+        [
+          11,
+          "https://www.imec-int.com/sites/default/files/2026-06/Figure%201%20-%20HAADF-STEM%20and%20EDS%20analysis%20for%20a%20WS2%20device%20with%2050nm%20CPP.jpg",
+          1.5903361344537814
+        ],
+        [
+          12,
+          "https://www.imec-int.com/sites/default/files/2026-06/Figure%202%20-%20I-V%20curve%20for%20MoS2%20and%20WSe2.jpg",
+          0.775894538606403
+        ]
+      ],
+      "sources": [
+        [
+          1,
+          "https://www.vlsisymposium.org/"
+        ],
+        [
+          1,
+          "https://www.asml.com/en"
+        ],
+        [
+          1,
+          "https://www.tsmc.com/english"
+        ],
+        [
+          9,
+          "https://www.imec-int.com/en/expertise/cmos-advanced"
+        ],
+        [
+          10,
+          "https://www.imec-int.com/en/expertise/cmos-advanced/compute"
+        ],
+        [
+          17,
+          "https://www.imec-int.com/"
+        ]
+      ]
+    },
+    "9b7334cab4a777be": {
+      "author": "Robert Griesemer",
+      "cover": "",
+      "figures": [],
+      "sources": [
+        [
+          6,
+          "https://go.googlesource.com/proposal/+/master/design/go2draft-error-handling-overview.md"
+        ],
+        [
+          6,
+          "https://go.googlesource.com/proposal/+/master/design/go2draft-error-handling.md"
+        ],
+        [
+          8,
+          "https://go.dev/issue/32437#issuecomment-2278932700"
+        ],
+        [
+          8,
+          "https://go.googlesource.com/proposal/+/master/design/32437-try-builtin.md"
+        ],
+        [
+          8,
+          "https://github.com/griesemer/tryhard"
+        ],
+        [
+          8,
+          "https://go.dev/issue/32437"
+        ],
+        [
+          10,
+          "https://go.dev/issue/73376"
+        ],
+        [
+          11,
+          "https://research.swtch.com/proposals-intro"
+        ],
+        [
+          11,
+          "https://research.swtch.com/proposals-large"
+        ],
+        [
+          12,
+          "https://go.dev/issue/40432"
+        ],
+        [
+          12,
+          "https://go.dev/wiki/Go2ErrorHandlingFeedback"
+        ],
+        [
+          12,
+          "https://seankhliao.com/blog/12020-11-23-go-error-handling-proposals/"
+        ],
+        [
+          13,
+          "https://go.dev/blog/survey2024-h1-results"
+        ],
+        [
+          13,
+          "https://go.dev/issue/71203"
+        ],
+        [
+          13,
+          "https://www.rust-lang.org/"
+        ],
+        [
+          13,
+          "https://doc.rust-lang.org/std/result/index.html#the-question-mark-operator-"
+        ],
+        [
+          15,
+          "https://go.dev/issue/71460"
+        ],
+        [
+          15,
+          "https://github.com/golang/go/discussions/71460#discussioncomment-12060294"
+        ],
+        [
+          16,
+          "https://go.dev/issues?q=+is%3Aissue+label%3Aerror-handling"
+        ],
+        [
+          18,
+          "https://github.com/golang/proposal?tab=readme-ov-file#consensus-and-disagreement"
+        ],
+        [
+          26,
+          "https://go.dev/ref/spec#Short_variable_declarations"
+        ],
+        [
+          26,
+          "https://go.dev/issue/377"
+        ],
+        [
+          29,
+          "https://go.dev/blog/errors-are-values"
+        ],
+        [
+          29,
+          "https://go.dev/pkg/cmp#Or"
+        ],
+        [
+          34,
+          "https://cloud.withgoogle.com/next/25"
+        ],
+        [
+          36,
+          "https://github.com/golang/go/discussions/71460#discussioncomment-11977299"
+        ]
+      ]
+    },
+    "f1f3694e66ec2ba1": {
+      "author": "Rob Pike",
+      "cover": "",
+      "figures": [],
+      "sources": [
+        [
+          9,
+          "https://go.dev/pkg/bufio/#Scanner"
+        ],
+        [
+          9,
+          "https://go.dev/pkg/bufio/#Scanner.Scan"
+        ],
+        [
+          16,
+          "https://go.dev/pkg/bufio/#Scanner.Err"
+        ],
+        [
+          20,
+          "https://twitter.com/jxck_"
+        ],
+        [
+          36,
+          "https://go.dev/pkg/archive/zip/"
+        ],
+        [
+          36,
+          "https://go.dev/pkg/net/http/"
+        ],
+        [
+          36,
+          "https://go.dev/pkg/bufio/"
+        ],
+        [
+          36,
+          "https://go.dev/pkg/io/#Writer"
+        ]
+      ]
+    },
+    "614e3bdf3b2b2848": {
+      "author": "Russ Cox",
+      "cover": "",
+      "figures": [],
+      "editorNote": "原文将 Go 1.18 的一项变化写作发生在 2020 年初，Go 官方发布公告的日期为 2022 年 3 月 15 日。译文保留原文年份。",
+      "factLink": "https://go.dev/blog/go1.18",
+      "sources": [
+        [
+          3,
+          "https://go.dev/doc/go1compat"
+        ],
+        [
+          31,
+          "https://go.dev/doc/go1compat"
+        ],
+        [
+          34,
+          "https://go.dev/pkg/time/#Now"
+        ],
+        [
+          38,
+          "https://go.dev/pkg/time/#Time.Round"
+        ],
+        [
+          38,
+          "https://go.dev/pkg/time/#Time.Truncate"
+        ],
+        [
+          48,
+          "https://go.googlesource.com/go/+/go1.21.0/src/cmd/dist/buildtool.go#22"
+        ],
+        [
+          61,
+          "https://go.dev/doc/go1.6#http2"
+        ],
+        [
+          71,
+          "https://go.dev/pkg/runtime/metrics/"
+        ],
+        [
+          74,
+          "https://go.dev/doc/godebug#history"
+        ],
+        [
+          76,
+          "https://go.dev/ref/spec/#Handling_panics"
+        ],
+        [
+          79,
+          "https://go.dev/doc/godebug"
+        ],
+        [
+          81,
+          "https://go.dev/doc/go1compat"
+        ]
+      ]
+    },
+    "378c8361ad75736d": {
+      "author": "Keith Randall",
+      "cover": "",
+      "figures": [],
+      "sources": [
+        [
+          0,
+          "https://go.dev/blog/greenteagc"
+        ],
+        [
+          17,
+          "https://go.dev/blog/allocation-optimizations#footnotes"
+        ],
+        [
+          17,
+          "https://go.dev/doc/gc-guide#Escape_analysis"
+        ],
+        [
+          29,
+          "https://youtu.be/FUm0pfgWehI?si=QRTt_JYwr-cRHDNJ&t=960"
+        ],
+        [
+          55,
+          "https://go.dev/issue/new"
+        ]
+      ]
+    }
+  },
+  "fields": {
+    "cos": {
+      "topic": "科研方法",
+      "name": "开放科学中心",
+      "brand": "Center for Open Science",
+      "url": "https://www.cos.io/",
+      "intro": "一项研究能否用原数据复算、换个分析方法后是否稳健、换一批数据后能否重复？研究团队用实验检验这些区别。"
+    },
+    "intel": {
+      "topic": "情报分析",
+      "name": "《情报研究》",
+      "brand": "Studies in Intelligence",
+      "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/",
+      "intro": "从线索提出假设，再比较解释。这里的文章是作者的专业论证，观点由作者本人负责。"
+    },
+    "aws": {
+      "topic": "分布式系统",
+      "name": "亚马逊工程文库",
+      "brand": "Amazon Builders’ Library",
+      "url": "https://aws.amazon.com/builders-library/",
+      "intro": "服务过载时应该由谁决定下一次请求？从重试、选主和限流三个问题读大型系统的故障经验。"
+    },
+    "amazon": {
+      "topic": "企业管理",
+      "name": "亚马逊股东信",
+      "brand": "Amazon Shareholder Letters",
+      "url": "https://www.aboutamazon.com/about-us/shareholder-letters",
+      "intro": "同一家企业的两代管理者如何看待决策速度、组织规模和同时尝试多条路线？两封信保留了他们自己的判断。"
+    },
+    "sep": {
+      "topic": "哲学研究",
+      "name": "斯坦福哲学百科",
+      "brand": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/",
+      "intro": "从怎样形成假设读到怎样评价假设。词条把争论双方的论证、反例和参考文献放在一起。"
+    },
+    "janelia": {
+      "topic": "神经科学",
+      "name": "HHMI Janelia 研究园区",
+      "brand": "HHMI Janelia",
+      "url": "https://www.hhmi.org/research/janelia",
+      "intro": "在神经连接图上预测细胞活动，再回到观测结果检验预测。这里也能读到一项历时多年的科研合作怎样推进。"
+    },
+    "imec": {
+      "topic": "集成电路",
+      "name": "比利时微电子研究中心",
+      "brand": "imec",
+      "url": "https://www.imec-int.com/en/reading-room",
+      "intro": "晶体管堆叠如何改变布线、单元布局和制造难度？把器件结构图与最终单元面积放在一起看。"
+    },
+    "go": {
+      "topic": "软件设计",
+      "name": "Go 官方博客",
+      "brand": "The Go Blog",
+      "url": "https://go.dev/blog/",
+      "intro": "从语言提案的取舍到编译器如何分配内存，跟着设计者读他们考虑过的方案和具体代码。"
     }
   }
 }

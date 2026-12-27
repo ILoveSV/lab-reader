@@ -1,45 +1,103 @@
-# 私人中文阅读站
+# Lab Reader · 本地中文阅读站
 
-按原站发布日期收录 2026 年 6 月 26 日至 12 月 26 日的 708 个网址，另选 2022 年 8 月至 2026 年 6 月 25 日的 34 篇往期文章。共 742 条，552 篇已译且没有标记删节（含一份 Google 研究报告的官网摘要），42 篇标有删节，148 条仅收录标题和网址。仅供个人阅读，与三家公司没有隶属关系。
+[中文介绍](#中文介绍) · [English](#english) · [文章目录 / Catalog](data/articles.json)
 
-## 打开
+在自己的电脑上读 AI 实验室的研究与工程复盘，也可以从哲学、科研方法、芯片设计和分布式系统等领域找对照文章。每篇都保留原文入口，能直接跳到选定的小节。
 
-在 Mac 上双击「启动阅读站.command」。也可以进入项目目录后运行以下命令。阅读服务仅需 Python 3.9 或更高版本的标准库。
+Read Chinese translations of research and engineering articles on your computer. Explore related work across eight disciplines, follow links to primary sources, and revisit saved articles without an account.
+
+## 中文介绍
+
+### 快速开始
+
+安装 Python 3.9 或更高版本，然后在终端运行以下命令。只读中文快照无需安装第三方依赖。
 
 ```sh
+git clone https://github.com/ILoveSV/lab-reader.git
+cd lab-reader
 python3 -B app.py --open
 ```
 
-- [Anthropic 新闻](http://127.0.0.1:8765/#anthropic)、[研究](http://127.0.0.1:8765/#anthropic?section=research)、[工程](http://127.0.0.1:8765/#anthropic?section=engineering)及其他栏目合计 165 个网址，其中往期 15 篇。
-- [OpenAI 新闻](http://127.0.0.1:8765/#openai)及各栏目合计 416 个网址，其中往期 12 篇。
-- [Google 精选](http://127.0.0.1:8765/#google) 收录 [Research](http://127.0.0.1:8765/#google?channel=research)、[DeepMind](http://127.0.0.1:8765/#google?channel=deepmind)、[Antigravity](http://127.0.0.1:8765/#google?channel=antigravity) 三个栏目。154 条近半年文章和 7 篇往期精选。14 篇文章和一篇报告摘要已译完，另有 146 条仅译标题。默认展示可读译文。
-- [Anthropic 中文直译](http://127.0.0.1:8765/#anthropic?view=ready) 和 [OpenAI 中文直译](http://127.0.0.1:8765/#openai?view=ready) 按实际完成的进度显示。
+也可以在 GitHub 上选择 **Code → Download ZIP**，解压后进入项目目录。macOS 可以双击 `启动阅读站.command`。Windows 在项目目录运行 `py -3 -B app.py --open`。
 
-[打开夜间版](http://127.0.0.1:8765/?theme=dark#classics)或[日间版](http://127.0.0.1:8765/?theme=light#classics)。首次访问默认跟随系统外观。点右下角的月亮或太阳切换，选择会保存在当前浏览器，三个站点共用。阅读指南顶部也有开关。
+启动后访问 [本地首页](http://127.0.0.1:8765/)。下面的本地链接需要阅读服务正在运行。端口冲突时用 `python3 -B app.py --port 8766 --open`，并把链接里的端口改成 8766。在终端按 `Ctrl+C` 关闭服务。
 
-[往期精选](http://127.0.0.1:8765/#classics)按[多智能体](http://127.0.0.1:8765/#classics?topic=agents)、[递归自我改进](http://127.0.0.1:8765/#classics?topic=rsi)、[日常开发](http://127.0.0.1:8765/#classics?topic=dev)和[评测方法](http://127.0.0.1:8765/#classics?topic=eval)分组。点标题读全文，点「直达」跳到推荐小节。选文和阅读理由由本站整理。两篇专题沿用 Anthropic 新闻页的标注日期。《Claude Code 诞生记》在新闻页标为 2 月 23 日，文末写明采访持续到 5 月。交易市场实验的新闻页标为 4 月 21 日，篇首展示的商品帖标为 4 月 24 日。
+### 从哪里开始读
 
-点右下角常驻的[阅读指南](http://127.0.0.1:8765/?guide=1#anthropic)可查看已译列表、按主题找文章、直达重点小节。进入文章后，指南会显示跳到正文、目录和阅读设置的入口。点右上角菜单即可切换网站，OpenAI 电脑版将鼠标移至导航栏时显示菜单。按 `Command + K` 或 `Ctrl + K` 搜索三家文章。点「阅读设置」可切换中文、英文、中英对照，调整字号或收藏。阅读位置保存在当前浏览器。端口冲突时可追加 `--port 8766`。在启动窗口按 `Control + C` 关闭服务。
+| 入口 | 内容与操作 |
+| --- | --- |
+| [Anthropic](http://127.0.0.1:8765/#anthropic) · [OpenAI](http://127.0.0.1:8765/#openai) · [Google](http://127.0.0.1:8765/#google) | 浏览新闻、研究、工程文章。Google 分 Research、DeepMind 和 Antigravity 三个栏目。 |
+| [往期精选](http://127.0.0.1:8765/#classics) | 按多智能体、递归自我改进、日常开发、评测方法阅读，点「直达」进入重点小节。 |
+| [跨领域选读](http://127.0.0.1:8765/#fields) | 从八个来源选文章，可按领域筛选或只看译文。页面列出来源介绍、官方文章库和对照文章。 |
+| [阅读指南](http://127.0.0.1:8765/?guide=1#fields) · [我的收藏](http://127.0.0.1:8765/#saved) | 右下角随时打开。点文章中的「收藏」，再从站内列表重新打开。实心书签表示已收藏。 |
 
-在文章中点「收藏」，然后从右下角的[我的收藏](http://127.0.0.1:8765/#saved)打开三家文章，点实心书签取消。本站只在本机的 `private/favorites.json` 保存文章编号，已排除在 Git 之外。同一服务的不同浏览器共用。旧版本保存在网页本地存储的站内收藏，在该浏览器下次打开时自动合并。不会访问浏览器书签。
+- 按 `⌘ K` 或 `Ctrl K` 搜索标题、作者、主题和本机已有的正文。搜索跨越所有来源。
+- 点「阅读设置」调字号。原文缓存可用时，可切换中文、英文和逐段中英对照。目录与阅读进度支持长文续读。
+- 初次使用跟随系统外观。点右下角的月亮或太阳切换夜间、日间主题。
+- 「已译」表示已完成收录范围内的逐段翻译。「有删节」会标记缺段。「节选与导读」提供少量原句、译文和本站阅读提示。「仅目录」保留题名与网址。报告摘要、附录范围等在相关页面单独标注。
 
-[新增 7 篇 Google 往期精选](http://127.0.0.1:8765/#classics?topic=new)。可对读 OpenAI [推出 SWE-bench Verified](http://127.0.0.1:8765/#read/10b59b402b80208a?p=28) 和 [复查评测用例](http://127.0.0.1:8765/#read/33e5e5bcd68981ac?p=19) 的两篇文章。两篇包含图表的 OpenAI 文章共用原站数据重绘了 7 张图。还可展开标注标准，或切换中英文。Anthropic 工具文章中 5 张截图旁的「本站图注」由本站对照原图补写。
+### 来源与版本
 
-## 资料和版本
+AI 实验室的目录覆盖 2026 年 6 月 26 日至 12 月 26 日，并另收早期代表文章。跨领域部分按主题选取，日期可早于这一时段。收录范围由 [文章目录](data/articles.json) 确定，未覆盖各机构的全部出版物。可从[收录说明](http://127.0.0.1:8765/#about)查看当前数量。
 
-目录 [data/articles.json](data/articles.json) 包含发布日期、中英文标题、来源网址及可用的原站中文链接。OpenAI 采用[新闻订阅](https://openai.com/news/rss.xml)，剔除一个报名表，并从[新闻页](https://openai.com/news/)和栏目补入两份部署安全系统卡。Anthropic 核对[新闻](https://www.anthropic.com/news)、[研究](https://www.anthropic.com/research)、[工程](https://www.anthropic.com/engineering)、[研究院](https://www.anthropic.com/institute)、[对齐博客](https://alignment.anthropic.com/)和[站点地图](https://www.anthropic.com/sitemap.xml)。站点地图的修改时间不作为筛选依据。原来两家公司各自发布的相同声明按各自网址保留。目录包含原页本身只有一段介绍的演示、案例和公告，不包括全部产品文档、第三方论文库、播客和所有关联子站。
+| 方向 | 官方来源 | 站内试读 |
+| --- | --- | --- |
+| AI 研究与工程 | [Anthropic](https://www.anthropic.com/research) · [OpenAI](https://openai.com/news/) · [Google Research](https://research.google/blog/) · [DeepMind](https://deepmind.google/blog/) · [Antigravity](https://antigravity.google/blog/) | [多智能体协作何时有效](http://127.0.0.1:8765/#read/f854e02452e197ae?p=16) |
+| 科研方法 | [Center for Open Science](https://www.cos.io/) | [科研结果能否重复](http://127.0.0.1:8765/#fields?channel=cos) |
+| 情报分析 | [Studies in Intelligence](https://www.cia.gov/resources/csi/studies-in-intelligence/) | [类比与溯因推理](http://127.0.0.1:8765/#fields?channel=intel) |
+| 分布式系统 | [Amazon Builders’ Library](https://aws.amazon.com/builders-library/) | [重试、选主与负载控制](http://127.0.0.1:8765/#fields?channel=aws) |
+| 企业管理 | [Amazon 股东信](https://www.aboutamazon.com/about-us/shareholder-letters) | [管理者的决策与复盘](http://127.0.0.1:8765/#fields?channel=amazon) |
+| 哲学研究 | [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) | [溯因推理与科学发现](http://127.0.0.1:8765/#fields?channel=sep) |
+| 神经科学 | [HHMI Janelia](https://www.hhmi.org/research/janelia) | [连接组、神经活动与科研组织](http://127.0.0.1:8765/#fields?channel=janelia) |
+| 集成电路 | [imec](https://www.imec-int.com/en/reading-room) | [晶体管设计与制造](http://127.0.0.1:8765/#fields?channel=imec) |
+| 软件设计 | [The Go Blog](https://go.dev/blog/) | [语法、兼容性与编译器](http://127.0.0.1:8765/#fields?channel=go) |
 
-Google 依据 [Google Research](https://research.google/blog/)、[Google DeepMind](https://deepmind.google/blog/)、[Antigravity](https://antigravity.google/blog/) 英文列表去重。DeepMind 的跨站稿件以链接目标页发布日期为准。目录只显示标题、日期、出处和原文链接。Google 的三套首页和文章页参考各官网排版，优先显示本站已译内容。代码优化文章的三张交互图以表格和步骤说明呈现。报告摘要链接到 arXiv 原文，论文附件和视频未翻译。
+译文由 AI 子代理阅读英文后逐段编写，没有调用独立的机器翻译服务。译文可能存在误差。部分交互图改为表格或文字，图内文字、代码、视频、书目和论文附件请对照原页。部分站点的日期采用正式发布日、期刊月份或词条的实质修订日。站内导读和配对由本项目整理。
 
-标题和正文由子代理阅读英文逐段直译。未使用机器翻译服务生成收录的译文。状态按实际完成的段落数判定，官方中文只在跳转链接中提供。正文为阅读版，表格、引文、分节标题和插图按原文顺序组织。有删节的文章在相应位置做标记，两个条目仅提供标题和网址。视频、动态演示、部分脚注和外链附件请在对应原页核对。
+### 本机数据与网络
 
-Anthropic 与 OpenAI 的首页参考同日两家官网的新闻页。图片从原站或其图片服务加载，浏览器会联系这些站点并暴露网络地址，不发送本地页面网址。断网仍能读本机中文正文。部分封面使用对应文章的社交分享图。火星车专题的轮播预告仅保留外观，不计入目录。特殊页面使用本地静态封面或排版，访谈提供文章和深色终端两种阅读样式。登录、产品试用、媒体和部分外部链接只保留外观。本站不接收账号、密码或支付信息。
+仓库公开提供程序、目录、版面信息及中文译稿快照。服务只监听 `127.0.0.1`。默认情况下，收藏只记录文章编号，存放在 `private/favorites.json`，同一台电脑上连接同一服务的浏览器共用。旧版站内收藏在该浏览器首次打开新版时合并。主题、字号和阅读位置保存在浏览器中。`private/`、`.cache/` 与 `.venv/` 均由 Git 忽略。
 
-仓库保存阅读程序、网址目录和已经整篇完成的中文译稿快照。图片不另行打包，原站图片网址和版面信息记录于 [data/pages.json](data/pages.json)。网页原件、英文原稿、未完成的工作稿、下载缓存及个人数据留在本机，不随 Git 同步。只在本地阅读，请勿公开部署。原文、图片和标志权益归相应作者或权利人所有。
+中文快照可离线阅读。原站图片、媒体、外部链接及可选的英文恢复需要联网，访问时对方能看到网络请求。英文网页与提取的对照稿只缓存在本机。原站更新、访问限制或段落数改变可能导致部分英文对照不可用。恢复命令见下方。
 
-## 恢复英文对照
+本项目为独立阅读工具，与原作者和来源机构没有隶属或背书关系。文章、图片、商标等权利归各自权利人所有。仓库公开不代表第三方内容取得了再发布授权。
 
-直接运行即可查看已保存的中文快照。如需在新电脑上恢复英文对照和原文搜索，可用以下命令下载目录中的英文原页。此操作会访问来源网站。页面改变可能导致新旧段落不再对应，程序会标记段落数变化的页面。
+## English
+
+### Run locally
+
+Use Python 3.9 or later. Reading the bundled Chinese snapshots requires only the Python standard library.
+
+```sh
+git clone https://github.com/ILoveSV/lab-reader.git
+cd lab-reader
+python3 -B app.py --open
+```
+
+On Windows, use `py -3 -B app.py --open`. You can also download the ZIP from GitHub and run the command inside the extracted folder. Open [the local reader](http://127.0.0.1:8765/) after the server starts. Use `--port 8766` if the default port is occupied. Press `Ctrl+C` in the terminal to stop it.
+
+### What you can do
+
+- Browse [Anthropic](http://127.0.0.1:8765/#anthropic), [OpenAI](http://127.0.0.1:8765/#openai) and [Google](http://127.0.0.1:8765/#google) research and engineering articles. The main catalog covers June 26 through December 26, 2026, with [earlier selections](http://127.0.0.1:8765/#classics) grouped by topic.
+- Open [cross-disciplinary reading](http://127.0.0.1:8765/#fields) for selected work on research methods, intelligence analysis, distributed systems, management, philosophy, neuroscience, semiconductor engineering and software design. The source table above links to all eight publishers.
+- Use the reading guide, section links and paired articles. Press `⌘ K` or `Ctrl K` to search across titles, topics, authors and available local text.
+- Change font size, switch between light and dark themes, resume reading and reopen articles from [Favorites](http://127.0.0.1:8765/#saved). With a matching English cache, switch between Chinese, English and paragraph-by-paragraph bilingual views.
+- Check the status on each item. **已译** means translated within the stated scope, **有删节** marks omissions, **节选与导读** identifies a short translated excerpt with editorial notes, and **仅目录** means a title and source link. A translated abstract covers the abstract only.
+
+### Content, privacy and limitations
+
+AI agents translated the selected English text directly into Chinese. Translations may contain errors. Check the linked publication for exact wording, original charts, videos, code, references and attachments. The reader and editorial notes are independent of the publishers. The original rights holders retain their rights. Public repository access does not grant redistribution rights to third-party materials.
+
+The local server binds to `127.0.0.1`. This repository includes the application, catalog, layout metadata and translated snapshots. Favorites are stored as article IDs in `private/favorites.json` and shared by browsers using the same local service. Reading positions and display preferences stay in the browser. Git ignores the favorites file, local source cache and virtual environment.
+
+You can read saved Chinese text offline. Images, media, source links and optional English imports make requests to external hosts. English originals are local cache files. If a publisher changes a page, blocks access or changes the paragraph count, the parallel view may be unavailable.
+
+## 可选操作 / Optional commands
+
+**恢复英文对照 / Rebuild the English cache**
+
+以下命令会批量访问目录中的来源网站，需有 `curl` 和网络连接。只读中文可以跳过。
+This optional import uses `curl` to fetch source pages in bulk. Skip it for Chinese-only reading.
 
 ```sh
 python3 -m venv .venv
@@ -48,4 +106,16 @@ python3 -m venv .venv
 python3 -B scripts/check.py
 ```
 
-本机工作目录中，`scripts/edit.py` 用于按序读英文段落和录入逐段译文。它只校验顺序、对齐和完整性。运行 `python3 -B scripts/check.py --snapshot` 可更新已译完的快照。默认不提交、不推送。运行 `python3 -B scripts/test_favorites.py` 可在临时目录中测试收藏接口。若需运行浏览器测试，另在虚拟环境安装 Playwright，并用已安装的 Chrome 运行 `scripts/test_browser.py`。
+Windows 用户可将 `.venv/bin/python` 替换为 `.venv\Scripts\python.exe`。
+On Windows, replace `.venv/bin/python` with `.venv\Scripts\python.exe`.
+
+**测试 / Tests**
+
+收藏测试使用独立临时目录。浏览器测试另需已安装的 Google Chrome 和 Playwright。
+Favorites tests use a temporary directory. Browser tests additionally require Google Chrome and Playwright.
+
+```sh
+python3 -B scripts/test_favorites.py
+.venv/bin/python -m pip install playwright
+.venv/bin/python -B scripts/test_browser.py
+```

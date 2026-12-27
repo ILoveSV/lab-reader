@@ -6738,6 +6738,30 @@
     "listing": true
   },
   {
+    "id": "41e557219052d5ce",
+    "site": "fields",
+    "channel": "imec",
+    "fieldRank": 18,
+    "slug": "advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-2",
+    "group": "imec",
+    "topic": "集成电路",
+    "tags": [
+      "比利时微电子研究中心",
+      "imec",
+      "集成电路"
+    ],
+    "title": "推进基于 CFET 的器件技术路线图（下）——新型集成模块与标准单元配置",
+    "date": "2026-10-06",
+    "en": "Advancing the CFET-based device roadmap: novel integration modules and standard cell configurations (Part 2)",
+    "url": "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell-2",
+    "zh": "",
+    "short": false,
+    "mins": 17,
+    "count": 60,
+    "jump": 23,
+    "companion": "65a1d5cd13e8c50e"
+  },
+  {
     "id": "d2b5b29b4c815525",
     "site": "openai",
     "slug": "eu-text-provenance",
@@ -8501,6 +8525,30 @@
     "count": 21
   },
   {
+    "id": "65a1d5cd13e8c50e",
+    "site": "fields",
+    "channel": "imec",
+    "fieldRank": 17,
+    "slug": "advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell",
+    "group": "imec",
+    "topic": "集成电路",
+    "tags": [
+      "比利时微电子研究中心",
+      "imec",
+      "集成电路"
+    ],
+    "title": "推进基于 CFET 的器件技术路线图（上）——新型集成模块与标准单元配置",
+    "date": "2026-09-07",
+    "en": "Advancing the CFET-based device roadmap: novel integration modules and standard cell configurations (Part 1)",
+    "url": "https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell",
+    "zh": "",
+    "short": false,
+    "mins": 15,
+    "count": 62,
+    "jump": 19,
+    "companion": "41e557219052d5ce"
+  },
+  {
     "id": "e0f75446731d598c",
     "site": "openai",
     "slug": "an-alien-mind",
@@ -8689,6 +8737,31 @@
     "mins": 0,
     "count": 0,
     "listing": true
+  },
+  {
+    "id": "c59a201352892736",
+    "site": "fields",
+    "channel": "janelia",
+    "fieldRank": 15,
+    "slug": "scientists-complete-full-map-fruit-fly-brain-connectome",
+    "group": "HHMI Janelia",
+    "topic": "神经科学",
+    "tags": [
+      "HHMI Janelia 研究园区",
+      "HHMI Janelia",
+      "神经科学"
+    ],
+    "title": "科学家绘制出果蝇中枢神经系统的完整图谱",
+    "date": "2026-09-03",
+    "en": "Scientists Complete Full Map of the Fruit Fly Central Nervous System",
+    "url": "https://www.hhmi.org/news/scientists-complete-full-map-fruit-fly-brain-connectome",
+    "zh": "",
+    "short": false,
+    "mins": 1,
+    "excerpt": true,
+    "listing": true,
+    "count": 0,
+    "companion": "8deb4917d8c19898"
   },
   {
     "id": "3bda12e16fd31e0e",
@@ -8887,6 +8960,31 @@
     "mins": 0,
     "count": 0,
     "listing": true
+  },
+  {
+    "id": "942d984d9abfe15d",
+    "site": "fields",
+    "channel": "intel",
+    "fieldRank": 5,
+    "slug": "analogical-reasoning-in-intelligence-analysisdesk-side-evaluation-methods",
+    "group": "Studies in Intelligence",
+    "topic": "情报分析",
+    "tags": [
+      "《情报研究》",
+      "Studies in Intelligence",
+      "情报分析"
+    ],
+    "title": "情报分析中的类比推理——案头评估方法",
+    "date": "2026-09",
+    "en": "Analogical Reasoning in Intelligence Analysis: Desk-side Evaluation Methods",
+    "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-vol-70-no-3-extracts-september-2026/analogical-reasoning-in-intelligence-analysisdesk-side-evaluation-methods/",
+    "zh": "",
+    "short": false,
+    "mins": 1,
+    "excerpt": true,
+    "listing": true,
+    "count": 0,
+    "companion": "884cf74fc5b1d3a0"
   },
   {
     "id": "8ed1599eb95bc766",
@@ -10370,6 +10468,30 @@
     "short": false,
     "mins": 6,
     "count": 59
+  },
+  {
+    "id": "2d0e44032545f21c",
+    "site": "fields",
+    "channel": "cos",
+    "fieldRank": 3,
+    "slug": "predicting-replicability-challenge-round-3-results",
+    "group": "Center for Open Science",
+    "topic": "科研方法",
+    "tags": [
+      "开放科学中心",
+      "Center for Open Science",
+      "科研方法"
+    ],
+    "title": "预测可重复性挑战赛第三轮结果",
+    "date": "2026-08-07",
+    "en": "Predicting Replicability Challenge: Round 3 Results",
+    "url": "https://www.cos.io/blog/predicting-replicability-challenge-round-3-results",
+    "zh": "",
+    "short": false,
+    "mins": 5,
+    "count": 9,
+    "jump": 2,
+    "companion": "6f067572efc60ad2"
   },
   {
     "id": "b1c9322e571fec76",
@@ -12218,6 +12340,55 @@
     "jump": 8
   },
   {
+    "id": "b0f8094896c46858",
+    "site": "fields",
+    "channel": "janelia",
+    "fieldRank": 16,
+    "slug": "janelias-two-big-bets-decoding-brain-and-reinventing-how-science-done",
+    "group": "HHMI Janelia",
+    "topic": "神经科学",
+    "tags": [
+      "HHMI Janelia 研究园区",
+      "HHMI Janelia",
+      "神经科学"
+    ],
+    "title": "Janelia 的两大押注——解码大脑，重塑科研方式",
+    "date": "2026-06-15",
+    "en": "Janelia’s Two Big Bets: Decoding the Brain and Reinventing How Science is Done",
+    "url": "https://www.hhmi.org/news/janelias-two-big-bets-decoding-brain-and-reinventing-how-science-done",
+    "zh": "",
+    "short": false,
+    "mins": 1,
+    "excerpt": true,
+    "listing": true,
+    "count": 0,
+    "companion": "328ed5e12c941469"
+  },
+  {
+    "id": "12b6e203518c4c98",
+    "site": "fields",
+    "channel": "imec",
+    "fieldRank": 19,
+    "slug": "asml-tsmc-and-imec-bring-industry-ready-2d-material-transistors-closer-breakthrough-300mm",
+    "group": "imec",
+    "topic": "集成电路",
+    "tags": [
+      "比利时微电子研究中心",
+      "imec",
+      "集成电路"
+    ],
+    "title": "ASML、台积电与 imec 实现 300 毫米晶圆集成突破，推动二维材料晶体管走向产业应用",
+    "date": "2026-06-15",
+    "en": "ASML, TSMC and imec bring industry-ready 2D-material transistors closer with breakthrough 300mm integration",
+    "url": "https://www.imec-int.com/en/press/asml-tsmc-and-imec-bring-industry-ready-2d-material-transistors-closer-breakthrough-300mm",
+    "zh": "",
+    "short": false,
+    "mins": 6,
+    "count": 19,
+    "jump": 8,
+    "companion": "41e557219052d5ce"
+  },
+  {
     "id": "a9c2163b7544aa77",
     "url": "https://deepmind.google/research/publications/239142/",
     "en": "From AGI to ASI",
@@ -12390,6 +12561,30 @@
     "jump": 11
   },
   {
+    "id": "bdf1ebaed6e31883",
+    "site": "fields",
+    "channel": "amazon",
+    "fieldRank": 10,
+    "slug": "amazon-ceo-andy-jassy-2025-letter-to-shareholders",
+    "group": "Amazon Shareholder Letters",
+    "topic": "企业管理",
+    "tags": [
+      "亚马逊股东信",
+      "Amazon Shareholder Letters",
+      "企业管理"
+    ],
+    "title": "亚马逊首席执行官 Andy Jassy 2025 年致股东的信",
+    "date": "2026-04-09",
+    "en": "Amazon CEO Andy Jassy’s 2025 Letter to Shareholders",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders",
+    "zh": "",
+    "short": false,
+    "mins": 35,
+    "count": 110,
+    "jump": 22,
+    "companion": "7052794a002cdb5f"
+  },
+  {
     "id": "a76463269fe24214",
     "site": "anthropic",
     "url": "https://www.anthropic.com/research/managed-agents",
@@ -12412,6 +12607,30 @@
     "rank": 18,
     "jump": 21,
     "collection": 2
+  },
+  {
+    "id": "b9791b1153718beb",
+    "site": "fields",
+    "channel": "cos",
+    "fieldRank": 0,
+    "slug": "large-scale-collaboration-releases-new-findings-on-research-credibility",
+    "group": "Center for Open Science",
+    "topic": "科研方法",
+    "tags": [
+      "开放科学中心",
+      "Center for Open Science",
+      "科研方法"
+    ],
+    "title": "大规模协作研究发布关于科研可信度的新发现",
+    "date": "2026-04-01",
+    "en": "Large-Scale Collaboration Releases New Findings on Research Credibility",
+    "url": "https://www.cos.io/about/news/large-scale-collaboration-releases-new-findings-on-research-credibility",
+    "zh": "",
+    "short": false,
+    "mins": 11,
+    "count": 49,
+    "jump": 8,
+    "companion": "2d0e44032545f21c"
   },
   {
     "id": "9674175d11a5e150",
@@ -12458,6 +12677,55 @@
     "reason": "开发者交给智能体的任务越来越长，团队如何抽查实际使用记录并识别偏离目标的行为？",
     "rank": 16,
     "jump": 17
+  },
+  {
+    "id": "6f067572efc60ad2",
+    "site": "fields",
+    "channel": "cos",
+    "fieldRank": 2,
+    "slug": "predicting-replicability-challenge-round-2-results",
+    "group": "Center for Open Science",
+    "topic": "科研方法",
+    "tags": [
+      "开放科学中心",
+      "Center for Open Science",
+      "科研方法"
+    ],
+    "title": "预测可重复性挑战赛第二轮结果",
+    "date": "2026-03-10",
+    "en": "Predicting Replicability Challenge: Round 2 Results",
+    "url": "https://www.cos.io/blog/predicting-replicability-challenge-round-2-results",
+    "zh": "",
+    "short": false,
+    "mins": 6,
+    "count": 16,
+    "jump": 5,
+    "companion": "25425796587ca0fa"
+  },
+  {
+    "id": "378c8361ad75736d",
+    "site": "fields",
+    "channel": "go",
+    "fieldRank": 23,
+    "slug": "allocation-optimizations",
+    "group": "The Go Blog",
+    "topic": "软件设计",
+    "tags": [
+      "Go 官方博客",
+      "The Go Blog",
+      "软件设计",
+      "开发"
+    ],
+    "title": "在栈上分配内存",
+    "date": "2026-02-27",
+    "en": "Allocating on the Stack",
+    "url": "https://go.dev/blog/allocation-optimizations",
+    "zh": "",
+    "short": false,
+    "mins": 11,
+    "count": 58,
+    "jump": 38,
+    "companion": "614e3bdf3b2b2848"
   },
   {
     "id": "37ee7c598376f45a",
@@ -12747,6 +13015,54 @@
     "jump": 38
   },
   {
+    "id": "25425796587ca0fa",
+    "site": "fields",
+    "channel": "cos",
+    "fieldRank": 1,
+    "slug": "predicting-replicability-challenge-round-1-results-round-2-opportunity",
+    "group": "Center for Open Science",
+    "topic": "科研方法",
+    "tags": [
+      "开放科学中心",
+      "Center for Open Science",
+      "科研方法"
+    ],
+    "title": "预测可重复性挑战赛第一轮结果与第二轮参赛机会",
+    "date": "2025-11-24",
+    "en": "Predicting Replicability Challenge: Round 1 Results and Round 2 Opportunity",
+    "url": "https://www.cos.io/blog/predicting-replicability-challenge-round-1-results-round-2-opportunity",
+    "zh": "",
+    "short": false,
+    "mins": 5,
+    "count": 37,
+    "jump": 31,
+    "companion": "6f067572efc60ad2"
+  },
+  {
+    "id": "8deb4917d8c19898",
+    "site": "fields",
+    "channel": "janelia",
+    "fieldRank": 14,
+    "slug": "researchers-reveal-connectome-of-the-male-fruit-fly-central-nervous-system",
+    "group": "HHMI Janelia",
+    "topic": "神经科学",
+    "tags": [
+      "HHMI Janelia 研究园区",
+      "HHMI Janelia",
+      "神经科学"
+    ],
+    "title": "研究人员揭示雄性果蝇中枢神经系统的连接组",
+    "date": "2025-10-06",
+    "en": "Researchers reveal connectome of the male fruit fly central nervous system",
+    "url": "https://www.janelia.org/news/researchers-reveal-connectome-of-the-male-fruit-fly-central-nervous-system",
+    "zh": "",
+    "short": false,
+    "mins": 5,
+    "count": 21,
+    "jump": 13,
+    "companion": "328ed5e12c941469"
+  },
+  {
     "id": "6d7ad609a0608e58",
     "site": "anthropic",
     "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
@@ -12795,6 +13111,55 @@
     "collection": 2
   },
   {
+    "id": "884cf74fc5b1d3a0",
+    "site": "fields",
+    "channel": "intel",
+    "fieldRank": 4,
+    "slug": "applying-epistemology-to-analysis-making-the-case-for-abductive-reasoning",
+    "group": "Studies in Intelligence",
+    "topic": "情报分析",
+    "tags": [
+      "《情报研究》",
+      "Studies in Intelligence",
+      "情报分析"
+    ],
+    "title": "将认识论应用于分析——为溯因推理辩护",
+    "date": "2025-09",
+    "en": "Applying Epistemology to Analysis: Making the Case for Abductive Reasoning",
+    "url": "https://www.cia.gov/resources/csi/studies-in-intelligence/studies-in-intelligence-vol-69-no-3-extracts-september-2025/applying-epistemology-to-analysis-making-the-case-for-abductive-reasoning/",
+    "zh": "",
+    "short": false,
+    "mins": 1,
+    "excerpt": true,
+    "listing": true,
+    "count": 0,
+    "companion": "fe385411a8459864"
+  },
+  {
+    "id": "fe385411a8459864",
+    "site": "fields",
+    "channel": "sep",
+    "fieldRank": 11,
+    "slug": "abduction",
+    "group": "Stanford Encyclopedia of Philosophy",
+    "topic": "哲学研究",
+    "tags": [
+      "斯坦福哲学百科",
+      "Stanford Encyclopedia of Philosophy",
+      "哲学研究"
+    ],
+    "title": "溯因推理",
+    "date": "2025-06-18",
+    "en": "Abduction",
+    "url": "https://plato.stanford.edu/entries/abduction/",
+    "zh": "",
+    "short": false,
+    "mins": 45,
+    "count": 79,
+    "jump": 10,
+    "companion": "18927b841cbf36b4"
+  },
+  {
     "id": "ea7cfd31aaf21dbe",
     "site": "anthropic",
     "url": "https://www.anthropic.com/research/multi-agent-research-system",
@@ -12815,6 +13180,30 @@
     "reason": "研究请求如何拆给不同智能体？主智能体怎样避免重复搜索，又怎样判断资料已经足够？",
     "rank": 0,
     "jump": 11
+  },
+  {
+    "id": "9b7334cab4a777be",
+    "site": "fields",
+    "channel": "go",
+    "fieldRank": 20,
+    "slug": "error-syntax",
+    "group": "The Go Blog",
+    "topic": "软件设计",
+    "tags": [
+      "Go 官方博客",
+      "The Go Blog",
+      "软件设计",
+      "开发"
+    ],
+    "title": "为什么 Go 决定暂不新增错误处理语法",
+    "date": "2025-06-03",
+    "en": "[ On | No ] syntactic support for error handling",
+    "url": "https://go.dev/blog/error-syntax",
+    "zh": "",
+    "short": false,
+    "mins": 15,
+    "count": 43,
+    "companion": "f1f3694e66ec2ba1"
   },
   {
     "id": "682aca50f98353f5",
@@ -12889,6 +13278,29 @@
     "reason": "先看工作流和自主智能体各自适合哪些任务，再看什么时候应该让系统保持简单。",
     "rank": 2,
     "jump": 7
+  },
+  {
+    "id": "328ed5e12c941469",
+    "site": "fields",
+    "channel": "janelia",
+    "fieldRank": 13,
+    "slug": "researchers-combine-the-power-of-ai-and-the-connectome-to-predict-brain-cell-activity",
+    "group": "HHMI Janelia",
+    "topic": "神经科学",
+    "tags": [
+      "HHMI Janelia 研究园区",
+      "HHMI Janelia",
+      "神经科学"
+    ],
+    "title": "研究人员结合 AI 和连接组，预测脑细胞活动",
+    "date": "2024-09-11",
+    "en": "Researchers combine the power of AI and the connectome to predict brain cell activity",
+    "url": "https://www.janelia.org/news/researchers-combine-the-power-of-ai-and-the-connectome-to-predict-brain-cell-activity",
+    "zh": "",
+    "short": false,
+    "mins": 4,
+    "count": 16,
+    "companion": "8deb4917d8c19898"
   },
   {
     "id": "10b59b402b80208a",
@@ -12971,6 +13383,31 @@
     "collection": 3
   },
   {
+    "id": "614e3bdf3b2b2848",
+    "site": "fields",
+    "channel": "go",
+    "fieldRank": 22,
+    "slug": "compat",
+    "group": "The Go Blog",
+    "topic": "软件设计",
+    "tags": [
+      "Go 官方博客",
+      "The Go Blog",
+      "软件设计",
+      "开发"
+    ],
+    "title": "向后兼容性、Go 1.21 与 Go 2",
+    "date": "2023-08-14",
+    "en": "Backward Compatibility, Go 1.21, and Go 2",
+    "url": "https://go.dev/blog/compat",
+    "zh": "",
+    "short": false,
+    "mins": 21,
+    "count": 87,
+    "jump": 66,
+    "companion": "9b7334cab4a777be"
+  },
+  {
     "id": "32ee4486e4401201",
     "url": "https://research.google/blog/resolving-code-review-comments-with-ml/",
     "en": "Resolving code review comments with ML",
@@ -12998,6 +13435,30 @@
     "collection": 3
   },
   {
+    "id": "18927b841cbf36b4",
+    "site": "fields",
+    "channel": "sep",
+    "fieldRank": 12,
+    "slug": "scientific-discovery",
+    "group": "Stanford Encyclopedia of Philosophy",
+    "topic": "哲学研究",
+    "tags": [
+      "斯坦福哲学百科",
+      "Stanford Encyclopedia of Philosophy",
+      "哲学研究"
+    ],
+    "title": "科学发现",
+    "date": "2022-10-31",
+    "en": "Scientific Discovery",
+    "url": "https://plato.stanford.edu/entries/scientific-discovery/",
+    "zh": "",
+    "short": false,
+    "mins": 58,
+    "count": 109,
+    "jump": 44,
+    "companion": "fe385411a8459864"
+  },
+  {
     "id": "d7f602cae828f90d",
     "site": "openai",
     "url": "https://openai.com/index/our-approach-to-alignment-research",
@@ -13018,5 +13479,128 @@
     "reason": "回到 2022 年，读 OpenAI 最初怎样区分人类反馈、AI 辅助评估和让 AI 做对齐研究。",
     "rank": 7,
     "jump": 25
+  },
+  {
+    "id": "be4362aa8cfdf3ce",
+    "site": "fields",
+    "channel": "aws",
+    "fieldRank": 8,
+    "slug": "avoiding-overload-in-distributed-systems-by-putting-the-smaller-service-in-control",
+    "group": "Amazon Builders’ Library",
+    "topic": "分布式系统",
+    "tags": [
+      "亚马逊工程文库",
+      "Amazon Builders’ Library",
+      "分布式系统",
+      "开发"
+    ],
+    "title": "让规模较小的服务掌握主动权，避免分布式系统过载",
+    "date": "2020-10-06",
+    "en": "Avoiding overload in distributed systems by putting the smaller service in control",
+    "url": "https://aws.amazon.com/builders-library/avoiding-overload-in-distributed-systems-by-putting-the-smaller-service-in-control/",
+    "zh": "",
+    "short": false,
+    "mins": 11,
+    "count": 37,
+    "jump": 19,
+    "companion": "b8fe9d2fe712e865"
+  },
+  {
+    "id": "b8fe9d2fe712e865",
+    "site": "fields",
+    "channel": "aws",
+    "fieldRank": 6,
+    "slug": "timeouts-retries-and-backoff-with-jitter",
+    "group": "Amazon Builders’ Library",
+    "topic": "分布式系统",
+    "tags": [
+      "亚马逊工程文库",
+      "Amazon Builders’ Library",
+      "分布式系统",
+      "开发"
+    ],
+    "title": "超时、重试与带抖动的退避",
+    "date": "2019-12-05",
+    "en": "Timeouts, retries, and backoff with jitter",
+    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
+    "zh": "",
+    "short": false,
+    "mins": 11,
+    "count": 38,
+    "jump": 20,
+    "companion": "be4362aa8cfdf3ce"
+  },
+  {
+    "id": "de2155626ca366b2",
+    "site": "fields",
+    "channel": "aws",
+    "fieldRank": 7,
+    "slug": "leader-election-in-distributed-systems",
+    "group": "Amazon Builders’ Library",
+    "topic": "分布式系统",
+    "tags": [
+      "亚马逊工程文库",
+      "Amazon Builders’ Library",
+      "分布式系统",
+      "开发"
+    ],
+    "title": "分布式系统中的领导者选举",
+    "date": "2019-12-05",
+    "en": "Leader Election in Distributed Systems",
+    "url": "https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/",
+    "zh": "",
+    "short": false,
+    "mins": 10,
+    "count": 52,
+    "jump": 19,
+    "companion": "b8fe9d2fe712e865"
+  },
+  {
+    "id": "7052794a002cdb5f",
+    "site": "fields",
+    "channel": "amazon",
+    "fieldRank": 9,
+    "slug": "2016-letter-to-shareholders",
+    "group": "Amazon Shareholder Letters",
+    "topic": "企业管理",
+    "tags": [
+      "亚马逊股东信",
+      "Amazon Shareholder Letters",
+      "企业管理"
+    ],
+    "title": "Jeff Bezos 2016 年致亚马逊股东的信",
+    "date": "2017-04-17",
+    "en": "Jeff Bezos' 2016 Letter to Amazon Shareholders",
+    "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "count": 41,
+    "jump": 24,
+    "companion": "bdf1ebaed6e31883"
+  },
+  {
+    "id": "f1f3694e66ec2ba1",
+    "site": "fields",
+    "channel": "go",
+    "fieldRank": 21,
+    "slug": "errors-are-values",
+    "group": "The Go Blog",
+    "topic": "软件设计",
+    "tags": [
+      "Go 官方博客",
+      "The Go Blog",
+      "软件设计",
+      "开发"
+    ],
+    "title": "错误是值",
+    "date": "2015-01-12",
+    "en": "Errors are values",
+    "url": "https://go.dev/blog/errors-are-values",
+    "zh": "",
+    "short": false,
+    "mins": 9,
+    "count": 43,
+    "companion": "9b7334cab4a777be"
   }
 ]

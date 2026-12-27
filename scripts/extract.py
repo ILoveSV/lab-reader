@@ -72,7 +72,17 @@ def extract(item,source,folder='inputs'):
     raw=page(loc)
     if not raw.exists():return
     s=BeautifulSoup(raw.read_text(encoding='utf8',errors='replace'),'lxml')
-    if source=='google':
+    if source=='fields':
+        from fields_neuroscience import extract_fields as neuroscience
+        from fields_practice import extract_fields as practice
+        from fields_engineering import extract_fields as engineering
+        from fields_philosophy import extract_fields as philosophy
+        reader={'www.janelia.org':neuroscience, 'www.cos.io':practice,
+                'www.aboutamazon.com':practice,'www.imec-int.com':practice,
+                'go.dev':engineering,'aws.amazon.com':engineering,
+                'plato.stanford.edu':philosophy}[urlsplit(url).hostname]
+        blocks=reader(s,url)['blocks']
+    elif source=='google':
         from g_deepmind import extract_google as deepmind
         from g_research import extract_google as research
         from g_antigravity import extract_google as antigravity
